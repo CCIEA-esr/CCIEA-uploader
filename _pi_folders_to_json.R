@@ -257,7 +257,7 @@ check_upload_status <- function(esr_year, metadata_spreadsheet_folder, meta_file
           
           ## 1. Metadata file
           if (grepl("metadata", orig_name, ignore.case = TRUE)) {
-            update_metadata(PI, orig_id, metadata_spreadsheet_folder, meta_file_search, meta_param_file_search)
+            update_metadata(PI, orig_id, mime_type, metadata_spreadsheet_folder, meta_file_search, meta_param_file_search)
             drive_mv(file = orig_id, path = backup_folder_id)
             
             ## 2. CSV file OR Google Sheets file
@@ -356,7 +356,7 @@ clean_file <- function(df,datares){
 ## meta_file_search - partial name of metadata file, remainder is date and version
 ## meta_param_file_search - partial name of parameter table file ie full name is "CCIEA_parameter_table_YYYYMMDD.csv" in metadata_spreadsheet_folder to identify metadata columns
 ## Case for adding new data needs to be developed, currently uses CCIEA_timeseries_ID to match new metadata to old
-update_metadata <- function(PIid,meta_uploaded_fileid,metadata_spreadsheet_folder,meta_file_search,meta_param_file_search){
+update_metadata <- function(PIid,meta_uploaded_fileid,mime_type,metadata_spreadsheet_folder,meta_file_search,meta_param_file_search){
   print(paste0("Starting update_metadata ",now()))
   #backup spreadsheet before updating
   meta_folder_id=find_folder_id(metadata_spreadsheet_folder)
@@ -383,14 +383,38 @@ update_metadata <- function(PIid,meta_uploaded_fileid,metadata_spreadsheet_folde
   column_types <- sapply(old_meta,class) # returns named vector
   col_list=as.list(column_types)
 
-csv=drive_read_string(meta_uploaded_fileid)
-new_meta_header <- read_csv(csv,n_max=1, show_col_types = FALSE,na.strings = c("NA", "NULL", ""))  # (lat/lon are "logical")
+  if (mime_type == "application/vnd.google-apps.spreadsheet") {
+    new_meta_header <- read_sheet(
+      meta_uploaded_fileid,
+      n_max = 1,
+      na = c("NA", "NULL", "")
+    )
+  } else {
+    csv <- drive_read_string(meta_uploaded_fileid, encoding = "UTF-8")
+    new_meta_header <- read_csv(
+      I(csv),
+      n_max = 1,
+      show_col_types = FALSE,
+      na = c("NA", "NULL", "")
+    )
+  }  
+
+#csv=drive_read_string(meta_uploaded_fileid)
+#new_meta_header <- read_csv(csv,n_max=1, show_col_types = FALSE,na.strings = c("NA", "NULL", ""))  # (lat/lon are "logical")
 
 temp=old_meta[0,]
 common_cols <- intersect(names(new_meta_header),names(temp))
 col_types <- col_list[common_cols]
 
-new_meta_chunk <- read_csv(csv,col_types =col_types, show_col_types = FALSE)
+if (mime_type == "application/vnd.google-apps.spreadsheet") {
+  new_meta_chunk <- read_sheet(
+    meta_uploaded_fileid,
+    na = c("NA", "NULL", "")
+  )
+} else {
+  new_meta_chunk <- read_csv(csv,col_types =col_types, show_col_types = FALSE,na = c("NA", "NULL", ""))
+}  
+
 
 # Check that the metadata contains the required ID column
 if (!"CCIEA_timeseries_ID" %in% colnames(new_meta_chunk)) {
