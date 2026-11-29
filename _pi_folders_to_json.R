@@ -397,7 +397,7 @@ update_metadata <- function(PIid,meta_uploaded_fileid,mime_type,metadata_spreads
       show_col_types = FALSE,
       na = c("NA", "NULL", "")
     )
-  }  
+  }
 
 #csv=drive_read_string(meta_uploaded_fileid)
 #new_meta_header <- read_csv(csv,n_max=1, show_col_types = FALSE,na.strings = c("NA", "NULL", ""))  # (lat/lon are "logical")
@@ -418,21 +418,35 @@ if (mime_type == "application/vnd.google-apps.spreadsheet") {
 
 # Check that the metadata contains the required ID column
 if (!"CCIEA_timeseries_ID" %in% colnames(new_meta_chunk)) {
-          warning(paste("  -> WARNING: No 'CCIEA_timeseries_ID' column in", PIid, " metadata. Skipping file."))
-          next
-        }
+  warning(paste("  -> WARNING: No 'CCIEA_timeseries_ID' column in", PIid, " metadata. Skipping file."))
+  return(NULL)
+}
+
 # Filter out any rows that are missing the timeseries ID
 # Figure out what to do for adding NEW data - flag it here -> notification?
 new_meta_chunk <- new_meta_chunk %>% filter(!is.na(CCIEA_timeseries_ID))
 
-old_meta <- rows_update(old_meta,new_meta_chunk,by = "CCIEA_timeseries_ID")
-old_meta[is.na(old_meta)] <- ""
+# Align column types in new_meta_chunk to match old_meta before rows_update()
+# This prevents read_sheet() from guessing <logical> on all-NA columns like latitude
+for (col in common_cols) {
+  target_class <- class(old_meta[[col]])[1]
+  if (target_class == "character") {
+    new_meta_chunk[[col]] <- as.character(new_meta_chunk[[col]])
+  } else if (target_class == "numeric") {
+    new_meta_chunk[[col]] <- as.numeric(new_meta_chunk[[col]])
+  } else if (target_class == "integer") {
+    new_meta_chunk[[col]] <- as.integer(new_meta_chunk[[col]])
+  }
+}
 
-## write to Google Drive
-sheet_write(data = old_meta, ss=new_meta_file$id, sheet = 1)
+old_meta <- rows_update(old_meta, new_meta_chunk, by = "CCIEA_timeseries_ID")
 
-## also write to GitHub as csv file
-write_csv(x = old_meta, file = "data/CCIEA_metadata.csv",na="")
+## write to Google Drive (NAs automatically become blank cells, keeping numeric columns numeric)
+sheet_write(data = old_meta, ss = new_meta_file$id, sheet = 1)
+
+## also write to GitHub as csv file (na = "" already turns NAs into empty strings)
+write_csv(x = old_meta, file = "data/CCIEA_metadata.csv", na = "")
+
 
 ## also write to nccsv file for ERDDAP
 # Rename columns from ERDDAP names to the final CSV names using our map
