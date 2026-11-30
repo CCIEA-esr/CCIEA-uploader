@@ -1,5 +1,5 @@
 *GLOBAL*,Conventions,"COARDS, CF-1.6, ACDD-1.3, NCCSV-1.1"
-*GLOBAL*,history,"last updated: 2026-06-04 16:22:00"
+*GLOBAL*,history,"last updated: 2026-11-29 21:11:19"
 *GLOBAL*,title,"North Pacific High Area"
 *GLOBAL*,institution,"NOAA SWFSC/ERD"
 *GLOBAL*,summary,"Variations in large-scale atmospheric forcing influence upwelling dynamics and ecosystem productivity in the California Current System. The area of the North Pacific High (NPH) is characterized by areal extent of the 1020 Pa isobar (Schroeder et al., doi:10.1002/grl.50100). The area of the NPH are calculated from monthly mean sea level pressure (SLP) fields created by the U.S. Navy Fleet Numerical Meterology and Oceanography Center (FNMOC). Monthly SLP data available at <a href="https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdlasFnWPr.html" target="_blank">https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdlasFnWPr.html</a>. The area is the areal extent of the 1020 hPa contour for a given month.; Additional Calculations: The NRT ROMS temperature data downloaded from the UCSC website (<a href="http://oceanmodeling.ucsc.edu/index.html" target="_blank">http://oceanmodeling.ucsc.edu/index.html</a>) has grid points with 2 m temperature data reported as Not-A-Number, these values are 2 m temperatu. Tdata at these grid points are obtained by extrapolating the data to 2 m depth using the interp1d routine from the Python library scipy.interpolate sub-package."
@@ -19,7 +19,7 @@ SElo,*DATA_TYPE*,float
 "time","index","timeseries","metric","SEup","SElo"
 "1967-01-01",3.24963291610885,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1967-02-01",5.71543233820722,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1967-03-01",4.07305667272775,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1967-03-01",4.07305667272774,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1967-04-01",5.52639423525702,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1967-05-01",6.10472204614018,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1967-06-01",3.52046030672121,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -65,7 +65,7 @@ SElo,*DATA_TYPE*,float
 "1970-10-01",0.780372572887993,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1970-11-01",3.42302328020805,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1970-12-01",5.53738260380794,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1971-01-01",3.6375103943636,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1971-01-01",3.63751039436359,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1971-02-01",4.93861689854447,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1971-03-01",5.02316186950263,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1971-04-01",6.41704482820673,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -78,7 +78,7 @@ SElo,*DATA_TYPE*,float
 "1971-11-01",5.60893216465079,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1971-12-01",6.13101830489681,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1972-01-01",3.90338940412003,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1972-02-01",0.628862605643402,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1972-02-01",0.628862605643401,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1972-03-01",1.65475865898798,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1972-04-01",6.76628992092137,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1972-05-01",5.08516236047508,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -113,7 +113,7 @@ SElo,*DATA_TYPE*,float
 "1974-10-01",3.96245160212272,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1974-11-01",3.02582895617753,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1974-12-01",5.60567374871555,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1975-01-01",5.32567339096458,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1975-01-01",5.32567339096457,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1975-02-01",1.61307106917131,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1975-03-01",6.48267490272087,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1975-04-01",7.81052640446311,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -134,7 +134,7 @@ SElo,*DATA_TYPE*,float
 "1976-07-01",4.65890826775029,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1976-08-01",4.7935160752064,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1976-09-01",0.112185165512251,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1976-10-01",0.667356297982288,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1976-10-01",0.667356297982287,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1976-11-01",0.506767076219304,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1976-12-01",2.0046560357312,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1977-01-01",1.01536991852872,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -172,7 +172,7 @@ SElo,*DATA_TYPE*,float
 "1979-09-01",0.501899437979469,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1979-10-01",0.0209568735105634,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1979-11-01",3.80842628606905,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1979-12-01",0.127792943975904,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1979-12-01",0.127792943975903,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1980-01-01",0,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1980-02-01",0.0113951240530854,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1980-03-01",6.61072290909823,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -184,7 +184,7 @@ SElo,*DATA_TYPE*,float
 "1980-09-01",2.99104904915132,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1980-10-01",1.86265497344083,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1980-11-01",3.07160279133093,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1980-12-01",0.76992919979532,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1980-12-01",0.769929199795319,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1981-01-01",0.0219962657821707,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1981-02-01",0.804996944446166,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1981-03-01",4.36940555707674,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -192,10 +192,10 @@ SElo,*DATA_TYPE*,float
 "1981-05-01",4.42320106432012,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1981-06-01",4.99019027834318,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1981-07-01",4.87852238522813,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1981-08-01",4.02864041553246,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1981-08-01",4.02864041553245,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1981-09-01",1.59540190412948,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1981-10-01",2.39866843737568,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1981-11-01",1.04160640607564,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1981-11-01",1.04160640607563,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1981-12-01",1.62463690595611,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1982-01-01",3.53655661834608,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1982-02-01",0.968984883008143,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -211,7 +211,7 @@ SElo,*DATA_TYPE*,float
 "1982-12-01",0.893148354107844,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1983-01-01",0.0219962657821707,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1983-02-01",0.0112273392656669,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1983-03-01",0.0226258765035819,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1983-03-01",0.0226258765035818,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1983-04-01",4.29989378006049,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1983-05-01",6.08813662419438,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1983-06-01",5.5320374364076,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -252,7 +252,7 @@ SElo,*DATA_TYPE*,float
 "1986-05-01",3.57657045679208,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1986-06-01",3.82121420613121,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1986-07-01",5.43320907317864,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1986-08-01",3.50169261234029,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1986-08-01",3.50169261234028,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1986-09-01",2.42538592986579,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1986-10-01",0,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1986-11-01",4.72399953496759,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -278,7 +278,7 @@ SElo,*DATA_TYPE*,float
 "1988-07-01",5.01553464409761,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1988-08-01",4.28689662373365,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1988-09-01",3.4982180903372,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1988-10-01",0.165222250480498,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1988-10-01",0.165222250480497,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1988-11-01",4.34563926127177,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1988-12-01",4.56049965047682,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1989-01-01",6.87831646268736,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -311,18 +311,18 @@ SElo,*DATA_TYPE*,float
 "1991-04-01",6.21001998523315,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1991-05-01",6.00428483101101,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1991-06-01",5.53998309069418,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1991-07-01",4.88511105994331,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1991-07-01",4.8851110599433,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1991-08-01",4.88238841100245,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1991-09-01",1.57150068482905,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1991-10-01",1.63339451044209,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1991-11-01",3.10210315933839,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1991-12-01",2.67857669995912,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1992-01-01",0.494716354464109,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1992-01-01",0.494716354464108,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1992-02-01",0.0334116744493415,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1992-03-01",2.14673130886715,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1992-04-01",0.823666607293531,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1992-04-01",0.82366660729353,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1992-05-01",0.471694982748518,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1992-06-01",4.01164606502524,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1992-06-01",4.01164606502523,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1992-07-01",4.32836965434317,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1992-08-01",5.02907851534727,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1992-09-01",2.55110176204761,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -333,7 +333,7 @@ SElo,*DATA_TYPE*,float
 "1993-02-01",0,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1993-03-01",2.57748709719879,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1993-04-01",4.5726509536788,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1993-05-01",1.32965984259366,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1993-05-01",1.32965984259365,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1993-06-01",4.19630972050555,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1993-07-01",4.84655472615688,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1993-08-01",4.44611225739423,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -375,7 +375,7 @@ SElo,*DATA_TYPE*,float
 "1996-08-01",4.19338706937748,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1996-09-01",2.17898822426065,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1996-10-01",2.69235330784902,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1996-11-01",1.47174768156041,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1996-11-01",1.4717476815604,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1996-12-01",0.217760983642762,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1997-01-01",1.02814145978228,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1997-02-01",4.83255070596213,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -400,7 +400,7 @@ SElo,*DATA_TYPE*,float
 "1998-09-01",3.58228583767144,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1998-10-01",4.91994745343638,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1998-11-01",4.49322160348568,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"1998-12-01",6.92456721658258,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"1998-12-01",6.92456721658257,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1999-01-01",4.8416919511964,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1999-02-01",5.59485581239887,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "1999-03-01",5.78490276042835,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -436,11 +436,11 @@ SElo,*DATA_TYPE*,float
 "2001-09-01",1.53249763267226,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2001-10-01",4.13376989736825,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2001-11-01",0.021900557543711,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"2001-12-01",2.7535987732605,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2001-12-01",2.75359877326049,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2002-01-01",3.58915397237014,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"2002-02-01",4.74979078956468,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2002-02-01",4.74979078956467,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2002-03-01",5.00390380666326,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"2002-04-01",4.56572736386748,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2002-04-01",4.56572736386747,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2002-05-01",4.34508095813778,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2002-06-01",4.23508110114519,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2002-07-01",4.96529701559729,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -480,7 +480,7 @@ SElo,*DATA_TYPE*,float
 "2005-05-01",2.01505529087994,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2005-06-01",5.65058968072997,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2005-07-01",5.26218595005668,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"2005-08-01",3.97505496981887,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2005-08-01",3.97505496981886,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2005-09-01",5.07280979885754,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2005-10-01",4.39693373596442,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2005-11-01",4.30647915925518,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -507,7 +507,7 @@ SElo,*DATA_TYPE*,float
 "2007-08-01",4.29393596107722,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2007-09-01",4.47554182872147,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2007-10-01",4.81939052455077,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"2007-11-01",3.37561405008243,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2007-11-01",3.37561405008242,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2007-12-01",5.7769163249853,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2008-01-01",5.24967871413174,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2008-02-01",5.20958687915352,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -524,7 +524,7 @@ SElo,*DATA_TYPE*,float
 "2009-01-01",4.94911116523947,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2009-02-01",5.50681047477813,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2009-03-01",6.85340494889267,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"2009-04-01",6.77405342271238,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2009-04-01",6.77405342271237,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2009-05-01",2.37591668469709,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2009-06-01",3.98967182638206,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2009-07-01",4.98983989112095,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -551,7 +551,7 @@ SElo,*DATA_TYPE*,float
 "2011-04-01",6.70319268423481,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2011-05-01",6.78494177575015,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2011-06-01",5.80849761729504,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"2011-07-01",4.98876485133084,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2011-07-01",4.98876485133083,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2011-08-01",5.02788419157748,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2011-09-01",2.17434736103593,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2011-10-01",4.27212399841714,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -560,7 +560,7 @@ SElo,*DATA_TYPE*,float
 "2012-01-01",3.58091791539247,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2012-02-01",5.23087009033444,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2012-03-01",4.72915114294896,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"2012-04-01",5.35469886763048,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2012-04-01",5.35469886763047,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2012-05-01",6.54381306351923,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2012-06-01",5.75692534821951,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2012-07-01",5.54888260546081,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -589,13 +589,13 @@ SElo,*DATA_TYPE*,float
 "2014-06-01",4.92280214030806,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2014-07-01",4.7292190096427,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2014-08-01",3.4912579142452,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"2014-09-01",0.108082150719628,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2014-09-01",0.108082150719627,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2014-10-01",0.0748200182433556,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2014-11-01",0.29867080107523,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2014-12-01",0.0869024143887882,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2015-01-01",1.18035623020941,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2015-02-01",0.0212866322676849,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"2015-03-01",3.56444003888727,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2015-03-01",3.56444003888726,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2015-04-01",6.39011805335317,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2015-05-01",5.08490425300808,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2015-06-01",3.03751514062473,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -655,7 +655,7 @@ SElo,*DATA_TYPE*,float
 "2019-12-01",2.5805432800163,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2020-01-01",5.21436353604403,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2020-02-01",6.38975558745925,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"2020-03-01",6.87170407583526,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2020-03-01",6.87170407583525,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2020-04-01",4.71031615195661,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2020-05-01",3.950318453945,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2020-06-01",5.7717289195038,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -676,7 +676,7 @@ SElo,*DATA_TYPE*,float
 "2021-09-01",4.30617818733764,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2021-10-01",3.60678759802589,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2021-11-01",2.46270500413632,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"2021-12-01",4.12585649949321,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2021-12-01",4.1258564994932,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2022-01-01",2.42310516127322,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2022-02-01",5.11005895962505,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2022-03-01",0,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -701,16 +701,16 @@ SElo,*DATA_TYPE*,float
 "2023-10-01",0.0964136659810498,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2023-11-01",2.16323506283809,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2023-12-01",0.0324514127479276,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"2024-01-01",0.865435885787983,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2024-01-01",0.865435885787982,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2024-02-01",2.41039994320834,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2024-03-01",5.14331411151251,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2024-04-01",6.8648924772229,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2024-05-01",6.15361033030135,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2024-06-01",4.79815860757347,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2024-07-01",5.01572980944149,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"2024-08-01",4.87287744851736,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2024-08-01",4.87287744851735,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2024-09-01",1.63020306694888,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
-"2024-10-01",3.21577655232016,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2024-10-01",3.21577655232015,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2024-11-01",3.29816726607752,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2024-12-01",1.91342528583486,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2025-01-01",3.75300575520761,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
@@ -725,4 +725,14 @@ SElo,*DATA_TYPE*,float
 "2025-10-01",3.76212895097542,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2025-11-01",1.90161558825429,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 "2025-12-01",0.781602485012064,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2026-01-01",1.31365919265089,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2026-02-01",3.18530789803829,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2026-03-01",3.11443660173468,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2026-04-01",3.70725469639094,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2026-05-01",5.59072930753263,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2026-06-01",4.82728618264862,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2026-07-01",4.63313408607208,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2026-08-01",4.22758831375402,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2026-09-01",3.32057205523881,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
+"2026-10-01",1.35434676967318,"Monthly North Pacific High Area","Area (10^6 km^2)",NaN,NaN
 *END_DATA*

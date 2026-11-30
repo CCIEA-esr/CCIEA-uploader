@@ -1,5 +1,5 @@
 *GLOBAL*,Conventions,"COARDS, CF-1.6, ACDD-1.3, NCCSV-1.1"
-*GLOBAL*,history,"last updated: 2026-06-04 16:22:00"
+*GLOBAL*,history,"last updated: 2026-11-29 21:11:19"
 *GLOBAL*,title,"Highly Migratory Species Biomass"
 *GLOBAL*,institution,"NOAA SWFSC/FRD"
 *GLOBAL*,summary,"This index represents modeled female spawning biomass from the latest (2023) stock assessment report, completed through the International Scientific Committee for Tuna and Tuna-like Species in the North Pacific Ocean (ISC). North Pacific albacore are considered to be one stock throughout the North Pacific Ocean. They are fished throughout their range by multiple countries, mostly using surface gear (troll and pole and line), as well as pelagic longlines and other gears. Their population dynamics are assessed using an age-, length- and sex-structured model (Stock Synthesis v3). The assessment model used was similar to that in the 2017 benchmark assessment, with four important changes: 1) adjusting coefficients of variation for the abundance index in 2020-21 to better reflect uncertainty surrounding disruptions from the COVID-19 pandemic, 2) adjustments to Japan longline fleet structure, 3) adjustments to adult abundance indices, and 4) adjustments to age selectivity. The full assessment is available from <a href="http://isc.fra.go.jp/reports/stock_assessments.html" target="_blank">http://isc.fra.go.jp/reports/stock_assessments.html</a>. The next benchmark assessment is expected in 2026.This index shows modeled spawning stock biomass of bigeye tuna from the 2024 benchmark stock assessment report, which was completed through the Inter-American Tropical Tuna Commission (IATTC), using Stock Synthesis V3. The assessment assumes that there is one stock of bigeye in the eastern Pacific. The reference models for the 2024 benchmark assessment of bigeye were built based on three overarching hypotheses. The regime shift in recruitment evident in the last assessment has largely disappeared, resulting from improvements to the assessment model. The bimodality in model results from the last assessment has also been resolved. Overall results of a risk analysis, based on thirty-three converged reference models, show a 46.6% probability that the spawning biomass at the beginning of 2024 is below the target reference point, and a 24.7% probability that the fishing mortality in 2021-2023 is above the target reference point. Information and model outputs were provided by Haikun Xu and Carolina Minte-Vera (IATTC). More information is available at <a href="https://www.iattc.org/en-US/Event/DetailMeeting/Meeting-SAC-15" target="_blank">https://www.iattc.org/en-US/Event/DetailMeeting/Meeting-SAC-15</a>.This index represents modeled female spawning stock biomass from the  2021 stock assessment report, completed through the International Scientific Committee for Tuna and Tuna-like Species in the North Pacific Ocean (ISC). Blue marlin are considered to be one stock throughout the Pacific Ocean, and the majority of catch is from pelagic longlines. Their population dynamics are assessed using an age-, length- and sex-structured model (Stock Synthesis v3). The full assessment is available from <a href="http://isc.fra.go.jp/reports/stock_assessments.html" target="_blank">http://isc.fra.go.jp/reports/stock_assessments.html</a>.This index represents modeled spawning stock biomass from the latest (2024) stock assessment report, completed through the International Scientific Committee for Tuna and Tuna-like Species in the North Pacific Ocean (ISC). Pacific bluefin tuna are considered to be one stock throughout the Pacific Ocean, and are fished throughout their range by multiple countries and fishing gears. At present, the majority are caught by purse seine gear. Their population dynamics are assessed using a fully integrated age-structured model (Stock Synthesis v3). The full assessment is available from <a href="http://isc.fra.go.jp/reports/stock_assessments.html" target="_blank">http://isc.fra.go.jp/reports/stock_assessments.html</a>, and the assessment lead is Hui-Hua Lee (NOAA Fisheries). The next benchmark assessment is expected in 2026.This index represents modeled spawning biomass for the North Pacific swordfish stock from the latest (2023) stock assessment report, completed through the International Scientific Committee for Tuna and Tuna-like Species in the North Pacific Ocean (ISC). Stock definitions for swordfish have changed since the last assessment in 2018. The North Pacific swordfish stock area is now defined to be the waters of the North Pacific Ocean contained in the Western and Central Pacific Fisheries Commission Convention Area bounded by the equator and the waters of the Inter-American Tropical Tuna Commission Convention Area north of 10N. The highest catches of swordfish in the North Pacific are from pelagic longline gears. The North Pacific stock assessment uses Stock Synthesis, and the full assessment is available from <a href="http://isc.fra.go.jp/reports/stock_assessments.html" target="_blank">http://isc.fra.go.jp/reports/stock_assessments.html</a>.This index shows spawning biomass of skipjack tuna from the 2024 stock assessment model. Skipjack tuna are assumed to comprise one contiguous stock throughout the Pacific ocean. In the eastern Pacific, they are primarily fished in tropical waters, using purse seine gear. Skipjack have historically been difficult to assess with standard stock assessment methods, due to high and variable productivity, and uncertainties in natural mortality and growth. The 2024 assessment used an integrated statistical age-structured catch-at-length model in Stock Synthesis. A conservative proxy for the target biomass of spawning biomass ratio (SBR) = 0.3, and the fishing mortality corresponding to that biomass, were used as the target reference points. The reference model estimated that the current fishing mortality is below the level corresponding to the Maximum Sustainable Yield (MSY) proxy and the spawning biomass is above the dynamic level corresponding to the MSY proxy. In addition, the spawning biomass does not have a 10% or more probability of exceeding the limit. The stock assessment is completed through the Inter-American Tropical Tuna Commission (IATTC). Indices were provided by Rujia Bi and Carolina Minte-Vera (IATTC). More information is available at <a href="https://www.iattc.org/en-US/Event/DetailMeeting/Meeting-SAC-15" target="_blank">https://www.iattc.org/en-US/Event/DetailMeeting/Meeting-SAC-15</a>.This index shows spawning stock biomass of yellowfin tuna in the Northeast Tropical EPI spatial unit, which is a subset of the 2025 benchmark stock assessment for yellowfin tuna in the EPO (https://www.iattc.org/GetAttachment/11b8757d-ad0f-435c-b2c6-40f5658c56c0/SAC-16-03_Yellowfin-benchmark-assessment---2025.pdf)."
@@ -17,79 +17,6 @@ SEup,*DATA_TYPE*,float
 SElo,*DATA_TYPE*,float
 *END_METADATA*
 "year","index","timeseries","metric","SEup","SElo"
-1994,76445,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",102241.5,50648.5
-1995,87564,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",111762.6,63365.4
-1996,91535,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",113196.2,69873.8
-1997,83695,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",102706.6,64683.4
-1998,88690,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",107984.5,69395.5
-1999,96031,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",116599.5,75462.5
-2000,80096,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",99264.3,60927.7
-2001,76987,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",95597.9,58376.1
-2002,75619,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",93843.7,57394.3
-2003,65676,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",81653,49699
-2004,75466,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",92344.1,58587.9
-2005,69991,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",86978.6,53003.4
-2006,67474,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",83697.3,51250.7
-2007,61770,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",76891.5,46648.5
-2008,61955,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",77196.7,46713.3
-2009,75584,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",93124.9,58043.1
-2010,76581,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",94895.6,58266.4
-2011,74659,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",92869.4,56448.6
-2012,71654,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",89536.7,53771.3
-2013,73245,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",91658.7,54831.3
-2014,75282,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",94484.2,56079.8
-2015,76946,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",96823.1,57068.9
-2016,74271,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",93679.4,54862.6
-2017,69536,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",87951.8,51120.2
-2018,73569,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",93150.4,53987.6
-2019,70849,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",90564.9,51133.1
-2020,64592,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",82762.9,46421.1
-2021,70229,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",90781.3,49676.7
-1979,477058.6521,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",927269.9404,247706.5355
-1980,446652.6287,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",882046.4518,226386.7276
-1981,398096.7405,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",798108.634,196811.166
-1982,365081.9651,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",729416.3698,181679.6045
-1983,376626.2451,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",736747.1262,194852.8622
-1984,372355.2957,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",729416.3698,192914.0438
-1985,361455.1595,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",700815.5449,190994.517
-1986,408765.0953,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",774520.9592,224134.142
-1987,435421.5443,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",839028.5387,233281.2299
-1988,387996.8056,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",766814.3468,200787.0153
-1989,332794.2056,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",660003.2248,171099.408
-1990,309071.525,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",603197.5295,166042.6563
-1991,302457.4288,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",585370.3483,166042.6563
-1992,290969.4989,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",568070.04,157944.6604
-1993,266800.3068,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",524394.7398,144350.5507
-1994,241290.1758,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",474491.9824,130613.7796
-1995,215652.3929,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",429338.1003,117008.2823
-1996,201422.3319,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",396329.0185,110194.2504
-1997,196329.9911,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",380788.7354,110194.2504
-1998,190650.1987,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",369534.7275,108012.258
-1999,181177.0657,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",351512.3061,102744.4381
-2000,191202.7236,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",358613.3258,113550.1649
-2001,193140.9468,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",362217.4496,115844.0304
-2002,198076.9194,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",369534.7275,119372.0064
-2003,167214.0558,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",331041.823,93901.34605
-2004,134109.1189,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",276509.3735,71682.36206
-2005,122611.3507,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",250196.0276,67507.90627
-2006,135826.4977,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",268337.2865,78432.99717
-2007,138567.1851,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",273758.0593,80017.44881
-2008,141231.7797,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",276509.3735,82454.34292
-2009,143753.9972,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",282095.2334,84120.03114
-2010,141847.4619,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",282095.2334,81633.9085
-2011,124724.4521,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",255250.3226,69563.8281
-2012,108682.4236,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",226386.7276,59278.38405
-2013,96204.10674,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",202804.9584,51534.15136
-2014,87225.53538,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",185349.776,46166.05192
-2015,82403.4882,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",174555.8453,43477.55035
-2016,81621.41768,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",174555.8453,42616.63717
-2017,84817.84795,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",179871.8623,44355.85513
-2018,82051.43359,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",178082.1073,41357.1252
-2019,76767.03106,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",169396.9405,37049.12449
-2020,72514.59359,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",161135.3542,34544.37471
-2021,75698.83336,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",166042.6563,36680.47954
-2022,83652.41849,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",179871.8623,41357.1252
-2023,82127.42018,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",178082.1073,40134.83743
 1983,15429,"Bluefin tuna:Spawning biomass (mt)","Spawning biomass (mt)",18895.56,11962.44
 1984,13898,"Bluefin tuna:Spawning biomass (mt)","Spawning biomass (mt)",17178.77,10617.23
 1985,14280,"Bluefin tuna:Spawning biomass (mt)","Spawning biomass (mt)",17533.16,11026.84
@@ -130,43 +57,47 @@ SElo,*DATA_TYPE*,float
 2020,104243,"Bluefin tuna:Spawning biomass (mt)","Spawning biomass (mt)",123703.9,84782.1
 2021,131729,"Bluefin tuna:Spawning biomass (mt)","Spawning biomass (mt)",160166.2,103291.8
 2022,144483,"Bluefin tuna:Spawning biomass (mt)","Spawning biomass (mt)",179430.2,109535.8
-1984,15563.52,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",49771.07,2981.463
-1985,22883.36,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",60072.42,6727.819
-1986,26607.24,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",66526.3,7899.442
-1987,23145.39,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",57735.09,7284.956
-1988,17296.79,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",43109.55,6006.438
-1989,17456.58,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",43096.72,6353.725
-1990,17164.4,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",42393.1,6248.289
-1991,16817.68,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",41506.43,6368.113
-1992,17182.37,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",42135.85,6550.569
-1993,17304.3,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",42790.74,6309.742
-1994,16382.39,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",40693.37,5722.649
-1995,16904.27,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",41790.69,5970.959
-1996,19054.59,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",45903.56,7191.8
-1997,14723.02,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",35585.77,5783.111
-1998,13089.63,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",31576.01,5421.689
-1999,13073.77,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",31320.76,5507.45
-2000,13385.87,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",31482.32,5415.997
-2001,16655.1,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",35730.3,6545.48
-2002,20884.59,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",41560.77,8664.75
-2003,16163.37,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",32720.98,7032.078
-2004,12221.29,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",26275.88,5575.071
-2005,10301.23,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",23166.76,4819.981
-2006,9369.287,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",21448.07,4271.964
-2007,8498.499,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",19170.12,3933.637
-2008,9392.25,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",21385,4351.706
-2009,11290.88,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",25888.71,5194.503
-2010,10352.96,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",24226.27,4617.471
-2011,9573.05,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",21836.56,4513.556
-2012,9650.416,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",21934.48,4568.323
-2013,9679.721,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",21966.37,4596.055
-2014,9219.312,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",20581.25,4461.684
-2015,8446.805,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",18580.01,4077.947
-2016,7485.324,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",16209.59,3550.388
-2017,6244.701,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",13145.74,2892.493
-2018,6984.063,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",14300.63,3449.599
-2019,7020.344,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",14801.09,3327.336
-2020,7367.766,"Yellowfin tuna:Spawning biomass (mt)","Spawning biomass (mt)",15772.53,3159.202
+1984,4610,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",6260,3460
+1985,7080,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",9170,5760
+1986,7550,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",9650,6280
+1987,6420,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",8140,5400
+1988,5130,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",6490,4280
+1989,5720,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",6990,4840
+1990,5220,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",6380,4420
+1991,5080,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",6200,4280
+1992,5150,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",6260,4350
+1993,5110,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",6290,4260
+1994,4620,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",5740,3820
+1995,5490,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",6630,4610
+1996,5790,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",6930,4910
+1997,4330,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",5210,3660
+1998,4620,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",5430,3940
+1999,5320,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",6180,4570
+2000,5110,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",6050,4310
+2001,6980,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",8230,5870
+2002,8830,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",10260,7560
+2003,6290,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",7230,5480
+2004,4240,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",4920,3620
+2005,4160,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",4730,3620
+2006,3200,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",3730,2720
+2007,3350,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",3880,2850
+2008,3360,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",3920,2840
+2009,4310,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",4930,3710
+2010,4040,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",4600,3520
+2011,3820,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",4360,3300
+2012,3910,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",4480,3350
+2013,4030,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",4580,3490
+2014,3850,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",4370,3350
+2015,3760,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",4250,3300
+2016,3250,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",3690,2840
+2017,2770,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",3160,2400
+2018,2820,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",3220,2450
+2019,3240,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",3740,2790
+2020,4100,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",4720,3530
+2021,4450,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",5100,3860
+2022,4590,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",5250,4010
+2023,4740,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",5440,4140
+2024,4860,"Yellowfin tuna:Spawning biomass (relative units)","Spawning biomass (mt)",5810,4030
 1975,28295,"North Pacific swordfish:Spawning biomass (mt)","Spawning biomass (mt)",46997,9593
 1976,28426,"North Pacific swordfish:Spawning biomass (mt)","Spawning biomass (mt)",44167,12685
 1977,28165,"North Pacific swordfish:Spawning biomass (mt)","Spawning biomass (mt)",41256,15074
@@ -280,4 +211,223 @@ SElo,*DATA_TYPE*,float
 2021,18550.5,"Skipjack tuna:Spawning biomass (mt)","Spawning biomass (mt)",NaN,NaN
 2022,16446.8,"Skipjack tuna:Spawning biomass (mt)","Spawning biomass (mt)",NaN,NaN
 2023,16123,"Skipjack tuna:Spawning biomass (mt)","Spawning biomass (mt)",NaN,NaN
+1994,75125.1,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",113747.5,36502.71
+1995,81704.3,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",115381.8,48026.8
+1996,93022.6,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",121836.4,64208.84
+1997,83944.6,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",108762.1,59127.08
+1998,69345.4,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",89603.96,49086.84
+1999,72937.5,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",93546.7,52328.3
+2000,63250.2,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",83360,43140.4
+2001,64140.7,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",84980.6,43300.8
+2002,62148.8,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",83212.14,41085.46
+2003,55988.4,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",74215.99,37760.81
+2004,61116.2,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",79194.38,43038.02
+2005,58102.7,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",76104.03,40101.37
+2006,49798.9,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",65776.86,33820.94
+2007,42606.8,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",56657.98,28555.62
+2008,40563.3,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",54078.19,27048.41
+2009,52410.6,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",68248.69,36572.51
+2010,54896.5,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",71883.55,37909.45
+2011,49361.7,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",65201.89,33521.51
+2012,47510.6,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",62906.03,32115.17
+2013,50896.4,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",67422.53,34370.27
+2014,53342,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",70491.26,36192.74
+2015,55549.7,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",73028.33,38071.07
+2016,54714.8,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",71944.2,37485.4
+2017,48017,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",63514.99,32519.01
+2018,43185.5,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",57962.78,28408.22
+2019,38595.6,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",52848.97,24342.23
+2020,36612.2,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",50215.23,23009.17
+2021,45807.8,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",62288.95,29326.65
+2022,71590.6,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",96512.59,46668.61
+2023,73973.5,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",100593.4,47353.56
+2024,84209.2,"Albacore:Spawning biomass (mt)","Spawning biomass (mt)",115575.1,52843.32
+1979,460468.6,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",890911.2,250196
+1979.25,451350.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",882046.5,245241.8
+1979.5,446859.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",864580.8,240385.7
+1979.75,438011.3,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",855978,233281.2
+1980,429338.1,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",839028.5,228662
+1980.25,416649.2,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",822414.7,219696
+1980.5,404335.4,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",798108.6,213203
+1980.75,396329,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",782305,206901.9
+1981,380788.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",759184.4,198789.2
+1981.25,369534.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",736747.1,190994.5
+1981.5,362217.4,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",722158.6,187212.6
+1981.75,355045.1,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",707858.9,183505.5
+1982,351512.3,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",700815.5,183505.5
+1982.25,351512.3,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",693842.3,185349.8
+1982.5,355045.1,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",693842.3,189094.1
+1982.75,358613.3,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",700815.5,192914
+1983,365857.8,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",707858.9,196811.2
+1983.25,365857.8,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",707858.9,198789.2
+1983.5,365857.8,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",707858.9,196811.2
+1983.75,362217.4,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",700815.5,194852.9
+1984,355045.1,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",693842.3,192914
+1984.25,348014.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",680103.3,189094.1
+1984.5,344551.9,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",666636.4,189094.1
+1984.75,344551.9,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",660003.2,189094.1
+1985,348014.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",660003.2,192914
+1985.25,355045.1,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",673336.2,198789.2
+1985.5,365857.8,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",686938.5,206901.9
+1985.75,380788.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",714973,217510
+1986,396329,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",744151.6,228662
+1986.25,408399,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",766814.3,235625.7
+1986.5,416649.2,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",782305,240385.7
+1986.75,420836.6,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",790167.3,240385.7
+1987,416649.2,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",790167.3,235625.7
+1987.25,408399,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",782305,228662
+1987.5,396329,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",766814.3,219696
+1987.75,380788.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",744151.6,208981.3
+1988,365857.8,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",722158.6,200787
+1988.25,348014.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",693842.3,189094.1
+1988.5,334368.8,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",666636.4,181679.6
+1988.75,321258.1,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",640497.2,176310.2
+1989,311763.4,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",615382.9,171099.4
+1989.25,299539,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",597195.6,166042.7
+1989.5,296558.6,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",585370.3,166042.7
+1989.75,290686.3,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",573779.2,166042.7
+1990,290686.3,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",568070,167711.4
+1990.25,287793.9,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",562417.6,167711.4
+1990.5,287793.9,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",556821.5,169396.9
+1990.75,284930.3,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",551281,169396.9
+1991,282095.2,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",551281,167711.4
+1991.25,282095.2,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",545795.7,166042.7
+1991.5,279288.3,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",545795.7,166042.7
+1991.75,276509.4,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",540364.9,164390.5
+1992,271034.1,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",529665,161135.4
+1992.25,265667.3,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",519176.9,156373.1
+1992.5,260406.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",514011,154817.1
+1992.75,257815.6,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",503832.9,153276.7
+1993,250196,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",493856.4,148746.7
+1993.25,245241.8,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",484077.4,145801.3
+1993.5,237993.8,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",469770.7,142914.2
+1993.75,233281.2,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",460468.6,140084.3
+1994,228662,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",451350.7,137310.5
+1994.25,221904,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",438011.3,133252.4
+1994.5,215345.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",425066.1,130613.8
+1994.75,211081.6,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",416649.2,128027.5
+1995,204843.2,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",404335.4,123007.4
+1995.25,198789.2,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",396329,120571.7
+1995.5,196811.2,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",388481.2,120571.7
+1995.75,192914,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",380788.7,119372
+1996,190994.5,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",376999.8,117008.3
+1996.25,187212.6,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",369534.7,115844
+1996.5,187212.6,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",365857.8,115844
+1996.75,187212.6,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",362217.4,117008.3
+1997,185349.8,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",358613.3,117008.3
+1997.25,183505.5,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",355045.1,115844
+1997.5,183505.5,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",351512.3,117008.3
+1997.75,181679.6,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",348014.7,115844
+1998,176310.2,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",344551.9,113550.2
+1998.25,172819,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",334368.8,109097.8
+1998.5,167711.4,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",331041.8,106937.5
+1998.75,167711.4,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",324486.8,105873.5
+1999,166042.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",324486.8,106937.5
+1999.25,167711.4,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",324486.8,109097.8
+1999.5,169396.9,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",324486.8,111301.7
+1999.75,172819,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",327747.9,114691.4
+2000,176310.2,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",331041.8,117008.3
+2000.25,174555.8,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",331041.8,117008.3
+2000.5,174555.8,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",327747.9,117008.3
+2000.75,176310.2,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",327747.9,118184.2
+2001,178082.1,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",331041.8,120571.7
+2001.25,178082.1,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",334368.8,121783.5
+2001.5,181679.6,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",337729.3,124243.7
+2001.75,183505.5,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",341123.5,126753.6
+2002,183505.5,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",341123.5,125492.3
+2002.25,176310.2,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",334368.8,120571.7
+2002.5,171099.4,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",327747.9,115844
+2002.75,161135.4,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",318061.5,108012.3
+2003,151751.6,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",305590.1,100710
+2003.25,144350.6,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",293607.8,94845.07
+2003.5,137310.5,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",279288.3,89321.72
+2003.75,129314.2,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",268337.3,83283.02
+2004,120571.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",252710.5,77652.58
+2004.25,114691.4,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",242801.6,73130.44
+2004.5,111301.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",233281.2,70969.11
+2004.75,110194.3,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",230960,71682.36
+2005,110194.3,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",228662,71682.36
+2005.25,111301.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",228662,73865.41
+2005.5,114691.4,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",233281.2,76879.92
+2005.75,118184.2,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",237993.8,80017.45
+2006,121783.5,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",242801.6,83283.02
+2006.25,124243.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",247706.5,84965.45
+2006.5,124243.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",247706.5,84965.45
+2006.75,124243.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",247706.5,84965.45
+2007,124243.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",247706.5,85819.37
+2007.25,125492.3,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",250196,86681.87
+2007.5,125492.3,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",250196,86681.87
+2007.75,126753.6,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",252710.5,88432.96
+2008,128027.5,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",252710.5,89321.72
+2008.25,128027.5,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",255250.3,90219.42
+2008.5,128027.5,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",255250.3,90219.42
+2008.75,129314.2,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",257815.6,92041.97
+2009,131926.5,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",260406.7,93901.35
+2009.25,133252.4,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",263023.9,94845.07
+2009.5,133252.4,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",265667.3,95798.28
+2009.75,133252.4,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",265667.3,94845.07
+2010,130613.8,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",263023.9,92967.01
+2010.25,129314.2,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",260406.7,91126.14
+2010.5,125492.3,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",257815.6,88432.96
+2010.75,121783.5,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",250196,85819.37
+2011,115844,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",240385.7,80017.45
+2011.25,111301.7,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",233281.2,76879.92
+2011.5,106937.5,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",226386.7,73865.41
+2011.75,103777,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",219696,71682.36
+2012,99707.88,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",213203,68871.66
+2012.25,97733.53,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",206901.9,66836.19
+2012.5,94845.07,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",200787,65512.75
+2012.75,92041.97,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",194852.9,62943.95
+2013,87553.03,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",187212.6,59874.14
+2013.25,84965.45,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",181679.6,57526.44
+2013.5,83283.02,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",178082.1,56387.34
+2013.75,81633.91,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",174555.8,55826.28
+2014,79221.26,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",169396.9,53637.3
+2014.25,78433,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",167711.4,52575.21
+2014.5,77652.58,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",164390.5,52575.21
+2014.75,77652.58,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",162754.8,52575.21
+2015,76114.95,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",161135.4,51021.38
+2015.25,76114.95,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",161135.4,51534.15
+2015.5,76879.92,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",162754.8,52052.08
+2015.75,76879.92,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",162754.8,51534.15
+2016,76114.95,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",162754.8,51021.38
+2016.25,76879.92,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",162754.8,51021.38
+2016.5,78433,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",166042.7,52575.21
+2016.75,79221.26,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",167711.4,52575.21
+2017,79221.26,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",167711.4,52052.08
+2017.25,79221.26,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",167711.4,52052.08
+2017.5,78433,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",166042.7,51021.38
+2017.75,76114.95,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",164390.5,49513.47
+2018,75357.6,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",162754.8,48533.04
+2018.25,73865.41,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",161135.4,47098.67
+2018.5,73130.44,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",159532,46630.03
+2018.75,71682.36,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",157944.7,45251.9
+2019,69563.83,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",154817.1,43477.55
+2019.25,68871.66,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",151751.6,43044.94
+2019.5,68186.37,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",150241.6,42616.64
+2019.75,66836.19,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",148746.7,41772.77
+2020,64860.88,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",145801.3,39735.49
+2020.25,64860.88,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",145801.3,40134.84
+2020.5,66171.16,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",145801.3,40945.61
+2020.75,66171.16,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",145801.3,40945.61
+2021,66836.19,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",147266.6,41357.13
+2021.25,68871.66,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",151751.6,43044.94
+2021.5,71682.36,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",154817.1,45251.9
+2021.75,73130.44,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",157944.7,46630.03
+2022,73865.41,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",157944.7,46166.05
+2022.25,74607.77,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",161135.4,46630.03
+2022.5,76114.95,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",161135.4,47572.02
+2022.75,75357.6,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",161135.4,47098.67
+2023,73865.41,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",159532,45251.9
+2023.25,73130.44,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",157944.7,45251.9
+2023.5,73130.44,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",157944.7,45251.9
+2023.75,71682.36,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",156373.1,43914.51
+2024,70262.96,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",154817.1,42616.64
+2024.25,70969.11,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",154817.1,42616.64
+2024.5,72402.78,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",157944.7,44355.86
+2024.75,75357.6,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",161135.4,46166.05
+2025,78433,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",167711.4,48533.04
+2025.25,84120.03,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",176310.2,52052.08
+2025.5,92041.97,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",189094.1,58104.59
+2025.75,101722.1,"Bigeye tuna:Spawning biomass (mt)","Spawning biomass (mt)",204843.2,65512.75
 *END_DATA*
