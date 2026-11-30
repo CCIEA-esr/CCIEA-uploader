@@ -112,6 +112,7 @@ generate_file_status <- function(esr_year,headervars,headervarsmon){
       folderarray <- append(folderarray,list(pis))
     }
   statusobj <- list()
+  Sys.setenv(TZ = "America/Los_Angeles")
   statusobj$statusupdate<-Sys.time()
   statusobj$esr_year <- esr_year
   statusobj$headervars <- headervars
