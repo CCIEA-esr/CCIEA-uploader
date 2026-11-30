@@ -197,8 +197,7 @@ get_indices <- function(esr_year,last_year,metadata_spreadsheet_folder,meta_file
   }
 
 ##---------get_file_conventions----------------------------------
-## get file naming conventions from file 'file_name' in folder 'file_folder'
-## and located in Google Drive folder named folder
+## get file naming conventions from file 'Data File Naming Conventions' in folder Google Drive folder named 'CCIEA ESR data'
 ## current file name defined in _init.R, current folder cciea_folders[2] which is "CCIEA ESR data"
 get_file_conventions <- function(file_folder,file_name){
   print(paste0("Starting get_file_conventions ",now()))
