@@ -1,5 +1,5 @@
 *GLOBAL*,Conventions,"COARDS, CF-1.6, ACDD-1.3, NCCSV-1.1"
-*GLOBAL*,history,"last updated: 2026-06-04 16:22:00"
+*GLOBAL*,history,"last updated: 2026-11-29 21:11:19"
 *GLOBAL*,title,"Highly Migratory Species Recruitment"
 *GLOBAL*,institution,"NOAA SWFSC/FRD"
 *GLOBAL*,summary,"Estimates of annual recruitment are derived from the stock assessment model. The latest (2023) stock assessment report was completed through the International Scientific Committee for Tuna and Tuna-like Species in the North Pacific Ocean (ISC). North Pacific albacore are considered to be one stock throughout the North Pacific Ocean. They are fished throughout their range by multiple countries, mostly using surface gear (troll and pole and line), as well as pelagic longlines and other gears. Their population dynamics are assessed using an age-, length- and sex-structured model (Stock Synthesis v3). The assessment model used was similar to that in the 2017 benchmark assessment, with four important changes: 1) adjusting coefficients of variation for the abundance index in 2020-21 to better reflect uncertainty surrounding disruptions from the COVID-19 pandemic, 2) adjustments to Japan longline fleet structure, 3) adjustments to adult abundance indices, and 4) adjustments to age selectivity. The full assessment is available from <a href="http://isc.fra.go.jp/reports/stock_assessments.html" target="_blank">http://isc.fra.go.jp/reports/stock_assessments.html</a>. The next benchmark assessment is expected in 2026.This index shows modeled recruitment of bigeye tuna from the 2024 benchmark stock assessment report, which was completed through the Inter-American Tropical Tuna Commission (IATTC), using Stock Synthesis V3. The assessment assumes that there is one stock of bigeye in the eastern Pacific. The reference models for the 2024 benchmark assessment of bigeye were built based on three overarching hypotheses. The regime shift in recruitment evident in the last assessment has largely disappeared, resulting from improvements to the assessment model. The bimodality in model results from the last assessment has also been resolved. Overall results of a risk analysis, based on thirty-three converged reference models, show a 46.6% probability that the spawning biomass at the beginning of 2024 is below the target reference point, and a 24.7% probability that the fishing mortality in 2021-2023 is above the target reference point. Information and model outputs were provided by Haikun Xu and Carolina Minte-Vera (IATTC). More information is available at <a href="https://www.iattc.org/en-US/Event/DetailMeeting/Meeting-SAC-15" target="_blank">https://www.iattc.org/en-US/Event/DetailMeeting/Meeting-SAC-15</a>.Estimates of annual recruitment are derived from the stock assessment model. The modeled spawning stock biomass from the latest (2021) stock assessment report was completed through the International Scientific Committee for Tuna and Tuna-like Species in the North Pacific Ocean (ISC). Blue marlin are considered to be one stock throughout the Pacific Ocean, and the majority of catch is from pelagic longlines. Their population dynamics are assessed using an age-, length- and sex-structured model (Stock Synthesis v3). The full assessment is available from <a href="http://isc.fra.go.jp/reports/stock_assessments.html" target="_blank">http://isc.fra.go.jp/reports/stock_assessments.html</a>.This index represents modeled recruitment from the latest (2024) stock assessment report, completed through the International Scientific Committee for Tuna and Tuna-like Species in the North Pacific Ocean (ISC). Pacific bluefin tuna are considered to be one stock throughout the Pacific Ocean, and are fished throughout their range by multiple countries and fishing gears. At present, the majority are caught by purse seine gear. Their population dynamics are assessed using a fully integrated age-structured model (Stock Synthesis v3). The full assessment is available from <a href="http://isc.fra.go.jp/reports/stock_assessments.html" target="_blank">http://isc.fra.go.jp/reports/stock_assessments.html</a>, and the assessment lead is Hui-Hua Lee (NOAA Fisheries). The next benchmark assessment is expected in 2026. Annual recruitment is derived from the stock assessment model, and is primarily indexed by catches from troll fisheries on age-0 juvenile fish near Japan.This index represents annual recruitment for the North Pacific swordfish stock from the latest (2023) stock assessment report, completed through the International Scientific Committee for Tuna and Tuna-like Species in the North Pacific Ocean (ISC). Stock definitions for swordfish have changed since the last assessment in 2018. The North Pacific swordfish stock area is now defined to be the waters of the North Pacific Ocean contained in the Western and Central Pacific Fisheries Commission Convention Area bounded by the equator and the waters of the Inter-American Tropical Tuna Commission Convention Area north of 10N. The highest catches of swordfish in the North Pacific are from pelagic longline gears. The North Pacific stock assessment uses Stock Synthesis, and the full assessment is available from <a href="http://isc.fra.go.jp/reports/stock_assessments.html" target="_blank">http://isc.fra.go.jp/reports/stock_assessments.html</a>.This index shows recruitment of skipjack tuna from the 2024 stock assessment model. Skipjack tuna are assumed to comprise one contiguous stock throughout the Pacific ocean. In the eastern Pacific, they are primarily fished in tropical waters, using purse seine gear. Skipjack have historically been difficult to assess with standard stock assessment methods, due to high and variable productivity, and uncertainties in natural mortality and growth. The 2024 assessment used an integrated statistical age-structured catch-at-length model in Stock Synthesis. A conservative proxy for the target biomass of spawning biomass ratio (SBR) = 0.3, and the fishing mortality corresponding to that biomass, were used as the target reference points. The reference model estimated that the current fishing mortality is below the level corresponding to the Maximum Sustainable Yield (MSY) proxy and the spawning biomass is above the dynamic level corresponding to the MSY proxy. In addition, the spawning biomass does not have a 10% or more probability of exceeding the limit. The stock assessment is completed through the Inter-American Tropical Tuna Commission (IATTC). Indices were provided by Rujia Bi and Carolina Minte-Vera (IATTC). More information is available at <a href="https://www.iattc.org/en-US/Event/DetailMeeting/Meeting-SAC-15" target="_blank">https://www.iattc.org/en-US/Event/DetailMeeting/Meeting-SAC-15</a>.This index shows annual recruitment of yellowfin tuna in the Northeast Tropical EPI spatial unit, which is a subset of the 2025 benchmark stock assessment for yellowfin tuna in the EPO(https://www.iattc.org/GetAttachment/11b8757d-ad0f-435c-b2c6-40f5658c56c0/SAC-16-03_Yellowfin-benchmark-assessment---2025.pdf)."
@@ -17,79 +17,6 @@ SEup,*DATA_TYPE*,float
 SElo,*DATA_TYPE*,float
 *END_METADATA*
 "year","index","timeseries","metric","SEup","SElo"
-1994,239937,"Albacore:Recruits (x1000)","Recruits (x1000)",282401,197473
-1995,149427,"Albacore:Recruits (x1000)","Recruits (x1000)",181064.1,117789.9
-1996,232014,"Albacore:Recruits (x1000)","Recruits (x1000)",275617.6,188410.4
-1997,195155,"Albacore:Recruits (x1000)","Recruits (x1000)",232009.4,158300.6
-1998,127084,"Albacore:Recruits (x1000)","Recruits (x1000)",154747.5,99420.5
-1999,328327,"Albacore:Recruits (x1000)","Recruits (x1000)",370697.9,285956.1
-2000,125091,"Albacore:Recruits (x1000)","Recruits (x1000)",149198.9,100983.1
-2001,214979,"Albacore:Recruits (x1000)","Recruits (x1000)",245643.7,184314.3
-2002,115502,"Albacore:Recruits (x1000)","Recruits (x1000)",132596.4,98407.6
-2003,226092,"Albacore:Recruits (x1000)","Recruits (x1000)",260007.1,192176.9
-2004,258194,"Albacore:Recruits (x1000)","Recruits (x1000)",295099,221289
-2005,178097,"Albacore:Recruits (x1000)","Recruits (x1000)",205681.5,150512.5
-2006,186195,"Albacore:Recruits (x1000)","Recruits (x1000)",216389.5,156000.5
-2007,162615,"Albacore:Recruits (x1000)","Recruits (x1000)",189417.2,135812.8
-2008,225067,"Albacore:Recruits (x1000)","Recruits (x1000)",260170.7,189963.3
-2009,201792,"Albacore:Recruits (x1000)","Recruits (x1000)",233709,169875
-2010,230510,"Albacore:Recruits (x1000)","Recruits (x1000)",265643.7,195376.3
-2011,153820,"Albacore:Recruits (x1000)","Recruits (x1000)",180101.3,127538.7
-2012,155274,"Albacore:Recruits (x1000)","Recruits (x1000)",183867.1,126680.9
-2013,221188,"Albacore:Recruits (x1000)","Recruits (x1000)",261245.5,181130.5
-2014,124967,"Albacore:Recruits (x1000)","Recruits (x1000)",152297.1,97636.9
-2015,107914,"Albacore:Recruits (x1000)","Recruits (x1000)",135539.6,80288.4
-2016,235903,"Albacore:Recruits (x1000)","Recruits (x1000)",294993.3,176812.7
-2017,432503,"Albacore:Recruits (x1000)","Recruits (x1000)",554237,310769
-2018,217506,"Albacore:Recruits (x1000)","Recruits (x1000)",310273.2,124738.8
-2019,222047,"Albacore:Recruits (x1000)","Recruits (x1000)",324700,119394
-2020,212904,"Albacore:Recruits (x1000)","Recruits (x1000)",316580,109228
-2021,210015,"Albacore:Recruits (x1000)","Recruits (x1000)",312093,107937
-1979,122433.1745,"Bigeye tuna:Recuitment","Recruitment",235625.7452,61083.67961
-1980,82105.80243,"Bigeye tuna:Recuitment","Recruitment",178082.1073,36680.47954
-1981,67984.89522,"Bigeye tuna:Recuitment","Recruitment",137310.4913,32208.96149
-1982,142792.6675,"Bigeye tuna:Recuitment","Recruitment",260406.7212,66836.19138
-1983,129248.6431,"Bigeye tuna:Recuitment","Recruitment",250196.0276,55270.79894
-1984,75199.28944,"Bigeye tuna:Recuitment","Recruitment",135944.229,39735.48913
-1985,47817.27426,"Bigeye tuna:Recuitment","Recruitment",92041.97482,24587.66074
-1986,85378.0203,"Bigeye tuna:Recuitment","Recruitment",157944.6604,44801.63889
-1987,84074.29685,"Bigeye tuna:Recuitment","Recruitment",153276.6902,44355.85513
-1988,87568.57203,"Bigeye tuna:Recuitment","Recruitment",162754.7914,48050.12424
-1989,63635.41137,"Bigeye tuna:Recuitment","Recruitment",111301.721,35954.15739
-1990,52138.54913,"Bigeye tuna:Recuitment","Recruitment",93901.34605,29732.61885
-1991,53268.62871,"Bigeye tuna:Recuitment","Recruitment",92967.01204,30031.43664
-1992,60615.44559,"Bigeye tuna:Recuitment","Recruitment",108012.258,36315.50267
-1993,74071.26996,"Bigeye tuna:Recuitment","Recruitment",128027.4535,46630.02845
-1994,86020.53978,"Bigeye tuna:Recuitment","Recruitment",145801.2978,57526.44304
-1995,67357.55313,"Bigeye tuna:Recuitment","Recruitment",108012.258,43044.9415
-1996,99280.91188,"Bigeye tuna:Recuitment","Recruitment",166042.6563,66836.19138
-1997,72058.23132,"Bigeye tuna:Recuitment","Recruitment",121783.4809,46630.02845
-1998,128496.8529,"Bigeye tuna:Recuitment","Recruitment",217509.9771,90219.4216
-1999,75897.75456,"Bigeye tuna:Recuitment","Recruitment",129314.1508,53103.59992
-2000,50813.72933,"Bigeye tuna:Recuitment","Recruitment",85819.36849,35242.21737
-2001,63019.08581,"Bigeye tuna:Recuitment","Recruitment",100709.9619,41772.77122
-2002,106286.4587,"Bigeye tuna:Recuitment","Recruitment",181679.6045,74607.77476
-2003,48535.75419,"Bigeye tuna:Recuitment","Recruitment",82454.34292,31571.18132
-2004,87319.46415,"Bigeye tuna:Recuitment","Recruitment",148746.6794,61697.5808
-2005,95643.39784,"Bigeye tuna:Recuitment","Recruitment",154817.1466,67507.90627
-2006,77097.9173,"Bigeye tuna:Recuitment","Recruitment",130613.7796,54176.3638
-2007,57533.49954,"Bigeye tuna:Recuitment","Recruitment",98715.77101,39735.48913
-2008,62503.91074,"Bigeye tuna:Recuitment","Recruitment",101722.1138,44355.85513
-2009,64157.44742,"Bigeye tuna:Recuitment","Recruitment",106937.5181,46166.05192
-2010,66140.04571,"Bigeye tuna:Recuitment","Recruitment",109097.7993,47572.01751
-2011,55081.21549,"Bigeye tuna:Recuitment","Recruitment",92041.97482,38948.67372
-2012,77382.52658,"Bigeye tuna:Recuitment","Recruitment",128027.4535,56387.34315
-2013,68542.85347,"Bigeye tuna:Recuitment","Recruitment",114691.3631,49020.80114
-2014,52441.24088,"Bigeye tuna:Recuitment","Recruitment",88432.95736,37049.12449
-2015,57975.78353,"Bigeye tuna:Recuitment","Recruitment",95798.27907,42192.59455
-2016,67915.96658,"Bigeye tuna:Recuitment","Recruitment",109097.7993,51021.37798
-2017,76273.42709,"Bigeye tuna:Recuitment","Recruitment",123007.4252,54720.8453
-2018,85068.28632,"Bigeye tuna:Recuitment","Recruitment",140084.3472,61697.5808
-2019,53839.79103,"Bigeye tuna:Recuitment","Recruitment",91126.14187,36680.47954
-2020,54013.64082,"Bigeye tuna:Recuitment","Recruitment",92967.01204,36680.47954
-2021,63946.32723,"Bigeye tuna:Recuitment","Recruitment",114691.3631,40134.83743
-2022,57523.46364,"Bigeye tuna:Recuitment","Recruitment",113550.1649,31571.18132
-2023,96263.88577,"Bigeye tuna:Recuitment","Recruitment",202804.9584,46630.02845
 1983,11827,"Bluefin tuna:Recruitment","Recruitment",13193.46,10460.54
 1984,8176,"Bluefin tuna:Recruitment","Recruitment",10333.05,6018.95
 1985,9207,"Bluefin tuna:Recruitment","Recruitment",11461.71,6952.29
@@ -130,42 +57,46 @@ SElo,*DATA_TYPE*,float
 2020,6828,"Bluefin tuna:Recruitment","Recruitment",8894.95,4761.05
 2021,8275,"Bluefin tuna:Recruitment","Recruitment",11360.08,5189.92
 2022,11467,"Bluefin tuna:Recruitment","Recruitment",17553.54,5380.46
-1984,1409273,"Yellowfin tuna:Recruitment","Recruitment",3079301,654547.2
-1985,1198399,"Yellowfin tuna:Recruitment","Recruitment",2355989,705631.5
-1986,1297837,"Yellowfin tuna:Recruitment","Recruitment",2637992,674793.9
-1987,1209255,"Yellowfin tuna:Recruitment","Recruitment",2319956,716673.9
-1988,1363102,"Yellowfin tuna:Recruitment","Recruitment",2698211,795284.8
-1989,1294066,"Yellowfin tuna:Recruitment","Recruitment",2654029,681214.8
-1990,1178998,"Yellowfin tuna:Recruitment","Recruitment",2468266,591232.6
-1991,1032157,"Yellowfin tuna:Recruitment","Recruitment",2031767,562535.9
-1992,1304619,"Yellowfin tuna:Recruitment","Recruitment",2651291,699801
-1993,1476699,"Yellowfin tuna:Recruitment","Recruitment",3001893,783078
-1994,871238.8,"Yellowfin tuna:Recruitment","Recruitment",1657758,520498.5
-1995,1063234,"Yellowfin tuna:Recruitment","Recruitment",1975619,667294.4
-1996,1132275,"Yellowfin tuna:Recruitment","Recruitment",2159202,644302.5
-1997,1030252,"Yellowfin tuna:Recruitment","Recruitment",1857180,631357.1
-1998,1369656,"Yellowfin tuna:Recruitment","Recruitment",2295236,810707.4
-1999,2035279,"Yellowfin tuna:Recruitment","Recruitment",3308169,1244589
-2000,1094839,"Yellowfin tuna:Recruitment","Recruitment",1763885,727945.7
-2001,1142496,"Yellowfin tuna:Recruitment","Recruitment",1922451,767977.3
-2002,922452,"Yellowfin tuna:Recruitment","Recruitment",1589854,608436.3
-2003,924689.3,"Yellowfin tuna:Recruitment","Recruitment",1558045,621738.4
-2004,598155.6,"Yellowfin tuna:Recruitment","Recruitment",1032929,384056.3
-2005,825547.1,"Yellowfin tuna:Recruitment","Recruitment",1480983,528028.7
-2006,973117.9,"Yellowfin tuna:Recruitment","Recruitment",1855196,560720.5
-2007,794432.2,"Yellowfin tuna:Recruitment","Recruitment",1398207,528500.5
-2008,856294,"Yellowfin tuna:Recruitment","Recruitment",1486857,562678.2
-2009,781654.9,"Yellowfin tuna:Recruitment","Recruitment",1399636,494584.8
-2010,790273.5,"Yellowfin tuna:Recruitment","Recruitment",1356377,534279.8
-2011,795319.1,"Yellowfin tuna:Recruitment","Recruitment",1382154,521701.1
-2012,757525.6,"Yellowfin tuna:Recruitment","Recruitment",1273070,502494
-2013,711983.7,"Yellowfin tuna:Recruitment","Recruitment",1108335,502941.8
-2014,608772.9,"Yellowfin tuna:Recruitment","Recruitment",911885,423367.8
-2015,842962.6,"Yellowfin tuna:Recruitment","Recruitment",1267655,617476
-2016,714256.1,"Yellowfin tuna:Recruitment","Recruitment",1107587,487459.8
-2017,808253.7,"Yellowfin tuna:Recruitment","Recruitment",1243886,563772.3
-2018,978221.8,"Yellowfin tuna:Recruitment","Recruitment",1798578,488062.5
-2019,1486848,"Yellowfin tuna:Recruitment","Recruitment",3226259,246326.1
+1984,31015573,"Yellowfin tuna:Recruitment","Recruitment",791943018,1178791
+1985,27784809,"Yellowfin tuna:Recruitment","Recruitment",695401546,1088161
+1986,31015573,"Yellowfin tuna:Recruitment","Recruitment",776261495,1239229
+1987,34969961,"Yellowfin tuna:Recruitment","Recruitment",866523684,1397227
+1988,31642129,"Yellowfin tuna:Recruitment","Recruitment",791943018,1251683
+1989,26429728,"Yellowfin tuna:Recruitment","Recruitment",654904512,1056001
+1990,26695351,"Yellowfin tuna:Recruitment","Recruitment",668134461,1056001
+1991,28346100,"Yellowfin tuna:Recruitment","Recruitment",709449589,1099098
+1992,25648612,"Yellowfin tuna:Recruitment","Recruitment",648388103,994505
+1993,28918729,"Yellowfin tuna:Recruitment","Recruitment",738402776,1099098
+1994,22297832,"Yellowfin tuna:Recruitment","Recruitment",563681537,873270
+1995,26429728,"Yellowfin tuna:Recruitment","Recruitment",654904512,1056001
+1996,29799435,"Yellowfin tuna:Recruitment","Recruitment",745823847,1202604
+1997,29502926,"Yellowfin tuna:Recruitment","Recruitment",731055545,1178791
+1998,32933469,"Yellowfin tuna:Recruitment","Recruitment",816061273,1329083
+1999,51649961,"Yellowfin tuna:Recruitment","Recruitment",1332070053,2002686
+2000,29502926,"Yellowfin tuna:Recruitment","Recruitment",745823847,1178791
+2001,32605776,"Yellowfin tuna:Recruitment","Recruitment",807941328,1329083
+2002,27234633,"Yellowfin tuna:Recruitment","Recruitment",674849324,1121301
+2003,22297832,"Yellowfin tuna:Recruitment","Recruitment",552519895,899865
+2004,16852339,"Yellowfin tuna:Recruitment","Recruitment",417585554,686938
+2005,20378684,"Yellowfin tuna:Recruitment","Recruitment",515166136,798109
+2006,19579624,"Yellowfin tuna:Recruitment","Recruitment",499940675,774521
+2007,22075965,"Yellowfin tuna:Recruitment","Recruitment",563681537,882046
+2008,23207824,"Yellowfin tuna:Recruitment","Recruitment",586685817,918043
+2009,19000959,"Yellowfin tuna:Recruitment","Recruitment",480337721,759184
+2010,21423521,"Yellowfin tuna:Recruitment","Recruitment",547022230,839029
+2011,22297832,"Yellowfin tuna:Recruitment","Recruitment",575068660,873270
+2012,18439396,"Yellowfin tuna:Recruitment","Recruitment",466141596,744152
+2013,20790361,"Yellowfin tuna:Recruitment","Recruitment",520343641,839029
+2014,17540096,"Yellowfin tuna:Recruitment","Recruitment",434627543,722159
+2015,19000959,"Yellowfin tuna:Recruitment","Recruitment",466141596,798109
+2016,17021708,"Yellowfin tuna:Recruitment","Recruitment",421782358,700816
+2017,22297832,"Yellowfin tuna:Recruitment","Recruitment",563681537,908909
+2018,20378684,"Yellowfin tuna:Recruitment","Recruitment",530855280,798109
+2019,19776403,"Yellowfin tuna:Recruitment","Recruitment",515166136,766814
+2020,20583493,"Yellowfin tuna:Recruitment","Recruitment",525573182,814231
+2021,34622004,"Yellowfin tuna:Recruitment","Recruitment",884028624,1397227
+2022,20999307,"Yellowfin tuna:Recruitment","Recruitment",525573182,864581
+2023,25648612,"Yellowfin tuna:Recruitment","Recruitment",622964442,1066614
 1975,777,"North Pacific swordfish:Recruits (x1000)","Recruits (x1000)",1050,504
 1976,768,"North Pacific swordfish:Recruits (x1000)","Recruits (x1000)",1023,513
 1977,704,"North Pacific swordfish:Recruits (x1000)","Recruits (x1000)",930,478
@@ -280,4 +211,223 @@ SElo,*DATA_TYPE*,float
 2021,43438.21,"Skipjack tuna:Recruitment","Recruitment",NaN,NaN
 2022,47669.38,"Skipjack tuna:Recruitment","Recruitment",NaN,NaN
 2023,63268.1,"Skipjack tuna:Recruitment","Recruitment",NaN,NaN
+1994,251376,"Albacore:Recruits (x1000)","Recruits (x1000)",124553.4,45312.13
+1995,124419,"Albacore:Recruits (x1000)","Recruits (x1000)",122835.1,54345.96
+1996,251881,"Albacore:Recruits (x1000)","Recruits (x1000)",126555.9,68374.55
+1997,142027,"Albacore:Recruits (x1000)","Recruits (x1000)",112633.3,62563.16
+1998,133618,"Albacore:Recruits (x1000)","Recruits (x1000)",92724.84,51860.8
+1999,261770,"Albacore:Recruits (x1000)","Recruits (x1000)",96612.77,55063.93
+2000,163737,"Albacore:Recruits (x1000)","Recruits (x1000)",86745.32,46118.77
+2001,137326,"Albacore:Recruits (x1000)","Recruits (x1000)",88569.6,46449.68
+2002,107313,"Albacore:Recruits (x1000)","Recruits (x1000)",87004.18,44394.11
+2003,158135,"Albacore:Recruits (x1000)","Recruits (x1000)",77361.71,40520.05
+2004,232588,"Albacore:Recruits (x1000)","Recruits (x1000)",82015.91,45542.26
+2005,142029,"Albacore:Recruits (x1000)","Recruits (x1000)",79053.25,42704.43
+2006,136126,"Albacore:Recruits (x1000)","Recruits (x1000)",68492.46,36207.35
+2007,154999,"Albacore:Recruits (x1000)","Recruits (x1000)",59116.03,30708.07
+2008,187646,"Albacore:Recruits (x1000)","Recruits (x1000)",56467.99,29138.3
+2009,162067,"Albacore:Recruits (x1000)","Recruits (x1000)",70776.59,38810.45
+2010,209520,"Albacore:Recruits (x1000)","Recruits (x1000)",74663,40363.04
+2011,147808,"Albacore:Recruits (x1000)","Recruits (x1000)",67894.53,35887.69
+2012,100529,"Albacore:Recruits (x1000)","Recruits (x1000)",65549.97,34435.67
+2013,140312,"Albacore:Recruits (x1000)","Recruits (x1000)",70266.72,36865.87
+2014,85268.8,"Albacore:Recruits (x1000)","Recruits (x1000)",73412.1,38758.86
+2015,90763.3,"Albacore:Recruits (x1000)","Recruits (x1000)",75938.76,40634.97
+2016,188239,"Albacore:Recruits (x1000)","Recruits (x1000)",74815.48,40014.57
+2017,297780,"Albacore:Recruits (x1000)","Recruits (x1000)",66165.5,34846.44
+2018,56436.9,"Albacore:Recruits (x1000)","Recruits (x1000)",60650.1,30749.95
+2019,291914,"Albacore:Recruits (x1000)","Recruits (x1000)",55657.82,26763.9
+2020,152108,"Albacore:Recruits (x1000)","Recruits (x1000)",52913.09,25333.11
+2021,128823,"Albacore:Recruits (x1000)","Recruits (x1000)",65448.71,32061.05
+2022,314422,"Albacore:Recruits (x1000)","Recruits (x1000)",101127.5,50680.7
+2023,186741,"Albacore:Recruits (x1000)","Recruits (x1000)",105698,51770.87
+2024,180291,"Albacore:Recruits (x1000)","Recruits (x1000)",121812.3,58214.08
+1979,23860.99,"Bigeye tuna:Recuitment","Recruitment",92967.01,6438.172
+1979.25,29143.87,"Bigeye tuna:Recuitment","Recruitment",133252.4,6904.993
+1979.5,32859.63,"Bigeye tuna:Recuitment","Recruitment",196811.2,6974.389
+1979.75,29436.77,"Bigeye tuna:Recuitment","Recruitment",178082.1,6568.232
+1980,23388.51,"Bigeye tuna:Recuitment","Recruitment",106937.5,6124.179
+1980.25,18958.35,"Bigeye tuna:Recuitment","Recruitment",73865.41,5486.249
+1980.5,16155.24,"Bigeye tuna:Recuitment","Recruitment",56954.05,5014.054
+1980.75,14617.87,"Bigeye tuna:Recuitment","Recruitment",48533.04,4675.073
+1981,14044.69,"Bigeye tuna:Recuitment","Recruitment",45706.69,4536.903
+1981.25,14472.42,"Bigeye tuna:Recuitment","Recruitment",47572.02,4675.073
+1981.5,16481.6,"Bigeye tuna:Recuitment","Recruitment",56387.34,5064.446
+1981.75,20537.34,"Bigeye tuna:Recuitment","Recruitment",78433,5825.499
+1982,27446.67,"Bigeye tuna:Recuitment","Recruitment",140084.3,6310.688
+1982.25,37797.57,"Bigeye tuna:Recuitment","Recruitment",358613.3,6063.242
+1982.5,37797.57,"Bigeye tuna:Recuitment","Recruitment",351512.3,5377.614
+1982.75,32208.96,"Bigeye tuna:Recuitment","Recruitment",190994.5,6063.242
+1983,37049.12,"Bigeye tuna:Recuitment","Recruitment",206901.9,7186.791
+1983.25,44801.64,"Bigeye tuna:Recuitment","Recruitment",179871.9,9320.765
+1983.5,20537.34,"Bigeye tuna:Recuitment","Recruitment",85819.37,6124.179
+1983.75,14764.78,"Bigeye tuna:Recuitment","Recruitment",48050.12,5115.344
+1984,12835.88,"Bigeye tuna:Recuitment","Recruitment",38561.13,4582.5
+1984.25,14328.42,"Bigeye tuna:Recuitment","Recruitment",42192.59,4914.769
+1984.5,22026.47,"Bigeye tuna:Recuitment","Recruitment",62317.65,8103.084
+1984.75,20332.99,"Bigeye tuna:Recuitment","Recruitment",62943.95,6374.112
+1985,10404.57,"Bigeye tuna:Recuitment","Recruitment",31888.48,3789.54
+1985.25,8955.293,"Bigeye tuna:Recuitment","Recruitment",25336.47,3361.021
+1985.5,10614.75,"Bigeye tuna:Recuitment","Recruitment",30333.26,3944.194
+1985.75,13766.59,"Bigeye tuna:Recuitment","Recruitment",41357.13,4914.769
+1986,16983.54,"Bigeye tuna:Recuitment","Recruitment",53637.3,5884.047
+1986.25,17854.31,"Bigeye tuna:Recuitment","Recruitment",59874.14,5767.535
+1986.5,22471.43,"Bigeye tuna:Recuitment","Recruitment",80017.45,6974.389
+1986.75,25084.36,"Bigeye tuna:Recuitment","Recruitment",89321.72,7863.602
+1987,19148.89,"Bigeye tuna:Recuitment","Recruitment",64860.88,6124.179
+1987.25,16317.61,"Bigeye tuna:Recuitment","Recruitment",51534.15,5431.66
+1987.5,18958.35,"Bigeye tuna:Recuitment","Recruitment",59278.38,6247.896
+1987.75,24587.66,"Bigeye tuna:Recuitment","Recruitment",76114.95,8690.624
+1988,22471.43,"Bigeye tuna:Recuitment","Recruitment",70969.11,7785.357
+1988.25,19341.34,"Bigeye tuna:Recuitment","Recruitment",58688.55,6634.244
+1988.5,23155.79,"Bigeye tuna:Recuitment","Recruitment",62943.95,9701.153
+1988.75,16814.55,"Bigeye tuna:Recuitment","Recruitment",49513.47,5064.446
+1989,8349.86,"Bigeye tuna:Recuitment","Recruitment",24100.79,3361.021
+1989.25,8955.293,"Bigeye tuna:Recuitment","Recruitment",23388.51,3463.379
+1989.5,21162.8,"Bigeye tuna:Recuitment","Recruitment",44355.86,8184.521
+1989.75,23860.99,"Bigeye tuna:Recuitment","Recruitment",59874.14,7259.019
+1990,10829.18,"Bigeye tuna:Recuitment","Recruitment",31571.18,4359.009
+1990.25,9897.129,"Bigeye tuna:Recuitment","Recruitment",26370.47,4105.16
+1990.5,13095.19,"Bigeye tuna:Recuitment","Recruitment",32208.96,5541.386
+1990.75,15994.5,"Bigeye tuna:Recuitment","Recruitment",39340.11,7405.661
+1991,11968.1,"Bigeye tuna:Recuitment","Recruitment",32208.96,5014.054
+1991.25,9701.153,"Bigeye tuna:Recuitment","Recruitment",25336.47,4146.418
+1991.5,11384.41,"Bigeye tuna:Recuitment","Recruitment",28282.54,4628.555
+1991.75,19148.89,"Bigeye tuna:Recuitment","Recruitment",41772.77,8866.186
+1992,16481.6,"Bigeye tuna:Recuitment","Recruitment",42192.59,6502.877
+1992.25,10721.43,"Bigeye tuna:Recuitment","Recruitment",28853.89,4491.761
+1992.5,12708.17,"Bigeye tuna:Recuitment","Recruitment",31571.18,5377.614
+1992.75,18214.99,"Bigeye tuna:Recuitment","Recruitment",42192.59,8604.151
+1993,15677.78,"Bigeye tuna:Recuitment","Recruitment",40538.2,6634.244
+1993.25,13629.61,"Bigeye tuna:Recuitment","Recruitment",35596.41,5767.535
+1993.5,16983.54,"Bigeye tuna:Recuitment","Recruitment",39735.49,7115.281
+1993.75,23155.79,"Bigeye tuna:Recuitment","Recruitment",53103.6,11614.39
+1994,13629.61,"Bigeye tuna:Recuitment","Recruitment",36315.5,5541.386
+1994.25,12332.58,"Bigeye tuna:Recuitment","Recruitment",30638.11,5166.754
+1994.5,28566.79,"Bigeye tuna:Recuitment","Recruitment",53103.6,13493.99
+1994.75,27173.57,"Bigeye tuna:Recuitment","Recruitment",61083.68,8103.084
+1995,9604.625,"Bigeye tuna:Recuitment","Recruitment",25848.3,3944.194
+1995.25,10301.04,"Bigeye tuna:Recuitment","Recruitment",24834.77,4582.5
+1995.5,18769.72,"Bigeye tuna:Recuitment","Recruitment",38561.13,9228.022
+1995.75,26370.47,"Bigeye tuna:Recuitment","Recruitment",52575.21,13766.59
+1996,22925.38,"Bigeye tuna:Recuitment","Recruitment",51534.15,10938.02
+1996.25,21375.49,"Bigeye tuna:Recuitment","Recruitment",49513.47,9897.129
+1996.5,27446.67,"Bigeye tuna:Recuitment","Recruitment",57526.44,14044.69
+1996.75,22247.84,"Bigeye tuna:Recuitment","Recruitment",52575.21,10198.54
+1997,12456.53,"Bigeye tuna:Recuitment","Recruitment",33189.87,5115.344
+1997.25,18958.35,"Bigeye tuna:Recuitment","Recruitment",42192.59,9509.057
+1997.5,21375.49,"Bigeye tuna:Recuitment","Recruitment",47098.67,10614.75
+1997.75,16155.24,"Bigeye tuna:Recuitment","Recruitment",42192.59,6374.112
+1998,28566.79,"Bigeye tuna:Recuitment","Recruitment",64860.88,12964.89
+1998.25,38948.67,"Bigeye tuna:Recuitment","Recruitment",83283.02,17154.23
+1998.5,37797.57,"Bigeye tuna:Recuitment","Recruitment",93901.35,9414.44
+1998.75,19535.72,"Bigeye tuna:Recuitment","Recruitment",55270.8,8184.521
+1999,11047.95,"Bigeye tuna:Recuitment","Recruitment",29143.87,4536.903
+1999.25,14472.42,"Bigeye tuna:Recuitment","Recruitment",33189.87,5324.106
+1999.5,28001.13,"Bigeye tuna:Recuitment","Recruitment",61083.68,16317.61
+1999.75,17326.63,"Bigeye tuna:Recuitment","Recruitment",43477.55,6974.389
+2000,8266.777,"Bigeye tuna:Recuitment","Recruitment",20952.22,3904.949
+2000.25,7331.974,"Bigeye tuna:Recuitment","Recruitment",17154.23,3361.021
+2000.5,18033.74,"Bigeye tuna:Recuitment","Recruitment",34200.65,10198.54
+2000.75,14472.42,"Bigeye tuna:Recuitment","Recruitment",32532.67,7631.197
+2001,8690.624,"Bigeye tuna:Recuitment","Recruitment",20130.67,4359.009
+2001.25,10829.18,"Bigeye tuna:Recuitment","Recruitment",22471.43,5825.499
+2001.5,13629.61,"Bigeye tuna:Recuitment","Recruitment",27446.67,6700.919
+2001.75,26370.47,"Bigeye tuna:Recuitment","Recruitment",48533.04,15367.34
+2002,19148.89,"Bigeye tuna:Recuitment","Recruitment",39735.49,8955.293
+2002.25,20743.74,"Bigeye tuna:Recuitment","Recruitment",49020.8,5218.681
+2002.5,28282.54,"Bigeye tuna:Recuitment","Recruitment",53637.3,12708.17
+2002.75,33523.43,"Bigeye tuna:Recuitment","Recruitment",73130.44,12835.88
+2003,8266.777,"Bigeye tuna:Recuitment","Recruitment",22697.27,3327.578
+2003.25,8433.777,"Bigeye tuna:Recuitment","Recruitment",20130.67,4023.872
+2003.5,11047.95,"Bigeye tuna:Recuitment","Recruitment",23860.99,5324.106
+2003.75,19148.89,"Bigeye tuna:Recuitment","Recruitment",38561.13,9798.651
+2004,20332.99,"Bigeye tuna:Recuitment","Recruitment",45251.9,9897.129
+2004.25,30638.11,"Bigeye tuna:Recuitment","Recruitment",59278.38,16983.54
+2004.5,23388.51,"Bigeye tuna:Recuitment","Recruitment",53637.3,8777.966
+2004.75,9320.765,"Bigeye tuna:Recuitment","Recruitment",23860.99,4146.418
+2005,9604.625,"Bigeye tuna:Recuitment","Recruitment",21590.31,4628.555
+2005.25,18582.95,"Bigeye tuna:Recuitment","Recruitment",35596.41,10198.54
+2005.5,30031.44,"Bigeye tuna:Recuitment","Recruitment",53637.3,16317.61
+2005.75,34200.65,"Bigeye tuna:Recuitment","Recruitment",70262.96,19930.37
+2006,12209.87,"Bigeye tuna:Recuitment","Recruitment",29143.87,5767.535
+2006.25,22471.43,"Bigeye tuna:Recuitment","Recruitment",46166.05,13904.95
+2006.5,13766.59,"Bigeye tuna:Recuitment","Recruitment",30946.03,6836.287
+2006.75,25336.47,"Bigeye tuna:Recuitment","Recruitment",50011.09,15994.5
+2007,14617.87,"Bigeye tuna:Recuitment","Recruitment",32532.67,7480.089
+2007.25,16481.6,"Bigeye tuna:Recuitment","Recruitment",35242.22,8777.966
+2007.5,16647.24,"Bigeye tuna:Recuitment","Recruitment",36315.5,9228.022
+2007.75,7707.892,"Bigeye tuna:Recuitment","Recruitment",18769.72,3533.344
+2008,6568.232,"Bigeye tuna:Recuitment","Recruitment",15214.44,3071.742
+2008.25,15521.79,"Bigeye tuna:Recuitment","Recruitment",30333.26,8604.151
+2008.5,19930.37,"Bigeye tuna:Recuitment","Recruitment",40134.84,11271.13
+2008.75,18214.99,"Bigeye tuna:Recuitment","Recruitment",38561.13,9509.057
+2009,20537.34,"Bigeye tuna:Recuitment","Recruitment",40945.61,11731.12
+2009.25,16155.24,"Bigeye tuna:Recuitment","Recruitment",34544.37,8604.151
+2009.5,11384.41,"Bigeye tuna:Recuitment","Recruitment",26903.19,5431.66
+2009.75,11614.39,"Bigeye tuna:Recuitment","Recruitment",25591.1,5825.499
+2010,14472.42,"Bigeye tuna:Recuitment","Recruitment",28853.89,7863.602
+2010.25,14328.42,"Bigeye tuna:Recuitment","Recruitment",29143.87,7331.974
+2010.5,22247.84,"Bigeye tuna:Recuitment","Recruitment",44801.64,13766.59
+2010.75,11731.12,"Bigeye tuna:Recuitment","Recruitment",28566.79,5431.66
+2011,10829.18,"Bigeye tuna:Recuitment","Recruitment",24343.01,5431.66
+2011.25,10721.43,"Bigeye tuna:Recuitment","Recruitment",24587.66,5218.681
+2011.5,15063.05,"Bigeye tuna:Recuitment","Recruitment",32208.96,8022.457
+2011.75,16481.6,"Bigeye tuna:Recuitment","Recruitment",34544.37,8866.186
+2012,18214.99,"Bigeye tuna:Recuitment","Recruitment",35596.41,10404.57
+2012.25,15521.79,"Bigeye tuna:Recuitment","Recruitment",32859.63,7707.892
+2012.5,25336.47,"Bigeye tuna:Recuitment","Recruitment",51534.15,15063.05
+2012.75,16317.61,"Bigeye tuna:Recuitment","Recruitment",37421.47,7555.265
+2013,8433.777,"Bigeye tuna:Recuitment","Recruitment",20332.99,3751.834
+2013.25,14913.17,"Bigeye tuna:Recuitment","Recruitment",30638.11,7863.602
+2013.5,21807.3,"Bigeye tuna:Recuitment","Recruitment",42616.64,12088.38
+2013.75,19148.89,"Bigeye tuna:Recuitment","Recruitment",42192.59,8866.186
+2014,7115.281,"Bigeye tuna:Recuitment","Recruitment",17676.65,3229.233
+2014.25,9798.651,"Bigeye tuna:Recuitment","Recruitment",20743.74,5324.106
+2014.5,14764.78,"Bigeye tuna:Recuitment","Recruitment",28853.89,8433.777
+2014.75,17326.63,"Bigeye tuna:Recuitment","Recruitment",35242.22,10509.13
+2015,13226.8,"Bigeye tuna:Recuitment","Recruitment",27446.67,7555.265
+2015.25,9701.153,"Bigeye tuna:Recuitment","Recruitment",20537.34,5218.681
+2015.5,12456.53,"Bigeye tuna:Recuitment","Recruitment",24587.66,7115.281
+2015.75,19732.06,"Bigeye tuna:Recuitment","Recruitment",37049.12,12581.72
+2016,20130.67,"Bigeye tuna:Recuitment","Recruitment",37797.57,12708.17
+2016.25,15214.44,"Bigeye tuna:Recuitment","Recruitment",29436.77,8955.293
+2016.5,12835.88,"Bigeye tuna:Recuitment","Recruitment",25848.3,7115.281
+2016.75,15367.34,"Bigeye tuna:Recuitment","Recruitment",30638.11,8777.966
+2017,13629.61,"Bigeye tuna:Recuitment","Recruitment",26635.49,7785.357
+2017.25,20537.34,"Bigeye tuna:Recuitment","Recruitment",38177.44,12708.17
+2017.5,15994.5,"Bigeye tuna:Recuitment","Recruitment",32859.63,8349.86
+2017.75,21162.8,"Bigeye tuna:Recuitment","Recruitment",42616.64,11968.1
+2018,12332.58,"Bigeye tuna:Recuitment","Recruitment",28282.54,5943.182
+2018.25,18958.35,"Bigeye tuna:Recuitment","Recruitment",38561.13,10097.06
+2018.5,24100.79,"Bigeye tuna:Recuitment","Recruitment",48533.04,13629.61
+2018.75,22697.27,"Bigeye tuna:Recuitment","Recruitment",46630.03,12456.53
+2019,12332.58,"Bigeye tuna:Recuitment","Recruitment",28001.13,5767.535
+2019.25,18214.99,"Bigeye tuna:Recuitment","Recruitment",36315.5,10198.54
+2019.5,14328.42,"Bigeye tuna:Recuitment","Recruitment",31888.48,7044.483
+2019.75,10614.75,"Bigeye tuna:Recuitment","Recruitment",26108.08,4491.761
+2020,11614.39,"Bigeye tuna:Recuitment","Recruitment",26903.19,5324.106
+2020.25,16647.24,"Bigeye tuna:Recuitment","Recruitment",35242.22,8955.293
+2020.5,15677.78,"Bigeye tuna:Recuitment","Recruitment",34200.65,8433.777
+2020.75,9604.625,"Bigeye tuna:Recuitment","Recruitment",22471.43,4582.5
+2021,6502.877,"Bigeye tuna:Recuitment","Recruitment",15063.05,3041.177
+2021.25,13904.95,"Bigeye tuna:Recuitment","Recruitment",27722.51,8184.521
+2021.5,17154.23,"Bigeye tuna:Recuitment","Recruitment",34544.37,9701.153
+2021.75,21375.49,"Bigeye tuna:Recuitment","Recruitment",43477.55,12332.58
+2022,15521.79,"Bigeye tuna:Recuitment","Recruitment",34544.37,7863.602
+2022.25,18398.05,"Bigeye tuna:Recuitment","Recruitment",40538.2,9509.057
+2022.5,18398.05,"Bigeye tuna:Recuitment","Recruitment",44355.86,8777.966
+2022.75,15521.79,"Bigeye tuna:Recuitment","Recruitment",39735.49,6904.993
+2023,23155.79,"Bigeye tuna:Recuitment","Recruitment",53637.3,11271.13
+2023.25,34891.55,"Bigeye tuna:Recuitment","Recruitment",82454.34,17326.63
+2023.5,37797.57,"Bigeye tuna:Recuitment","Recruitment",91126.14,18769.72
+2023.75,23860.99,"Bigeye tuna:Recuitment","Recruitment",61697.58,10614.75
+2024,11384.41,"Bigeye tuna:Recuitment","Recruitment",30638.11,4628.555
+2024.25,15214.44,"Bigeye tuna:Recuitment","Recruitment",37421.47,6904.993
+2024.5,13629.61,"Bigeye tuna:Recuitment","Recruitment",34891.55,5825.499
+2024.75,10938.02,"Bigeye tuna:Recuitment","Recruitment",29436.77,4402.818
+2025,9228.022,"Bigeye tuna:Recuitment","Recruitment",25336.47,3533.344
+2025.25,9320.765,"Bigeye tuna:Recuitment","Recruitment",26903.19,3463.379
+2025.5,11849.01,"Bigeye tuna:Recuitment","Recruitment",37421.47,3904.949
+2025.75,17854.31,"Bigeye tuna:Recuitment","Recruitment",65512.75,5064.446
 *END_DATA*
