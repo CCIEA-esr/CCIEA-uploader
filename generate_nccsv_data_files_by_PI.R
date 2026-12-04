@@ -65,6 +65,7 @@ if (nrow(pi_meta) > 0 && PI_id %in% names(newfilearray)) {  ## process this PI
 # files uploaded for this PI according to cciea uploader json file:
   infilelist <- names(status_files)
 # find the dataset for each uploaded file
+# this works for two erddap id's in the same file, but not for multiple files combined into the same erddap_id (ie streamflow)
   for (idf in seq_along(infilelist)){
     dset_df <- meta_df %>% filter(PI_ID == PI_id, serve_flag == "1", cciea_filename == infilelist[idf])
     dsetfilelist <- unique(dset_df$cciea_filename)  # list of cciea file names for this PI and erddap dataset id in metadata spreadsheet
