@@ -77,18 +77,18 @@ if (nrow(pi_meta) > 0 && PI_id %in% names(newfilearray)) {  ## process this PI
       }
     }
     eid <- unique(dset_df$ERDDAP_Dataset_ID)
-# case where there are two erddap id's in the same data file
+    # case where there are two erddap id's in the same data file
     for (idff in seq_along(eid)){
-    if(str_ends(eid[idff], "_ND")){
-      print(paste(eid[idff]," is a private dataset, don't serve it in ERDDAP"))
-      next
-      }
+      if(str_ends(eid[idff], "_ND")){
+        print(paste(eid[idff]," is a private dataset, don't serve it in ERDDAP"))
+        next
+        }
 
-    outdir <- file.path(nccsvoutpath, PI_id)
-    if (!dir.exists(outdir)) dir.create(outdir, recursive = TRUE)
-    outfile <- file.path(outdir, paste0(eid[idff], ".csv"))
+      outdir <- file.path(nccsvoutpath, PI_id)
+      if (!dir.exists(outdir)) dir.create(outdir, recursive = TRUE)
+      outfile <- file.path(outdir, paste0(eid[idff], ".csv"))
     
-    # Check column requirements across all files in this dataset
+      # Check column requirements across all files in this dataset
         pifilestatus <- list()
         for (idx in seq_along(dsetfilelist)) {
           fname <- dsetfilelist[idx]
@@ -101,52 +101,52 @@ if (nrow(pi_meta) > 0 && PI_id %in% names(newfilearray)) {  ## process this PI
           fpath <- file.path(inpath, infilelist[idf])
           if (!file.exists(fpath)) stop(paste("Something is wrong, file not found", infilelist[idf]))
     
-    has_metric <- FALSE
-    has_se <- FALSE    
-   # check consistency of header across all files (usually only one file)
-   #   multiple files in a dataset mostly applies just to bird data
-    for (fname in pifilestatus) {
-      fpath <- file.path(inpath, fname$infile)
-      # If one file has SEup/SElo, then need to add a value (compute?) or missing to all files
-      # Look at each file to see if it already has SEup/SElo before proceeding
-      header <- names(read_csv(fpath, n_max = 0, show_col_types = FALSE))
-      if ("metric" %in% header) has_metric <- TRUE
-      if (all(c("SEup", "SElo") %in% header)) has_se <- TRUE
-      }
+      has_metric <- FALSE
+      has_se <- FALSE    
+      # check consistency of header across all files (usually only one file)
+      #   multiple files in a dataset mostly applies just to bird data
+      for (fname in pifilestatus) {
+        fpath <- file.path(inpath, fname$infile)
+        # If one file has SEup/SElo, then need to add a value (compute?) or missing to all files
+        # Look at each file to see if it already has SEup/SElo before proceeding
+        header <- names(read_csv(fpath, n_max = 0, show_col_types = FALSE))
+        if ("metric" %in% header) has_metric <- TRUE
+        if (all(c("SEup", "SElo") %in% header)) has_se <- TRUE
+        }
     
-    # Process and Merge Data
-    combined_data <- data.frame() # gather all data for this erddap dataset id
-    meta_collect <- list()  # gather all metadata as an array for this erddap dataset id, metadata for each indicator is potentially different
+     # Process and Merge Data
+     combined_data <- data.frame() # gather all data for this erddap dataset id
+     meta_collect <- list()  # gather all metadata as an array for this erddap dataset id, metadata for each indicator is potentially different
     
-    for (pifile in pifilestatus) {  # loop through files for this dataset, collect data
-      iname <- pifile$infile  # input file name: read this file
-    cat(iname, "\n")
-      mname <- pifile$metafile # file name established in loop above for cciea_filename in metadata spreadsheet for this indicator: use this file name to find metadata
-      fpath <- file.path(inpath, iname)
-      # some PI's duplicate the time column (eg oc_nph_jf_A.csv). tell read_csv not to try to fix this by default
-      raw_data <- read_csv(fpath, show_col_types = FALSE, name_repair = "minimal")
-      # now rename the duplicate columns
-      colnames(raw_data) <- make.unique(colnames(raw_data))
+     for (pifile in pifilestatus) {  # loop through files for this dataset, collect data
+       iname <- pifile$infile  # input file name: read this file
+       cat(iname, "\n")
+       mname <- pifile$metafile # file name established in loop above for cciea_filename in metadata spreadsheet for this indicator: use this file name to find metadata
+       fpath <- file.path(inpath, iname)
+       # some PI's duplicate the time column (eg oc_nph_jf_A.csv). tell read_csv not to try to fix this by default
+       raw_data <- read_csv(fpath, show_col_types = FALSE, name_repair = "minimal")
+       # now rename the duplicate columns
+       colnames(raw_data) <- make.unique(colnames(raw_data))
       
-      # Determine Time Column
-      is_monthly <- str_detect(iname, "_M.csv|Monthly") || "time" %in% names(raw_data)
-      t_col <- if (is_monthly) "time" else "year"
-      t_units <- if (is_monthly) "yyyy-MM-dd" else "yyyy"
+       # Determine Time Column
+       is_monthly <- str_detect(iname, "_M.csv|Monthly") || "time" %in% names(raw_data)
+       t_col <- if (is_monthly) "time" else "year"
+       t_units <- if (is_monthly) "yyyy-MM-dd" else "yyyy"
       
-      # sometimes character "NA" is mixed in with numeric values of index - check and remove 
-      numeric_check <- as.numeric(as.character(raw_data$index))
-      indx_type <- "float"
-      if (sum(!is.na(numeric_check)) > 0) { # has some numeric values
-	tmp <- raw_data %>%
-	  mutate(index = as.numeric(ifelse(index == "NA", "NaN", index))) %>%
+       # sometimes character "NA" is mixed in with numeric values of index - check and remove 
+       numeric_check <- as.numeric(as.character(raw_data$index))
+       indx_type <- "float"
+       if (sum(!is.na(numeric_check)) > 0) { # has some numeric values
+    	   tmp <- raw_data %>%
+	       mutate(index = as.numeric(ifelse(index == "NA", "NaN", index))) %>%
           select(all_of(c(t_col, "index", "timeseries")), 
                any_of(c("metric", "SEup", "SElo")))
-	indx_type <- "float"
+	       indx_type <- "float"
          } else {   # all character values
-	tmp <- raw_data %>%
+	       tmp <- raw_data %>%
           select(all_of(c(t_col, "index", "timeseries")), 
                any_of(c("metric", "SEup", "SElo"))) 
-	indx_type <- "String"
+	       indx_type <- "String"
          }
          
       # Copepods need the "station" combined with "timeseries" because timeseries values are not unique
@@ -190,12 +190,12 @@ if (nrow(pi_meta) > 0 && PI_id %in% names(newfilearray)) {  ## process this PI
       # each indicator (cciea timeseries id) could have different summary and infoURL
       for (indid in ids){
       	meta_collect$inst <- c(meta_collect$inst, meta_row_all$Institution)
-    	sumry = "";
-    	thismeta <- meta_row_all %>% filter(CCIEA_timeseries_ID == indid)
-    	if(nrow(thismeta)>1){
-    	  print(paste(indid," defined ",nrow(thismeta)," times in the metadata spreadsheet: using first one, but need to fix this!"))
-    	  thismeta <- thismeta %>% slice(1)  #gets first timeseries in file
-    	  }
+    	  sumry = "";
+    	  thismeta <- meta_row_all %>% filter(CCIEA_timeseries_ID == indid)
+      	if(nrow(thismeta)>1){
+    	    print(paste(indid," defined ",nrow(thismeta)," times in the metadata spreadsheet: using first one, but need to fix this!"))
+    	    thismeta <- thismeta %>% slice(1)  #gets first timeseries in file
+    	    }
         sumry <- iconv(thismeta$Source_Data, from = "UTF-8", to = "ISO-8859-1", sub = "")
       	if(isTRUE(!is.na(thismeta$Additional_Calculations)&& thismeta$Additional_Calculations != ""))sumry <- paste0(sumry,"; Additional Calculations: ",iconv(thismeta$Additional_Calculations, from = "UTF-8", to = "ISO-8859-1", sub = ""))
         meta_collect$sumar <- paste0(meta_collect$sumar, sumry)
