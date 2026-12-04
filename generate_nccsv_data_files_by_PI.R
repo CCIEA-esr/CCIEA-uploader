@@ -77,14 +77,16 @@ if (nrow(pi_meta) > 0 && PI_id %in% names(newfilearray)) {  ## process this PI
       }
     }
     eid <- unique(dset_df$ERDDAP_Dataset_ID)
-    if(str_ends(eid, "_ND")){
-      print(paste(eid," is a private dataset, don't serve it in ERDDAP"))
+# case where there are two erddap id's in the same data file
+    for (idff in seq_along(eid)){
+    if(str_ends(eid[idff], "_ND")){
+      print(paste(eid[idff]," is a private dataset, don't serve it in ERDDAP"))
       next
       }
 
     outdir <- file.path(nccsvoutpath, PI_id)
     if (!dir.exists(outdir)) dir.create(outdir, recursive = TRUE)
-    outfile <- file.path(outdir, paste0(eid, ".csv"))
+    outfile <- file.path(outdir, paste0(eid[idff], ".csv"))
     
     # Check column requirements across all files in this dataset
         pifilestatus <- list()
@@ -152,7 +154,7 @@ if (nrow(pi_meta) > 0 && PI_id %in% names(newfilearray)) {  ## process this PI
         tmp$timeseries <- paste(raw_data$station,tmp$timeseries)
         }
       # Freshwater indicators need the "metric" combined with "timeseries" because timeseries values are not unique
-      if(eid == "cciea_HB_FLOW" && "metric" %in% colnames(raw_data) && "timeseries" %in% colnames(raw_data)){
+      if(eid[idff] == "cciea_HB_FLOW" && "metric" %in% colnames(raw_data) && "timeseries" %in% colnames(raw_data)){
         tmp$timeseries <- paste(raw_data$timeseries,tmp$metric)
         }      
         
@@ -232,7 +234,7 @@ if (nrow(pi_meta) > 0 && PI_id %in% names(newfilearray)) {  ## process this PI
     close(con)
     
     # --- Add ERDDAP Dataset XML Node ---
-    dnode <- xml_add_child(root, "dataset", type = erdsettype, datasetID = eid, active = "true")
+    dnode <- xml_add_child(root, "dataset", type = erdsettype, datasetID = eid[idff], active = "true")
     xml_add_child(dnode, "reloadEveryNMinutes", "2628000")
     xml_add_child(dnode, "fileDir", outdir)
     xml_add_child(dnode, "fileNameRegex", paste0(eid, ".csv"))
@@ -293,7 +295,9 @@ if (nrow(pi_meta) > 0 && PI_id %in% names(newfilearray)) {  ## process this PI
       t_att <- xml_add_child(v_indx, "addAttributes")
         att <- xml_add_child(t_att, "att","Other")
   	  xml_set_attr(att, "name", "ioos_category")
-      }
+    }
+  	
+    } ## end of loop through multiple erddap id's in the same file
   } ## end of infile loop
   
   # Save XML
