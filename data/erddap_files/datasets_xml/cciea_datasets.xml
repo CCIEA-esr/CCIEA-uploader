@@ -432,10 +432,10 @@
       </addAttributes>
     </dataVariable>
   </dataset>
-  <dataset type="EDDTableFromNccsvFiles" datasetID="cciea_MM_cetacean" active="true">
+  <dataset type="EDDTableFromNccsvFiles" datasetID="cciea_MM_WHL_GRY" active="true">
     <reloadEveryNMinutes>2628000</reloadEveryNMinutes>
     <fileDir>data/erddap_files/nccsv/Melin</fileDir>
-    <fileNameRegex>cciea_MM_cetacean.csv</fileNameRegex>
+    <fileNameRegex>cciea_MM_WHL_GRY.csv</fileNameRegex>
     <recursive>false</recursive>
     <columnNamesRow>1</columnNamesRow>
     <firstDataRow>2</firstDataRow>
@@ -472,10 +472,10 @@
       </addAttributes>
     </dataVariable>
   </dataset>
-  <dataset type="EDDTableFromNccsvFiles" datasetID="cciea_MM_cetacean" active="true">
+  <dataset type="EDDTableFromNccsvFiles" datasetID="cciea_MM_WHL_HBK" active="true">
     <reloadEveryNMinutes>2628000</reloadEveryNMinutes>
     <fileDir>data/erddap_files/nccsv/Melin</fileDir>
-    <fileNameRegex>cciea_MM_cetacean.csv</fileNameRegex>
+    <fileNameRegex>cciea_MM_WHL_HBK.csv</fileNameRegex>
     <recursive>false</recursive>
     <columnNamesRow>1</columnNamesRow>
     <firstDataRow>2</firstDataRow>
