@@ -152,10 +152,10 @@
       </addAttributes>
     </dataVariable>
   </dataset>
-  <dataset type="EDDTableFromNccsvFiles" datasetID="cciea_HB_FLOW" active="true">
+  <dataset type="EDDTableFromNccsvFiles" datasetID="cciea_HB_SWE_ECO" active="true">
     <reloadEveryNMinutes>2628000</reloadEveryNMinutes>
     <fileDir>data/erddap_files/nccsv/Greene-Munsch</fileDir>
-    <fileNameRegex>cciea_HB_FLOW.csv</fileNameRegex>
+    <fileNameRegex>cciea_HB_SWE_ECO.csv</fileNameRegex>
     <recursive>false</recursive>
     <columnNamesRow>1</columnNamesRow>
     <firstDataRow>2</firstDataRow>
@@ -192,10 +192,10 @@
       </addAttributes>
     </dataVariable>
   </dataset>
-  <dataset type="EDDTableFromNccsvFiles" datasetID="cciea_HB_FLOW" active="true">
+  <dataset type="EDDTableFromNccsvFiles" datasetID="cciea_HB_FLO1_ECO" active="true">
     <reloadEveryNMinutes>2628000</reloadEveryNMinutes>
     <fileDir>data/erddap_files/nccsv/Greene-Munsch</fileDir>
-    <fileNameRegex>cciea_HB_FLOW.csv</fileNameRegex>
+    <fileNameRegex>cciea_HB_FLO1_ECO.csv</fileNameRegex>
     <recursive>false</recursive>
     <columnNamesRow>1</columnNamesRow>
     <firstDataRow>2</firstDataRow>
@@ -232,10 +232,10 @@
       </addAttributes>
     </dataVariable>
   </dataset>
-  <dataset type="EDDTableFromNccsvFiles" datasetID="cciea_HB_FLOW" active="true">
+  <dataset type="EDDTableFromNccsvFiles" datasetID="cciea_HB_FLO7_ECO" active="true">
     <reloadEveryNMinutes>2628000</reloadEveryNMinutes>
     <fileDir>data/erddap_files/nccsv/Greene-Munsch</fileDir>
-    <fileNameRegex>cciea_HB_FLOW.csv</fileNameRegex>
+    <fileNameRegex>cciea_HB_FLO7_ECO.csv</fileNameRegex>
     <recursive>false</recursive>
     <columnNamesRow>1</columnNamesRow>
     <firstDataRow>2</firstDataRow>
@@ -272,10 +272,10 @@
       </addAttributes>
     </dataVariable>
   </dataset>
-  <dataset type="EDDTableFromNccsvFiles" datasetID="cciea_HB_FLOW" active="true">
+  <dataset type="EDDTableFromNccsvFiles" datasetID="cciea_HB_AUGMX_ECO" active="true">
     <reloadEveryNMinutes>2628000</reloadEveryNMinutes>
     <fileDir>data/erddap_files/nccsv/Greene-Munsch</fileDir>
-    <fileNameRegex>cciea_HB_FLOW.csv</fileNameRegex>
+    <fileNameRegex>cciea_HB_AUGMX_ECO.csv</fileNameRegex>
     <recursive>false</recursive>
     <columnNamesRow>1</columnNamesRow>
     <firstDataRow>2</firstDataRow>
@@ -312,10 +312,10 @@
       </addAttributes>
     </dataVariable>
   </dataset>
-  <dataset type="EDDTableFromNccsvFiles" datasetID="cciea_HB_FLOW" active="true">
+  <dataset type="EDDTableFromNccsvFiles" datasetID="cciea_HB_FLO1_ESU" active="true">
     <reloadEveryNMinutes>2628000</reloadEveryNMinutes>
     <fileDir>data/erddap_files/nccsv/Greene-Munsch</fileDir>
-    <fileNameRegex>cciea_HB_FLOW.csv</fileNameRegex>
+    <fileNameRegex>cciea_HB_FLO1_ESU.csv</fileNameRegex>
     <recursive>false</recursive>
     <columnNamesRow>1</columnNamesRow>
     <firstDataRow>2</firstDataRow>
@@ -352,10 +352,10 @@
       </addAttributes>
     </dataVariable>
   </dataset>
-  <dataset type="EDDTableFromNccsvFiles" datasetID="cciea_HB_FLOW" active="true">
+  <dataset type="EDDTableFromNccsvFiles" datasetID="cciea_HB_FLO7_ESU" active="true">
     <reloadEveryNMinutes>2628000</reloadEveryNMinutes>
     <fileDir>data/erddap_files/nccsv/Greene-Munsch</fileDir>
-    <fileNameRegex>cciea_HB_FLOW.csv</fileNameRegex>
+    <fileNameRegex>cciea_HB_FLO7_ESU.csv</fileNameRegex>
     <recursive>false</recursive>
     <columnNamesRow>1</columnNamesRow>
     <firstDataRow>2</firstDataRow>
