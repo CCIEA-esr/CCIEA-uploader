@@ -44,7 +44,7 @@ today_date       <- Sys.Date()
 
 
 # Load Parameter Metadata
-meta_params <- read_csv(paste0(path, parameter_table),show_col_types = FALSE, na = character()) %>%
+meta_params <- read_csv(paste0(path, parameter_table),show_col_types = FALSE, na = character(),col_types = cols(subset_variable = col_character())) %>%
   filter(`Serve in ERDDAP` == 1)
 
 # Google Drive Interaction

@@ -2,7 +2,7 @@
 <erddapDatasets>
   <dataset type="EDDTableFromNccsvFiles" datasetID="CCIEA_metadata" active="true">
     <reloadEveryNMinutes>2628000</reloadEveryNMinutes>
-    <fileDir>/data/cciea_uploader_2025-2026/nccsv/</fileDir>
+    <fileDir>/data/cciea_uploader_2026-2027/nccsv/</fileDir>
     <fileNameRegex>CCIEA_metadata.csv</fileNameRegex>
     <recursive>false</recursive>
     <defaultGraphQuery>longitude%2Clatitude%2C&amp;amp;.draw=markers</defaultGraphQuery>
