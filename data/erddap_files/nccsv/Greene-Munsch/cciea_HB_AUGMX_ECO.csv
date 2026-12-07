@@ -1,5 +1,5 @@
 *GLOBAL*,Conventions,"COARDS, CF-1.6, ACDD-1.3, NCCSV-1.1"
-*GLOBAL*,history,"last updated: 2026-12-06 13:05:27"
+*GLOBAL*,history,"last updated: 2026-12-07 14:50:31"
 *GLOBAL*,title,"Freshwater Indicators"
 *GLOBAL*,institution,"NOAA NWFSC"
 *GLOBAL*,summary,"August mean maxium temperature is measured using active USGS gages (<a href="http://waterdata.usgs.gov/nwis/sw" target="_blank">http://waterdata.usgs.gov/nwis/sw</a>); Additional Calculations: Average daily values from 446 gages were used to calculate annual mean maximum Aug tempAugust mean maxium temperature is measured using active USGS gages (<a href="http://waterdata.usgs.gov/nwis/sw" target="_blank">http://waterdata.usgs.gov/nwis/sw</a>); Additional Calculations: Average daily values from 446 gages were used to calculate annual mean maximum Aug tempAugust mean maxium temperature is measured using active USGS gages (<a href="http://waterdata.usgs.gov/nwis/sw" target="_blank">http://waterdata.usgs.gov/nwis/sw</a>); Additional Calculations: Average daily values from 446 gages were used to calculate annual mean maximum Aug tempAugust mean maxium temperature is measured using active USGS gages (<a href="http://waterdata.usgs.gov/nwis/sw" target="_blank">http://waterdata.usgs.gov/nwis/sw</a>); Additional Calculations: Average daily values from 446 gages were used to calculate annual mean maximum Aug tempAugust mean maxium temperature is measured using active USGS gages (<a href="http://waterdata.usgs.gov/nwis/sw" target="_blank">http://waterdata.usgs.gov/nwis/sw</a>); Additional Calculations: Average daily values from 446 gages were used to calculate annual mean maximum Aug temp"
@@ -8,207 +8,207 @@
 *GLOBAL*,contributor_email,"correigh.greene@noaa.gov"
 year,*DATA_TYPE*,String
 year,units,"yyyy"
-index,*DATA_TYPE*,float
+index,*DATA_TYPE*,String
 index,units,"anomaly"
 index,long_name,"Freshwater Indicator"
 timeseries,*DATA_TYPE*,String
+SEup,*DATA_TYPE*,float
+SElo,*DATA_TYPE*,float
 *END_METADATA*
-"year","index","timeseries"
-1998,19.9428304330346,"Columbia Glaciated"
-1999,19.1412524544063,"Columbia Glaciated"
-2000,20.0247701386048,"Columbia Glaciated"
-2001,20.4881108228986,"Columbia Glaciated"
-2002,18.7457599322565,"Columbia Glaciated"
-2003,20.4588755274128,"Columbia Glaciated"
-2004,19.966460080881,"Columbia Glaciated"
-2005,20.179949255976,"Columbia Glaciated"
-2006,19.3173364749182,"Columbia Glaciated"
-2007,19.5536273016355,"Columbia Glaciated"
-2008,18.932750787015,"Columbia Glaciated"
-2009,19.8288738562084,"Columbia Glaciated"
-2010,19.5166527713087,"Columbia Glaciated"
-2011,18.7767203382702,"Columbia Glaciated"
-2012,19.4303041868667,"Columbia Glaciated"
-2013,19.9128166227568,"Columbia Glaciated"
-2014,19.7651176945525,"Columbia Glaciated"
-2015,19.5463382750177,"Columbia Glaciated"
-2016,19.545374147913,"Columbia Glaciated"
-2017,20.2324080422402,"Columbia Glaciated"
-2018,19.3909570684727,"Columbia Glaciated"
-2019,20.0336286184315,"Columbia Glaciated"
-2020,19.7927001636435,"Columbia Glaciated"
-2021,19.8402052452102,"Columbia Glaciated"
-2022,20.3320881358462,"Columbia Glaciated"
-2023,20.106068414828,"Columbia Glaciated"
-2024,19.923781522802,"Columbia Glaciated"
-2025,20.7293811177633,"Columbia Glaciated"
-2026,19.5312837704013,"Columbia Glaciated"
-1982,18.5688926481085,"Columbia Unglaciated"
-1983,18.6514709835345,"Columbia Unglaciated"
-1984,18.8187537209812,"Columbia Unglaciated"
-1985,18.3350096043676,"Columbia Unglaciated"
-1986,19.6667550326209,"Columbia Unglaciated"
-1987,19.6144235261441,"Columbia Unglaciated"
-1988,19.017452090746,"Columbia Unglaciated"
-1989,18.9243044145753,"Columbia Unglaciated"
-1990,20.4132627399847,"Columbia Unglaciated"
-1991,19.2733241697655,"Columbia Unglaciated"
-1992,20.6323490644701,"Columbia Unglaciated"
-1993,18.2968524974147,"Columbia Unglaciated"
-1994,19.5431932234392,"Columbia Unglaciated"
-1995,17.853746255418,"Columbia Unglaciated"
-1996,18.2294455377068,"Columbia Unglaciated"
-1997,18.6597099208429,"Columbia Unglaciated"
-1998,19.3582363655518,"Columbia Unglaciated"
-1999,18.3195602981015,"Columbia Unglaciated"
-2000,18.7775318872674,"Columbia Unglaciated"
-2001,19.5112346357575,"Columbia Unglaciated"
-2002,18.6646001559207,"Columbia Unglaciated"
-2003,19.3117487921047,"Columbia Unglaciated"
-2004,19.4693734241636,"Columbia Unglaciated"
-2005,19.1726181198921,"Columbia Unglaciated"
-2006,18.7488773136828,"Columbia Unglaciated"
-2007,19.1341500918416,"Columbia Unglaciated"
-2008,18.3288954705995,"Columbia Unglaciated"
-2009,18.9005188284172,"Columbia Unglaciated"
-2010,18.8265817053906,"Columbia Unglaciated"
-2011,18.6024946145955,"Columbia Unglaciated"
-2012,18.9607169275541,"Columbia Unglaciated"
-2013,19.1959219487072,"Columbia Unglaciated"
-2014,19.388567045103,"Columbia Unglaciated"
-2015,19.9902549396853,"Columbia Unglaciated"
-2016,19.6123688249014,"Columbia Unglaciated"
-2017,19.1982116157244,"Columbia Unglaciated"
-2018,19.5373246517299,"Columbia Unglaciated"
-2019,19.4825500893254,"Columbia Unglaciated"
-2020,19.2279695466502,"Columbia Unglaciated"
-2021,20.0632743625684,"Columbia Unglaciated"
-2022,19.7606458160787,"Columbia Unglaciated"
-2023,19.7974497038731,"Columbia Unglaciated"
-2024,19.1067295036911,"Columbia Unglaciated"
-2025,20.0185496111058,"Columbia Unglaciated"
-2026,19.9421880722875,"Columbia Unglaciated"
-1982,19.2126257830002,"OR & N CA Coast"
-1983,18.7281105398054,"OR & N CA Coast"
-1984,19.3392320862302,"OR & N CA Coast"
-1985,19.1228569458235,"OR & N CA Coast"
-1986,20.5507137330893,"OR & N CA Coast"
-1987,20.0290063074644,"OR & N CA Coast"
-1988,20.5947572847532,"OR & N CA Coast"
-1989,19.7139037364379,"OR & N CA Coast"
-1990,20.7946635902356,"OR & N CA Coast"
-1991,20.9144234211157,"OR & N CA Coast"
-1992,21.318604277128,"OR & N CA Coast"
-1993,19.5218135329409,"OR & N CA Coast"
-1994,21.0315147620243,"OR & N CA Coast"
-1995,19.3085480260075,"OR & N CA Coast"
-1996,20.0660866722543,"OR & N CA Coast"
-1997,20.4654730676384,"OR & N CA Coast"
-1998,20.338012682212,"OR & N CA Coast"
-1999,19.4268615838497,"OR & N CA Coast"
-2000,20.3150523774787,"OR & N CA Coast"
-2001,21.287641456487,"OR & N CA Coast"
-2002,19.8119642499492,"OR & N CA Coast"
-2003,20.5696825229508,"OR & N CA Coast"
-2004,20.732159501129,"OR & N CA Coast"
-2005,20.6729379409132,"OR & N CA Coast"
-2006,19.5794566125771,"OR & N CA Coast"
-2007,20.3468833614305,"OR & N CA Coast"
-2008,19.7210017258024,"OR & N CA Coast"
-2009,19.7497864969241,"OR & N CA Coast"
-2010,19.4030536460401,"OR & N CA Coast"
-2011,19.6056206973427,"OR & N CA Coast"
-2012,19.9459567010729,"OR & N CA Coast"
-2013,20.0133127090758,"OR & N CA Coast"
-2014,20.6754029148948,"OR & N CA Coast"
-2015,20.259918951421,"OR & N CA Coast"
-2016,20.4651537170741,"OR & N CA Coast"
-2017,20.0345019345806,"OR & N CA Coast"
-2018,19.7072373143959,"OR & N CA Coast"
-2019,20.3963343323255,"OR & N CA Coast"
-2020,20.7228314181514,"OR & N CA Coast"
-2021,20.3169705921906,"OR & N CA Coast"
-2022,21.0313758571837,"OR & N CA Coast"
-2023,20.6920657288863,"OR & N CA Coast"
-2024,19.8718539257161,"OR & N CA Coast"
-2025,20.6900016293716,"OR & N CA Coast"
-2026,21.0167496116704,"OR & N CA Coast"
-1982,20.6304401631484,"S CA Bight & Sacramento - San Joaquin"
-1983,20.6999433049262,"S CA Bight & Sacramento - San Joaquin"
-1984,22.4519281790895,"S CA Bight & Sacramento - San Joaquin"
-1985,22.2897190276656,"S CA Bight & Sacramento - San Joaquin"
-1986,21.351813188706,"S CA Bight & Sacramento - San Joaquin"
-1987,21.8022298628529,"S CA Bight & Sacramento - San Joaquin"
-1988,22.8853412501954,"S CA Bight & Sacramento - San Joaquin"
-1989,21.9345222907837,"S CA Bight & Sacramento - San Joaquin"
-1990,23.0889402797683,"S CA Bight & Sacramento - San Joaquin"
-1991,22.2019292911301,"S CA Bight & Sacramento - San Joaquin"
-1992,23.3475903632668,"S CA Bight & Sacramento - San Joaquin"
-1993,20.7789516433824,"S CA Bight & Sacramento - San Joaquin"
-1994,22.7381271281125,"S CA Bight & Sacramento - San Joaquin"
-1995,21.1275790619102,"S CA Bight & Sacramento - San Joaquin"
-1996,22.2966210632677,"S CA Bight & Sacramento - San Joaquin"
-1997,21.8525016377008,"S CA Bight & Sacramento - San Joaquin"
-1998,21.5328146714261,"S CA Bight & Sacramento - San Joaquin"
-1999,21.987179870784,"S CA Bight & Sacramento - San Joaquin"
-2000,22.1528622723419,"S CA Bight & Sacramento - San Joaquin"
-2001,22.7518561372901,"S CA Bight & Sacramento - San Joaquin"
-2002,21.8689942832579,"S CA Bight & Sacramento - San Joaquin"
-2003,22.0284695182869,"S CA Bight & Sacramento - San Joaquin"
-2004,22.1491357392016,"S CA Bight & Sacramento - San Joaquin"
-2005,21.700284710098,"S CA Bight & Sacramento - San Joaquin"
-2006,21.7492988757241,"S CA Bight & Sacramento - San Joaquin"
-2007,22.5318254181589,"S CA Bight & Sacramento - San Joaquin"
-2008,22.8053570425804,"S CA Bight & Sacramento - San Joaquin"
-2009,22.1411613946986,"S CA Bight & Sacramento - San Joaquin"
-2010,21.0301238087794,"S CA Bight & Sacramento - San Joaquin"
-2011,20.889457101339,"S CA Bight & Sacramento - San Joaquin"
-2012,22.1206609494138,"S CA Bight & Sacramento - San Joaquin"
-2013,22.0863166736521,"S CA Bight & Sacramento - San Joaquin"
-2014,22.8709679571791,"S CA Bight & Sacramento - San Joaquin"
-2015,23.0966000428102,"S CA Bight & Sacramento - San Joaquin"
-2016,22.3084207100578,"S CA Bight & Sacramento - San Joaquin"
-2017,21.7111419146025,"S CA Bight & Sacramento - San Joaquin"
-2018,21.9171979410423,"S CA Bight & Sacramento - San Joaquin"
-2019,21.7630255290874,"S CA Bight & Sacramento - San Joaquin"
-2020,22.8023211614427,"S CA Bight & Sacramento - San Joaquin"
-2021,22.3355774012082,"S CA Bight & Sacramento - San Joaquin"
-2022,23.0097140373936,"S CA Bight & Sacramento - San Joaquin"
-2023,20.9488523997101,"S CA Bight & Sacramento - San Joaquin"
-2024,21.7361352887029,"S CA Bight & Sacramento - San Joaquin"
-2025,22.2038464393761,"S CA Bight & Sacramento - San Joaquin"
-2026,22.5090428655269,"S CA Bight & Sacramento - San Joaquin"
-1994,15.2334031452166,"Salish Sea & WA Coast"
-1995,14.7051639309823,"Salish Sea & WA Coast"
-1996,15.1448030476053,"Salish Sea & WA Coast"
-1997,15.2047134585291,"Salish Sea & WA Coast"
-1998,16.1508552216881,"Salish Sea & WA Coast"
-1999,14.6661677728399,"Salish Sea & WA Coast"
-2000,15.0013693348615,"Salish Sea & WA Coast"
-2001,14.8912221110125,"Salish Sea & WA Coast"
-2002,14.6376658578166,"Salish Sea & WA Coast"
-2003,16.4291640596958,"Salish Sea & WA Coast"
-2004,16.1151412717204,"Salish Sea & WA Coast"
-2005,16.2888817008847,"Salish Sea & WA Coast"
-2006,15.8693330484305,"Salish Sea & WA Coast"
-2007,15.3638204858726,"Salish Sea & WA Coast"
-2008,14.144958669177,"Salish Sea & WA Coast"
-2009,15.5964723616326,"Salish Sea & WA Coast"
-2010,15.2800635074417,"Salish Sea & WA Coast"
-2011,14.3124163422083,"Salish Sea & WA Coast"
-2012,15.2624737843466,"Salish Sea & WA Coast"
-2013,15.8001039073495,"Salish Sea & WA Coast"
-2014,16.2158503373915,"Salish Sea & WA Coast"
-2015,16.8345773849594,"Salish Sea & WA Coast"
-2016,16.2122169625353,"Salish Sea & WA Coast"
-2017,16.2503514055619,"Salish Sea & WA Coast"
-2018,16.1039313990948,"Salish Sea & WA Coast"
-2019,16.400071199554,"Salish Sea & WA Coast"
-2020,15.559895932164,"Salish Sea & WA Coast"
-2021,16.0859672372655,"Salish Sea & WA Coast"
-2022,16.4096579688719,"Salish Sea & WA Coast"
-2023,16.6202394339531,"Salish Sea & WA Coast"
-2024,15.8693830970576,"Salish Sea & WA Coast"
-2025,16.5795287360222,"Salish Sea & WA Coast"
-2026,16.5510203360465,"Salish Sea & WA Coast"
+"year","index","timeseries","SEup","SElo"
+1998,"Aug mean max temp","Columbia Glaciated",20.869227583344,18.7796417314556
+1999,"Aug mean max temp","Columbia Glaciated",20.0175200504582,18.1549640480812
+2000,"Aug mean max temp","Columbia Glaciated",20.9368183574373,19.0272002661617
+2001,"Aug mean max temp","Columbia Glaciated",21.3160839493394,19.4267456406342
+2002,"Aug mean max temp","Columbia Glaciated",19.448704314395,17.8606274680445
+2003,"Aug mean max temp","Columbia Glaciated",21.2647767101821,19.4401882773917
+2004,"Aug mean max temp","Columbia Glaciated",20.7296256998045,19.1094099242344
+2005,"Aug mean max temp","Columbia Glaciated",20.7410340255353,19.2426728144004
+2006,"Aug mean max temp","Columbia Glaciated",19.8671919147105,18.4655293599669
+2007,"Aug mean max temp","Columbia Glaciated",20.1440808646467,18.5700256996594
+2008,"Aug mean max temp","Columbia Glaciated",19.607919325726,18.07923825431
+2009,"Aug mean max temp","Columbia Glaciated",20.5560821896903,19.0066121367527
+2010,"Aug mean max temp","Columbia Glaciated",20.2459017372371,18.7326455190853
+2011,"Aug mean max temp","Columbia Glaciated",19.5213631462588,18.0147474856169
+2012,"Aug mean max temp","Columbia Glaciated",20.1443347801299,18.6677382469957
+2013,"Aug mean max temp","Columbia Glaciated",20.5913069928223,19.1186781676394
+2014,"Aug mean max temp","Columbia Glaciated",20.4189677488677,18.9495434160432
+2015,"Aug mean max temp","Columbia Glaciated",20.1809634344024,18.7074767416042
+2016,"Aug mean max temp","Columbia Glaciated",20.2094399995687,18.7221573602007
+2017,"Aug mean max temp","Columbia Glaciated",20.9146394596159,19.4214887736665
+2018,"Aug mean max temp","Columbia Glaciated",20.1176662587101,18.6184568172218
+2019,"Aug mean max temp","Columbia Glaciated",20.6598667751623,19.1506930968781
+2020,"Aug mean max temp","Columbia Glaciated",20.4410494444539,18.9479222444725
+2021,"Aug mean max temp","Columbia Glaciated",20.4600126720083,18.9669357944083
+2022,"Aug mean max temp","Columbia Glaciated",21.0108519388105,19.5173581375872
+2023,"Aug mean max temp","Columbia Glaciated",20.687897492817,19.0977497451555
+2024,"Aug mean max temp","Columbia Glaciated",20.5539639119205,18.9106870541174
+2025,"Aug mean max temp","Columbia Glaciated",21.3752299429117,19.7252389854952
+1981,"Aug mean max temp","Columbia Unglaciated",20.1999206434705,18.4296314954176
+1982,"Aug mean max temp","Columbia Unglaciated",19.127668785162,17.2773753744676
+1983,"Aug mean max temp","Columbia Unglaciated",19.4604077964397,17.5651325646132
+1984,"Aug mean max temp","Columbia Unglaciated",19.6717246656779,17.8393972174249
+1985,"Aug mean max temp","Columbia Unglaciated",19.1549207331433,17.2416466778408
+1986,"Aug mean max temp","Columbia Unglaciated",20.4904417094352,18.6163192166127
+1987,"Aug mean max temp","Columbia Unglaciated",20.0698337118305,18.1449931975076
+1988,"Aug mean max temp","Columbia Unglaciated",19.556755095289,17.616544895735
+1989,"Aug mean max temp","Columbia Unglaciated",19.059803153681,17.1104641976846
+1990,"Aug mean max temp","Columbia Unglaciated",20.9053238759735,18.7573155497742
+1991,"Aug mean max temp","Columbia Unglaciated",19.8921553826128,17.7548785316021
+1992,"Aug mean max temp","Columbia Unglaciated",20.8603366551232,18.779789686876
+1993,"Aug mean max temp","Columbia Unglaciated",18.5057198715151,16.5262940542846
+1994,"Aug mean max temp","Columbia Unglaciated",19.9169626323429,17.9799611891735
+1995,"Aug mean max temp","Columbia Unglaciated",17.969272908754,16.0605599821129
+1996,"Aug mean max temp","Columbia Unglaciated",18.2053236167357,16.3068961110333
+1997,"Aug mean max temp","Columbia Unglaciated",18.6558227520565,16.9714864611629
+1998,"Aug mean max temp","Columbia Unglaciated",19.3881040272955,17.6848141938067
+1999,"Aug mean max temp","Columbia Unglaciated",18.3382009080298,16.5970133557953
+2000,"Aug mean max temp","Columbia Unglaciated",18.9464890378425,17.2608663200374
+2001,"Aug mean max temp","Columbia Unglaciated",19.4648674801623,17.8064016882246
+2002,"Aug mean max temp","Columbia Unglaciated",18.2982158990307,16.6067658448017
+2003,"Aug mean max temp","Columbia Unglaciated",19.299370943783,17.570353686836
+2004,"Aug mean max temp","Columbia Unglaciated",19.2815154367672,17.659746467097
+2005,"Aug mean max temp","Columbia Unglaciated",19.0425358184033,17.4526386881667
+2006,"Aug mean max temp","Columbia Unglaciated",18.6846273909142,17.0749096316658
+2007,"Aug mean max temp","Columbia Unglaciated",19.0053947289222,17.3999079146625
+2008,"Aug mean max temp","Columbia Unglaciated",18.3608456931327,16.7579932438198
+2009,"Aug mean max temp","Columbia Unglaciated",18.6542709785764,17.0489624762266
+2010,"Aug mean max temp","Columbia Unglaciated",18.5376194635825,16.9760139978971
+2011,"Aug mean max temp","Columbia Unglaciated",18.4933523154967,16.9547591685905
+2012,"Aug mean max temp","Columbia Unglaciated",18.8185631010836,17.320279599659
+2013,"Aug mean max temp","Columbia Unglaciated",19.1969642151715,17.7046301826884
+2014,"Aug mean max temp","Columbia Unglaciated",18.9043249028968,17.4127383022541
+2015,"Aug mean max temp","Columbia Unglaciated",19.1941756627974,17.6751382239337
+2016,"Aug mean max temp","Columbia Unglaciated",18.9847304710779,17.4851272630964
+2017,"Aug mean max temp","Columbia Unglaciated",18.8166388621109,17.3164447201025
+2018,"Aug mean max temp","Columbia Unglaciated",18.9947702001002,17.4968066451178
+2019,"Aug mean max temp","Columbia Unglaciated",19.0304643590905,17.519901228131
+2020,"Aug mean max temp","Columbia Unglaciated",19.0231358347777,17.5085581832168
+2021,"Aug mean max temp","Columbia Unglaciated",19.4344606446542,17.914230572671
+2022,"Aug mean max temp","Columbia Unglaciated",19.4278859437849,17.9039930663881
+2023,"Aug mean max temp","Columbia Unglaciated",19.2591486352037,17.7124208584944
+2024,"Aug mean max temp","Columbia Unglaciated",18.8079218164125,17.2379420510036
+2025,"Aug mean max temp","Columbia Unglaciated",19.5191630617332,17.9780406408067
+1994,"Aug mean max temp","Salish Sea & WA Coast",15.783145938151,13.8525837774517
+1995,"Aug mean max temp","Salish Sea & WA Coast",15.1764941101045,13.3518672082648
+1996,"Aug mean max temp","Salish Sea & WA Coast",15.5981141964008,13.8423100615742
+1997,"Aug mean max temp","Salish Sea & WA Coast",15.7289143679112,13.9310669806822
+1998,"Aug mean max temp","Salish Sea & WA Coast",16.5864473680746,14.8078145070129
+1999,"Aug mean max temp","Salish Sea & WA Coast",15.1116755546378,13.3421260888516
+2000,"Aug mean max temp","Salish Sea & WA Coast",15.4916513414574,13.7165868509231
+2001,"Aug mean max temp","Salish Sea & WA Coast",15.3141272775442,13.5463555546438
+2002,"Aug mean max temp","Salish Sea & WA Coast",15.0694922211699,13.3793280252067
+2003,"Aug mean max temp","Salish Sea & WA Coast",16.8373779508246,15.1403466314135
+2004,"Aug mean max temp","Salish Sea & WA Coast",16.5804330921958,14.8745193463247
+2005,"Aug mean max temp","Salish Sea & WA Coast",16.7268345272593,15.0299159167933
+2006,"Aug mean max temp","Salish Sea & WA Coast",16.2688196999551,14.5728905270803
+2007,"Aug mean max temp","Salish Sea & WA Coast",15.7691054892643,14.0736713564731
+2008,"Aug mean max temp","Salish Sea & WA Coast",14.6082025611533,12.9560432008427
+2009,"Aug mean max temp","Salish Sea & WA Coast",16.0026080565569,14.3587826319812
+2010,"Aug mean max temp","Salish Sea & WA Coast",15.6640187804321,14.0351800966074
+2011,"Aug mean max temp","Salish Sea & WA Coast",14.7101533897747,13.0867142484977
+2012,"Aug mean max temp","Salish Sea & WA Coast",15.6472687964151,14.0165616707881
+2013,"Aug mean max temp","Salish Sea & WA Coast",16.1761312729311,14.5406344599626
+2014,"Aug mean max temp","Salish Sea & WA Coast",16.6251164297768,14.9977831323595
+2015,"Aug mean max temp","Salish Sea & WA Coast",17.2083019209705,15.5821625724476
+2016,"Aug mean max temp","Salish Sea & WA Coast",16.6428555513701,15.0325575590621
+2017,"Aug mean max temp","Salish Sea & WA Coast",16.6863839286458,15.0749749079082
+2018,"Aug mean max temp","Salish Sea & WA Coast",16.5128375730656,14.9027389667106
+2019,"Aug mean max temp","Salish Sea & WA Coast",16.8193258345837,15.203615662395
+2020,"Aug mean max temp","Salish Sea & WA Coast",15.9703354191338,14.3531016591421
+2021,"Aug mean max temp","Salish Sea & WA Coast",16.4645063135374,14.8471369584394
+2022,"Aug mean max temp","Salish Sea & WA Coast",16.8033141893904,15.1814068123713
+2023,"Aug mean max temp","Salish Sea & WA Coast",17.0244864939206,15.3998481726364
+2024,"Aug mean max temp","Salish Sea & WA Coast",16.2779387673116,14.6611864198153
+2025,"Aug mean max temp","Salish Sea & WA Coast",16.9979006290926,15.379566984669
+1981,"Aug mean max temp","OR & N CA Coast",21.0901094078387,18.9486836514825
+1982,"Aug mean max temp","OR & N CA Coast",20.3181092062445,18.1290479771064
+1983,"Aug mean max temp","OR & N CA Coast",19.6658196034151,17.4907648953758
+1984,"Aug mean max temp","OR & N CA Coast",20.2809156501564,17.8835836571499
+1985,"Aug mean max temp","OR & N CA Coast",20.0353199650779,17.6695506334608
+1986,"Aug mean max temp","OR & N CA Coast",21.5242697457105,19.0147762134856
+1987,"Aug mean max temp","OR & N CA Coast",20.9761093872675,18.4710804332008
+1988,"Aug mean max temp","OR & N CA Coast",21.5448889495887,18.9544671104153
+1989,"Aug mean max temp","OR & N CA Coast",20.7006277267172,18.1172598425663
+1990,"Aug mean max temp","OR & N CA Coast",21.8063272809647,19.2346058511955
+1991,"Aug mean max temp","OR & N CA Coast",21.9960615929341,19.3347760148979
+1992,"Aug mean max temp","OR & N CA Coast",22.2815299136975,19.6550773479187
+1993,"Aug mean max temp","OR & N CA Coast",20.599946645387,17.8759981890121
+1994,"Aug mean max temp","OR & N CA Coast",22.2009192395116,19.5006478690865
+1995,"Aug mean max temp","OR & N CA Coast",20.3237646935262,17.7723110745671
+1996,"Aug mean max temp","OR & N CA Coast",21.0934047865555,18.5507739548768
+1997,"Aug mean max temp","OR & N CA Coast",21.4639576171997,18.9298279784029
+1998,"Aug mean max temp","OR & N CA Coast",21.3430868241314,18.9336394778725
+1999,"Aug mean max temp","OR & N CA Coast",20.3047148832393,17.9081950281764
+2000,"Aug mean max temp","OR & N CA Coast",21.2932097414611,18.9120292430908
+2001,"Aug mean max temp","OR & N CA Coast",21.9232901092855,19.6602035367144
+2002,"Aug mean max temp","OR & N CA Coast",20.723971329151,18.5025055181432
+2003,"Aug mean max temp","OR & N CA Coast",21.494968623713,19.2972260211917
+2004,"Aug mean max temp","OR & N CA Coast",21.6958113662222,19.5138373721719
+2005,"Aug mean max temp","OR & N CA Coast",21.6584025254701,19.4898716822048
+2006,"Aug mean max temp","OR & N CA Coast",20.4274907983379,18.1448824817154
+2007,"Aug mean max temp","OR & N CA Coast",21.2843661013031,19.0020177891068
+2008,"Aug mean max temp","OR & N CA Coast",20.591363423661,18.4026643571575
+2009,"Aug mean max temp","OR & N CA Coast",20.4647629891269,18.3628770989171
+2010,"Aug mean max temp","OR & N CA Coast",20.1260285504826,18.0899476627208
+2011,"Aug mean max temp","OR & N CA Coast",20.5025143751538,18.4687444883825
+2012,"Aug mean max temp","OR & N CA Coast",20.7164453075057,18.6959339158104
+2013,"Aug mean max temp","OR & N CA Coast",20.8264015687894,18.7983268702584
+2014,"Aug mean max temp","OR & N CA Coast",21.4480091273914,19.411604092777
+2015,"Aug mean max temp","OR & N CA Coast",21.0424467974226,18.9551176767394
+2016,"Aug mean max temp","OR & N CA Coast",21.1975886890857,19.110795103885
+2017,"Aug mean max temp","OR & N CA Coast",20.9799639985581,18.8877897800503
+2018,"Aug mean max temp","OR & N CA Coast",20.4960330699848,18.4094595468333
+2019,"Aug mean max temp","OR & N CA Coast",21.1487708973037,19.0618418053328
+2020,"Aug mean max temp","OR & N CA Coast",21.5782210667444,19.5067354594424
+2021,"Aug mean max temp","OR & N CA Coast",21.247810241521,19.1744362300923
+2022,"Aug mean max temp","OR & N CA Coast",21.9853578102247,19.9089290611902
+2023,"Aug mean max temp","OR & N CA Coast",21.6748363401802,19.5196759324602
+2024,"Aug mean max temp","OR & N CA Coast",20.7698383902324,18.6732938694659
+2025,"Aug mean max temp","OR & N CA Coast",21.6706214551627,19.6099965053237
+1981,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",24.6920868401964,22.2891584823374
+1982,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",21.804472319004,19.3771331979302
+1983,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",21.929742009211,19.5031781677356
+1984,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.7438186412385,21.2997040189057
+1985,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.5426218101395,21.0939055904812
+1986,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",22.5984012077824,20.1336641622384
+1987,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.1227973923259,20.674567034875
+1988,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.9710002083781,21.465334835934
+1989,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.3777545383293,20.7635180807283
+1990,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",24.2861171358566,21.7254427078692
+1991,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.6308983518189,20.9137439411673
+1992,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",24.7032233036871,22.1212101521796
+1993,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",22.2266325616458,19.5953609363488
+1994,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.8959375013823,21.4192627832295
+1995,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",22.7104107970181,19.8940063781938
+1996,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.7304195904734,20.9302635480366
+1997,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.1929819697484,20.4869675316951
+1998,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.0799984719044,20.2127634130568
+1999,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.5258692539703,21.1027373691197
+2000,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.5834728714684,21.1574150595911
+2001,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",24.1308488236855,21.6976633760556
+2002,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.0741919478633,20.6549068764602
+2003,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.2834579939643,20.9572722366901
+2004,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.1717017548824,20.8682117831355
+2005,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.0796605534117,20.7967947707968
+2006,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.0081335808156,20.7666786891503
+2007,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.8202032996733,21.5453939136728
+2008,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.9897210084543,21.7220685462478
+2009,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.3302059058027,21.1094357619282
+2010,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",22.1946125482798,20.0069279984603
+2011,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",22.2521625249739,19.9522602831724
+2012,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.4277384062205,21.0815787455779
+2013,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.1947417435495,20.8999837775277
+2014,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.8845629821143,21.551086042791
+2015,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",24.044611195517,21.7155519052721
+2016,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.4880219646202,21.206297803464
+2017,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.1591282972314,20.816246283971
+2018,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.1935162063226,20.8921283512543
+2019,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",22.9454004034642,20.6116556440933
+2020,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.9762037740374,21.6737204118415
+2021,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.4417634744861,21.1208938535592
+2022,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",24.203750365594,21.866070869336
+2023,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",22.4014222730731,19.8818082779082
+2024,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.0981557482499,20.607082655937
+2025,"Aug mean max temp","Sacramento San Joaquin & S CA Bight",23.5286943349113,21.0464383807801
 *END_DATA*

@@ -1,5 +1,5 @@
 *GLOBAL*,Conventions,"COARDS, CF-1.6, ACDD-1.3, NCCSV-1.1"
-*GLOBAL*,history,"last updated: 2026-12-06 13:05:27"
+*GLOBAL*,history,"last updated: 2026-12-07 14:50:31"
 *GLOBAL*,title,"Freshwater Indicators"
 *GLOBAL*,institution,"NOAA NWFSC"
 *GLOBAL*,summary,"Snow-water equivalent data were derived from the California Department of Water Resources snow survey (<a href="http://cdec.water.ca.gov/" target="_blank">http://cdec.water.ca.gov/</a>) and the Natural Resources Conservation Service's SNOTEL sites in WA, OR, CA and ID from sites with records that meet or exceed 30 years in duration (<a href="http://www.wcc.nrcs.usda.gov/snow/" target="_blank">http://www.wcc.nrcs.usda.gov/snow/</a>).; Additional Calculations: Anomalies of April 1 snow-water equivalents (SWE) for the CCE, calculated as an area-weighted average of data from the Columbia Glaciated ecoregion. SWE is a measure of the total water available in snowpack. Measurements on April 1st are considered the best indicator of maximum extent of snowpack.Snow-water equivalent data were derived from the California Department of Water Resources snow survey (<a href="http://cdec.water.ca.gov/" target="_blank">http://cdec.water.ca.gov/</a>) and the Natural Resources Conservation Service's SNOTEL sites in WA, OR, CA and ID from sites with records that meet or exceed 30 years in duration (<a href="http://www.wcc.nrcs.usda.gov/snow/" target="_blank">http://www.wcc.nrcs.usda.gov/snow/</a>).; Additional Calculations: Anomalies of April 1 snow-water equivalents (SWE) for the CCE, calculated as an area-weighted average of data from the Columbia Unglaciated ecoregion. SWE is a measure of the total water available in snowpack. Measurements on April 1st are considered the best indicator of maximum extent of snowpack.Snow-water equivalent data were derived from the California Department of Water Resources snow survey (<a href="http://cdec.water.ca.gov/" target="_blank">http://cdec.water.ca.gov/</a>) and the Natural Resources Conservation Service's SNOTEL sites in WA, OR, CA and ID from sites with records that meet or exceed 30 years in duration (<a href="http://www.wcc.nrcs.usda.gov/snow/" target="_blank">http://www.wcc.nrcs.usda.gov/snow/</a>).; Additional Calculations: Anomalies of April 1 snow-water equivalents (SWE) for the CCE, calculated as an area-weighted average of data from the OR & No. CA coastal ecoregion. SWE is a measure of the total water available in snowpack. Measurements on April 1st are considered the best indicator of maximum extent of snowpack.Snow-water equivalent data were derived from the California Department of Water Resources snow survey (<a href="http://cdec.water.ca.gov/" target="_blank">http://cdec.water.ca.gov/</a>) and the Natural Resources Conservation Service's SNOTEL sites in WA, OR, CA and ID from sites with records that meet or exceed 30 years in duration (<a href="http://www.wcc.nrcs.usda.gov/snow/" target="_blank">http://www.wcc.nrcs.usda.gov/snow/</a>).; Additional Calculations: Anomalies of April 1 snow-water equivalents (SWE) for the CCE, calculated as an area-weighted average of data from the Sacramento-San Joaquin ecoregion. SWE is a measure of the total water available in snowpack. Measurements on April 1st are considered the best indicator of maximum extent of snowpack.Snow-water equivalent data were derived from the California Department of Water Resources snow survey (<a href="http://cdec.water.ca.gov/" target="_blank">http://cdec.water.ca.gov/</a>) and the Natural Resources Conservation Service's SNOTEL sites in WA, OR, CA and ID from sites with records that meet or exceed 30 years in duration (<a href="http://www.wcc.nrcs.usda.gov/snow/" target="_blank">http://www.wcc.nrcs.usda.gov/snow/</a>).; Additional Calculations: Anomalies of April 1 snow-water equivalents (SWE) for the CCE, calculated as an area-weighted average of data from the Salish Sea ecoregion. SWE is a measure of the total water available in snowpack. Measurements on April 1st are considered the best indicator of maximum extent of snowpack."
@@ -8,384 +8,381 @@
 *GLOBAL*,contributor_email,"correigh.greene@noaa.gov"
 year,*DATA_TYPE*,String
 year,units,"yyyy"
-index,*DATA_TYPE*,float
+index,*DATA_TYPE*,String
 index,units,"anomaly"
 index,long_name,"Freshwater Indicator"
 timeseries,*DATA_TYPE*,String
+SEup,*DATA_TYPE*,float
+SElo,*DATA_TYPE*,float
 *END_METADATA*
-"year","index","timeseries"
-1967,1.01237015689494,"Columbia Glaciated"
-1968,0.313049040786147,"Columbia Glaciated"
-1969,0.849452194127971,"Columbia Glaciated"
-1970,-0.153063378164408,"Columbia Glaciated"
-1971,1.47512127774806,"Columbia Glaciated"
-1972,2.06021874161304,"Columbia Glaciated"
-1973,-0.436942987183214,"Columbia Glaciated"
-1974,2.19435295639865,"Columbia Glaciated"
-1975,0.812804172145586,"Columbia Glaciated"
-1976,0.728060146334099,"Columbia Glaciated"
-1977,-1.21547765133738,"Columbia Glaciated"
-1978,-0.0975121235574146,"Columbia Glaciated"
-1979,-0.365523515815097,"Columbia Glaciated"
-1980,0.146508212898475,"Columbia Glaciated"
-1981,-0.981219448933168,"Columbia Glaciated"
-1982,1.21288620457595,"Columbia Glaciated"
-1983,0.64817756843235,"Columbia Glaciated"
-1984,-0.327152360033642,"Columbia Glaciated"
-1985,0.350991310065897,"Columbia Glaciated"
-1986,-0.540234607072822,"Columbia Glaciated"
-1987,-0.344947454769458,"Columbia Glaciated"
-1988,-0.311837922765306,"Columbia Glaciated"
-1989,0.447172882702217,"Columbia Glaciated"
-1990,0.224964594065939,"Columbia Glaciated"
-1991,0.406390970584369,"Columbia Glaciated"
-1992,-0.850273365144316,"Columbia Glaciated"
-1993,-0.635183235045613,"Columbia Glaciated"
-1994,-0.615441312251345,"Columbia Glaciated"
-1995,0.209408060165015,"Columbia Glaciated"
-1996,0.172048141474963,"Columbia Glaciated"
-1997,2.23396315843732,"Columbia Glaciated"
-1998,-0.109189438445475,"Columbia Glaciated"
-1999,1.79694520439816,"Columbia Glaciated"
-2000,0.301693429109274,"Columbia Glaciated"
-2001,-1.17099358032946,"Columbia Glaciated"
-2002,0.782925396379205,"Columbia Glaciated"
-2003,-0.213367674694444,"Columbia Glaciated"
-2004,-0.344103813974351,"Columbia Glaciated"
-2005,-1.51894894510406,"Columbia Glaciated"
-2006,0.6559616448226,"Columbia Glaciated"
-2007,-0.333577834619634,"Columbia Glaciated"
-2008,0.730850042029464,"Columbia Glaciated"
-2009,-0.0870357415809027,"Columbia Glaciated"
-2010,-0.58881141351266,"Columbia Glaciated"
-2011,0.885978801303638,"Columbia Glaciated"
-2012,0.991743319434425,"Columbia Glaciated"
-2013,-0.21252524924901,"Columbia Glaciated"
-2014,0.324505583894846,"Columbia Glaciated"
-2015,-1.71316803614222,"Columbia Glaciated"
-2016,0.171303451293415,"Columbia Glaciated"
-2017,0.139584461209982,"Columbia Glaciated"
-2018,0.586661772476902,"Columbia Glaciated"
-2019,-0.53843660322134,"Columbia Glaciated"
-2020,0.0628032261053386,"Columbia Glaciated"
-2021,0.0620582821200847,"Columbia Glaciated"
-2022,-0.557987093485397,"Columbia Glaciated"
-2023,3.66935338034605e-05,"Columbia Glaciated"
-2024,-0.760905793458336,"Columbia Glaciated"
-2025,-0.191863634650882,"Columbia Glaciated"
-2026,-1.18313878142183,"Columbia Glaciated"
-1966,-0.501347568533466,"Columbia Unglaciated"
-1967,0.609544372867789,"Columbia Unglaciated"
-1968,0.35094715447354,"Columbia Unglaciated"
-1969,0.611348094766006,"Columbia Unglaciated"
-1970,0.247267733208823,"Columbia Unglaciated"
-1971,1.48666933013587,"Columbia Unglaciated"
-1972,2.53375424813616,"Columbia Unglaciated"
-1973,-0.642905738493757,"Columbia Unglaciated"
-1974,1.64666244980106,"Columbia Unglaciated"
-1975,1.03078327001859,"Columbia Unglaciated"
-1976,1.55582604154673,"Columbia Unglaciated"
-1977,-0.994193139872124,"Columbia Unglaciated"
-1978,0.533096691044458,"Columbia Unglaciated"
-1979,0.126972863881941,"Columbia Unglaciated"
-1980,0.283982574253416,"Columbia Unglaciated"
-1981,-0.992481980559306,"Columbia Unglaciated"
-1982,1.49342267710089,"Columbia Unglaciated"
-1983,0.907228029823837,"Columbia Unglaciated"
-1984,0.756788825958296,"Columbia Unglaciated"
-1985,0.792569029083049,"Columbia Unglaciated"
-1986,-0.104358714918442,"Columbia Unglaciated"
-1987,-0.528394563532808,"Columbia Unglaciated"
-1988,-0.407658554438166,"Columbia Unglaciated"
-1989,0.863688879790682,"Columbia Unglaciated"
-1990,-0.357787963942216,"Columbia Unglaciated"
-1991,-0.456706597913117,"Columbia Unglaciated"
-1992,-1.24014580671175,"Columbia Unglaciated"
-1993,0.0270151213446413,"Columbia Unglaciated"
-1994,-0.82805553588876,"Columbia Unglaciated"
-1995,-0.0764857204157544,"Columbia Unglaciated"
-1996,0.0357803819183617,"Columbia Unglaciated"
-1997,1.11414848909566,"Columbia Unglaciated"
-1998,-0.231119427809553,"Columbia Unglaciated"
-1999,1.381954225837,"Columbia Unglaciated"
-2000,0.29123526091635,"Columbia Unglaciated"
-2001,-1.0144521721955,"Columbia Unglaciated"
-2002,0.476411430362832,"Columbia Unglaciated"
-2003,-0.43526597476203,"Columbia Unglaciated"
-2004,-0.283165635614963,"Columbia Unglaciated"
-2005,-1.0644588308709,"Columbia Unglaciated"
-2006,0.802587148540892,"Columbia Unglaciated"
-2007,-0.625959377096669,"Columbia Unglaciated"
-2008,1.12515355495599,"Columbia Unglaciated"
-2009,0.382902028799622,"Columbia Unglaciated"
-2010,-0.535145845618611,"Columbia Unglaciated"
-2011,0.748661995766463,"Columbia Unglaciated"
-2012,0.190574734737461,"Columbia Unglaciated"
-2013,-0.561476314338962,"Columbia Unglaciated"
-2014,-0.0943292603109245,"Columbia Unglaciated"
-2015,-1.42907144492074,"Columbia Unglaciated"
-2016,-0.00958240283780163,"Columbia Unglaciated"
-2017,0.307354994987084,"Columbia Unglaciated"
-2018,-0.103431878170355,"Columbia Unglaciated"
-2019,0.24233557173008,"Columbia Unglaciated"
-2020,-0.0287114603614628,"Columbia Unglaciated"
-2021,0.0493210705401461,"Columbia Unglaciated"
-2022,-0.803405620483067,"Columbia Unglaciated"
-2023,0.863305562470239,"Columbia Unglaciated"
-2024,-0.170486055658242,"Columbia Unglaciated"
-2025,0.238474040258018,"Columbia Unglaciated"
-2026,-1.28442330880864,"Columbia Unglaciated"
-1937,0.347922021858827,"OR & N CA Coast"
-1938,0.876842899833065,"OR & N CA Coast"
-1939,-0.512353033089553,"OR & N CA Coast"
-1940,-0.615465727938824,"OR & N CA Coast"
-1941,1.25624052757424,"OR & N CA Coast"
-1942,0.0128882662414344,"OR & N CA Coast"
-1943,-0.253521347174896,"OR & N CA Coast"
-1944,-0.628312876161439,"OR & N CA Coast"
-1945,-0.142111714270156,"OR & N CA Coast"
-1946,0.762636714831338,"OR & N CA Coast"
-1947,-0.756128502795997,"OR & N CA Coast"
-1948,-0.427912206659446,"OR & N CA Coast"
-1949,0.586416224310982,"OR & N CA Coast"
-1950,0.296219888711262,"OR & N CA Coast"
-1951,0.0694992602965241,"OR & N CA Coast"
-1952,2.11818013968528,"OR & N CA Coast"
-1953,1.01425089949091,"OR & N CA Coast"
-1954,0.687946484870166,"OR & N CA Coast"
-1955,-0.557078933649624,"OR & N CA Coast"
-1956,1.55546741145806,"OR & N CA Coast"
-1957,-0.0931382885591633,"OR & N CA Coast"
-1958,1.52041171528001,"OR & N CA Coast"
-1959,-0.263040096936184,"OR & N CA Coast"
-1960,-0.20371869958784,"OR & N CA Coast"
-1961,0.551159638176441,"OR & N CA Coast"
-1962,0.740278648648591,"OR & N CA Coast"
-1963,-1.33023088082287,"OR & N CA Coast"
-1964,0.0370976669185815,"OR & N CA Coast"
-1965,-0.668522456680604,"OR & N CA Coast"
-1966,0.398443446885685,"OR & N CA Coast"
-1967,0.425765346870598,"OR & N CA Coast"
-1968,-0.359489853027342,"OR & N CA Coast"
-1969,1.67658014451598,"OR & N CA Coast"
-1970,-0.242602768566088,"OR & N CA Coast"
-1971,0.99475902794419,"OR & N CA Coast"
-1972,0.0598324279732521,"OR & N CA Coast"
-1973,0.430428430158345,"OR & N CA Coast"
-1974,0.433757912107282,"OR & N CA Coast"
-1975,1.99479733895236,"OR & N CA Coast"
-1976,-0.120521272226079,"OR & N CA Coast"
-1977,-1.07177378694108,"OR & N CA Coast"
-1978,0.0881371987888694,"OR & N CA Coast"
-1979,-0.642507816295859,"OR & N CA Coast"
-1980,-0.176312537548648,"OR & N CA Coast"
-1981,-0.856388836519268,"OR & N CA Coast"
-1982,0.5200871929674,"OR & N CA Coast"
-1983,2.05469907072768,"OR & N CA Coast"
-1984,0.517916785455728,"OR & N CA Coast"
-1985,0.866026391543845,"OR & N CA Coast"
-1986,-0.254899623608772,"OR & N CA Coast"
-1987,-0.15634700954159,"OR & N CA Coast"
-1988,-0.935732897088299,"OR & N CA Coast"
-1989,0.596482973351737,"OR & N CA Coast"
-1990,-0.803150760955449,"OR & N CA Coast"
-1991,-0.448922870791763,"OR & N CA Coast"
-1992,-0.931269201664954,"OR & N CA Coast"
-1993,0.498934662017308,"OR & N CA Coast"
-1994,-0.809455458631353,"OR & N CA Coast"
-1995,0.281695901614179,"OR & N CA Coast"
-1996,-0.149524048677678,"OR & N CA Coast"
-1997,-0.512816141490725,"OR & N CA Coast"
-1998,0.635582197305707,"OR & N CA Coast"
-1999,1.73400502455579,"OR & N CA Coast"
-2000,0.315508672365905,"OR & N CA Coast"
-2001,-0.958095058282746,"OR & N CA Coast"
-2002,0.294795124743697,"OR & N CA Coast"
-2003,-0.457555352960726,"OR & N CA Coast"
-2004,0.0493830312070373,"OR & N CA Coast"
-2005,-0.458079020101158,"OR & N CA Coast"
-2006,1.31884272346047,"OR & N CA Coast"
-2007,-0.58489305119933,"OR & N CA Coast"
-2008,1.03823254690739,"OR & N CA Coast"
-2009,-0.0581282199546036,"OR & N CA Coast"
-2010,-0.342674870609306,"OR & N CA Coast"
-2011,1.12051791436083,"OR & N CA Coast"
-2012,0.204178592511411,"OR & N CA Coast"
-2013,-0.590778384283394,"OR & N CA Coast"
-2014,-1.23494055469467,"OR & N CA Coast"
-2015,-1.45172542745996,"OR & N CA Coast"
-2016,0.0527651439822719,"OR & N CA Coast"
-2017,0.227092172613559,"OR & N CA Coast"
-2018,-0.745831955392809,"OR & N CA Coast"
-2019,0.748984782137658,"OR & N CA Coast"
-2020,-0.615834564141054,"OR & N CA Coast"
-2021,-0.276022949937338,"OR & N CA Coast"
-2022,-1.15594831678466,"OR & N CA Coast"
-2023,1.33471201372797,"OR & N CA Coast"
-2024,0.0175894560882445,"OR & N CA Coast"
-2025,0.624522451439533,"OR & N CA Coast"
-2026,-1.48854068504047,"OR & N CA Coast"
-1910,-0.399552818158148,"Sacramento - San Joaquin"
-1911,1.72467799036366,"Sacramento - San Joaquin"
-1912,-1.27572480330629,"Sacramento - San Joaquin"
-1913,-0.954671057520396,"Sacramento - San Joaquin"
-1914,1.32870688196406,"Sacramento - San Joaquin"
-1915,0.222848738743564,"Sacramento - San Joaquin"
-1916,0.623028156244106,"Sacramento - San Joaquin"
-1917,0.745474005895035,"Sacramento - San Joaquin"
-1918,0.123142277020539,"Sacramento - San Joaquin"
-1919,0.203962821176555,"Sacramento - San Joaquin"
-1920,-0.417743741519971,"Sacramento - San Joaquin"
-1921,0.599193187373493,"Sacramento - San Joaquin"
-1922,1.17896265776478,"Sacramento - San Joaquin"
-1923,-0.0160000051143063,"Sacramento - San Joaquin"
-1924,-1.22741540731093,"Sacramento - San Joaquin"
-1925,-0.496883866560254,"Sacramento - San Joaquin"
-1926,-1.06211719468495,"Sacramento - San Joaquin"
-1927,0.395610482006273,"Sacramento - San Joaquin"
-1928,-0.761579293246734,"Sacramento - San Joaquin"
-1929,-0.720668597734095,"Sacramento - San Joaquin"
-1930,-0.536055995143365,"Sacramento - San Joaquin"
-1931,-1.15539598275049,"Sacramento - San Joaquin"
-1932,0.605419832881316,"Sacramento - San Joaquin"
-1933,0.0305058272277491,"Sacramento - San Joaquin"
-1934,-1.28566202917532,"Sacramento - San Joaquin"
-1935,0.400033504907628,"Sacramento - San Joaquin"
-1936,0.501907849264925,"Sacramento - San Joaquin"
-1937,0.923913968312249,"Sacramento - San Joaquin"
-1938,1.85139636192247,"Sacramento - San Joaquin"
-1939,-0.579982782864647,"Sacramento - San Joaquin"
-1940,-0.0911331711079634,"Sacramento - San Joaquin"
-1941,0.755563095323898,"Sacramento - San Joaquin"
-1942,0.290590058557512,"Sacramento - San Joaquin"
-1943,0.1580226630957,"Sacramento - San Joaquin"
-1944,-0.0617166355586396,"Sacramento - San Joaquin"
-1945,0.401814738980158,"Sacramento - San Joaquin"
-1946,0.340562905450156,"Sacramento - San Joaquin"
-1947,-0.77609677629478,"Sacramento - San Joaquin"
-1948,-0.466684401727785,"Sacramento - San Joaquin"
-1949,0.678618475612187,"Sacramento - San Joaquin"
-1950,0.157925674444973,"Sacramento - San Joaquin"
-1951,-0.649512338499819,"Sacramento - San Joaquin"
-1952,2.4354075927425,"Sacramento - San Joaquin"
-1953,0.0590586776999651,"Sacramento - San Joaquin"
-1954,0.152968638729022,"Sacramento - San Joaquin"
-1955,-0.522861964447555,"Sacramento - San Joaquin"
-1956,0.679186699384778,"Sacramento - San Joaquin"
-1957,-0.454199112860503,"Sacramento - San Joaquin"
-1958,1.2705252872328,"Sacramento - San Joaquin"
-1959,-0.626104953243715,"Sacramento - San Joaquin"
-1960,-0.575854737895073,"Sacramento - San Joaquin"
-1961,-0.478250600624519,"Sacramento - San Joaquin"
-1962,1.01820602524101,"Sacramento - San Joaquin"
-1963,-0.944060036951349,"Sacramento - San Joaquin"
-1964,-0.42463893490566,"Sacramento - San Joaquin"
-1965,-0.0840310638195093,"Sacramento - San Joaquin"
-1966,-0.186105472710307,"Sacramento - San Joaquin"
-1967,0.517012097487537,"Sacramento - San Joaquin"
-1968,-0.398221167989161,"Sacramento - San Joaquin"
-1969,2.21393513145128,"Sacramento - San Joaquin"
-1970,-0.584550442011604,"Sacramento - San Joaquin"
-1971,0.326744333848956,"Sacramento - San Joaquin"
-1972,-0.683195382652487,"Sacramento - San Joaquin"
-1973,0.975921206270667,"Sacramento - San Joaquin"
-1974,0.420256232388922,"Sacramento - San Joaquin"
-1975,1.07295551247188,"Sacramento - San Joaquin"
-1976,-0.884410883025742,"Sacramento - San Joaquin"
-1977,-1.12277131371981,"Sacramento - San Joaquin"
-1978,0.919213072282645,"Sacramento - San Joaquin"
-1979,0.0925211501963558,"Sacramento - San Joaquin"
-1980,0.416029979665705,"Sacramento - San Joaquin"
-1981,-0.454358940716736,"Sacramento - San Joaquin"
-1982,0.508137696311487,"Sacramento - San Joaquin"
-1983,2.16662781291999,"Sacramento - San Joaquin"
-1984,-0.338026592238106,"Sacramento - San Joaquin"
-1985,0.186278527115478,"Sacramento - San Joaquin"
-1986,0.252853569939348,"Sacramento - San Joaquin"
-1987,-0.566182313356574,"Sacramento - San Joaquin"
-1988,-1.11957285079684,"Sacramento - San Joaquin"
-1989,-0.188548613382906,"Sacramento - San Joaquin"
-1990,-0.863224074523487,"Sacramento - San Joaquin"
-1991,-0.158538270706865,"Sacramento - San Joaquin"
-1992,-0.575950002117366,"Sacramento - San Joaquin"
-1993,0.887861795717566,"Sacramento - San Joaquin"
-1994,-0.697401972548358,"Sacramento - San Joaquin"
-1995,1.30848819595804,"Sacramento - San Joaquin"
-1996,0.0499391579589539,"Sacramento - San Joaquin"
-1997,-0.488134079632943,"Sacramento - San Joaquin"
-1998,1.07636602487588,"Sacramento - San Joaquin"
-1999,0.181499713840247,"Sacramento - San Joaquin"
-2000,-0.0395906163523132,"Sacramento - San Joaquin"
-2001,-0.529109583818017,"Sacramento - San Joaquin"
-2002,-0.0429483132917561,"Sacramento - San Joaquin"
-2003,-0.566360198581572,"Sacramento - San Joaquin"
-2004,-0.2425021983981,"Sacramento - San Joaquin"
-2005,0.679242507102621,"Sacramento - San Joaquin"
-2006,0.659571430760745,"Sacramento - San Joaquin"
-2007,-1.03006873832841,"Sacramento - San Joaquin"
-2008,0.252886640435025,"Sacramento - San Joaquin"
-2009,-0.227021454680625,"Sacramento - San Joaquin"
-2010,0.199562742301002,"Sacramento - San Joaquin"
-2011,1.4062779160684,"Sacramento - San Joaquin"
-2012,-0.696089273848362,"Sacramento - San Joaquin"
-2013,-0.947553485124185,"Sacramento - San Joaquin"
-2014,-1.21483681159848,"Sacramento - San Joaquin"
-2015,-1.51171891796634,"Sacramento - San Joaquin"
-2016,-0.299015981886792,"Sacramento - San Joaquin"
-2017,0.714773622619712,"Sacramento - San Joaquin"
-2018,-0.628953197902837,"Sacramento - San Joaquin"
-2019,1.28530529795296,"Sacramento - San Joaquin"
-2020,-0.71560693888874,"Sacramento - San Joaquin"
-2021,-0.622362007137749,"Sacramento - San Joaquin"
-2022,-1.12388161932871,"Sacramento - San Joaquin"
-2023,2.02088860107745,"Sacramento - San Joaquin"
-2024,0.1227803837676,"Sacramento - San Joaquin"
-2025,-0.198092054290583,"Sacramento - San Joaquin"
-2026,-1.44858234552405,"Sacramento - San Joaquin"
-1981,-2.19028396261949,"Salish Sea & WA Coast"
-1982,0.627056917238113,"Salish Sea & WA Coast"
-1983,-0.737509597018349,"Salish Sea & WA Coast"
-1984,-0.624472751579996,"Salish Sea & WA Coast"
-1985,0.606999589325277,"Salish Sea & WA Coast"
-1986,-0.466881440883013,"Salish Sea & WA Coast"
-1987,0.0397579407740602,"Salish Sea & WA Coast"
-1988,0.390172968515786,"Salish Sea & WA Coast"
-1989,1.06756883053612,"Salish Sea & WA Coast"
-1990,0.845993504463303,"Salish Sea & WA Coast"
-1991,0.0479795409493588,"Salish Sea & WA Coast"
-1992,-1.00159383989008,"Salish Sea & WA Coast"
-1993,-0.682329619625584,"Salish Sea & WA Coast"
-1994,-0.402308338549275,"Salish Sea & WA Coast"
-1995,-0.180569558190526,"Salish Sea & WA Coast"
-1996,-0.91366156155749,"Salish Sea & WA Coast"
-1997,1.65331329221529,"Salish Sea & WA Coast"
-1998,-0.104543753787737,"Salish Sea & WA Coast"
-1999,1.58561987291392,"Salish Sea & WA Coast"
-2000,0.493079936501303,"Salish Sea & WA Coast"
-2001,-0.822671636946835,"Salish Sea & WA Coast"
-2002,1.16296974210145,"Salish Sea & WA Coast"
-2003,-0.737566076584762,"Salish Sea & WA Coast"
-2004,-0.10353139906819,"Salish Sea & WA Coast"
-2005,-1.62921792251784,"Salish Sea & WA Coast"
-2006,0.574463251555703,"Salish Sea & WA Coast"
-2007,0.167725392752702,"Salish Sea & WA Coast"
-2008,1.64091781875142,"Salish Sea & WA Coast"
-2009,0.325674483635021,"Salish Sea & WA Coast"
-2010,-0.854761205431777,"Salish Sea & WA Coast"
-2011,0.291845332980425,"Salish Sea & WA Coast"
-2012,1.17017934796655,"Salish Sea & WA Coast"
-2013,0.433526467728074,"Salish Sea & WA Coast"
-2014,-0.0247411730892195,"Salish Sea & WA Coast"
-2015,-2.03956918385708,"Salish Sea & WA Coast"
-2016,-0.0344536075351078,"Salish Sea & WA Coast"
-2017,0.313327596574845,"Salish Sea & WA Coast"
-2018,0.227849458645799,"Salish Sea & WA Coast"
-2019,-0.699028132340728,"Salish Sea & WA Coast"
-2020,0.341465481016561,"Salish Sea & WA Coast"
-2021,0.945747529140729,"Salish Sea & WA Coast"
-2022,-0.257770148168888,"Salish Sea & WA Coast"
-2023,0.0994735615244483,"Salish Sea & WA Coast"
-2024,-0.835488620167881,"Salish Sea & WA Coast"
-2025,-0.515871118962487,"Salish Sea & WA Coast"
-2026,-1.11543689730193,"Salish Sea & WA Coast"
+"year","index","timeseries","SEup","SElo"
+1967,"snowpack","Columbia Glaciated",2.24731092534934,-0.237715169220969
+1968,"snowpack","Columbia Glaciated",1.55418006385603,-0.930846029458579
+1969,"snowpack","Columbia Glaciated",1.68876975211434,0.0724958357841903
+1970,"snowpack","Columbia Glaciated",0.619016830924156,-0.862986574449534
+1971,"snowpack","Columbia Glaciated",2.1762070096034,0.693629939182603
+1972,"snowpack","Columbia Glaciated",2.83485172477672,1.3508697290326
+1973,"snowpack","Columbia Glaciated",0.374237420830778,-1.1078427483492
+1974,"snowpack","Columbia Glaciated",2.89447849565951,1.41203873097498
+1975,"snowpack","Columbia Glaciated",1.53283394174837,0.0809788952318046
+1976,"snowpack","Columbia Glaciated",1.53069583866524,0.0938821291645278
+1977,"snowpack","Columbia Glaciated",-0.534596570401779,-1.95931577203814
+1978,"snowpack","Columbia Glaciated",0.506573623996858,-0.918058057628728
+1979,"snowpack","Columbia Glaciated",-0.0598937693446586,-0.920580156199754
+1980,"snowpack","Columbia Glaciated",0.638429943969631,-0.287266037099178
+1981,"snowpack","Columbia Glaciated",-0.635126877845317,-1.47525366636973
+1982,"snowpack","Columbia Glaciated",1.48699409386761,0.806069436803722
+1983,"snowpack","Columbia Glaciated",0.915307295418149,0.223234489628581
+1984,"snowpack","Columbia Glaciated",-0.0556553338559255,-0.712773384456
+1985,"snowpack","Columbia Glaciated",0.578236935240245,-0.0783030391076997
+1986,"snowpack","Columbia Glaciated",-0.260701802049657,-0.913329388309464
+1987,"snowpack","Columbia Glaciated",-0.107505128697503,-0.760397985116969
+1988,"snowpack","Columbia Glaciated",-0.0258984408956323,-0.670952444868739
+1989,"snowpack","Columbia Glaciated",0.755656417096601,0.110475229333554
+1990,"snowpack","Columbia Glaciated",0.46857768282965,-0.167161460501849
+1991,"snowpack","Columbia Glaciated",0.75089775613609,0.126215871887481
+1992,"snowpack","Columbia Glaciated",-0.621339515118131,-1.22732059718031
+1993,"snowpack","Columbia Glaciated",-0.433819314619624,-1.04006652426809
+1994,"snowpack","Columbia Glaciated",-0.367140264058635,-0.973055011504571
+1995,"snowpack","Columbia Glaciated",0.414019519171224,-0.18702887798937
+1996,"snowpack","Columbia Glaciated",0.491789804267323,-0.109012348615824
+1997,"snowpack","Columbia Glaciated",2.48803042793047,1.88456443824334
+1998,"snowpack","Columbia Glaciated",0.173381623258387,-0.427352332654978
+1999,"snowpack","Columbia Glaciated",2.11138255890374,1.51060934493298
+2000,"snowpack","Columbia Glaciated",0.511578741982769,-0.0893460622120612
+2001,"snowpack","Columbia Glaciated",-0.96168806037706,-1.56264266720875
+2002,"snowpack","Columbia Glaciated",1.06558686961794,0.464776790924318
+2003,"snowpack","Columbia Glaciated",0.09093861148516,-0.509762051331336
+2004,"snowpack","Columbia Glaciated",-0.0884957061769986,-0.689121404223654
+2005,"snowpack","Columbia Glaciated",-1.30536962533746,-1.90603633707514
+2006,"snowpack","Columbia Glaciated",0.934150142023324,0.333492559371185
+2007,"snowpack","Columbia Glaciated",-0.0443085952855899,-0.644987181236003
+2008,"snowpack","Columbia Glaciated",0.959644972067876,0.358970481699961
+2009,"snowpack","Columbia Glaciated",0.14112573907373,-0.460046339351698
+2010,"snowpack","Columbia Glaciated",-0.295357726088908,-0.895999520110656
+2011,"snowpack","Columbia Glaciated",1.15686359482473,0.555859439525943
+2012,"snowpack","Columbia Glaciated",1.28436985081597,0.683724998505079
+2013,"snowpack","Columbia Glaciated",0.152150456289766,-0.449444208933568
+2014,"snowpack","Columbia Glaciated",0.610722528028033,0.00970472243637937
+2015,"snowpack","Columbia Glaciated",-1.35847015133067,-1.95986967683354
+2016,"snowpack","Columbia Glaciated",0.520072137219569,-0.081023346949997
+2017,"snowpack","Columbia Glaciated",0.467776420733048,-0.133164516916895
+2018,"snowpack","Columbia Glaciated",0.904829102444844,0.304145799115107
+2019,"snowpack","Columbia Glaciated",-0.317017819781937,-0.917799429982799
+2020,"snowpack","Columbia Glaciated",0.424764797667862,-0.176493903224557
+2021,"snowpack","Columbia Glaciated",0.36456866516503,-0.236288142979536
+2022,"snowpack","Columbia Glaciated",-0.259953699669975,-0.860901932905679
+2023,"snowpack","Columbia Glaciated",0.267068656182217,-0.333675328920258
+2024,"snowpack","Columbia Glaciated",-0.50669358737373,-1.10734264657241
+2025,"snowpack","Columbia Glaciated",0.112189416962296,-0.488463982964746
+1966,"snowpack","Columbia Unglaciated",0.938683378484206,-1.95116618025728
+1967,"snowpack","Columbia Unglaciated",2.04203002160018,-0.847819537457589
+1968,"snowpack","Columbia Unglaciated",1.48730612180574,-0.771779675417524
+1969,"snowpack","Columbia Unglaciated",1.67963243281933,-0.579247005785101
+1970,"snowpack","Columbia Unglaciated",1.31355420115056,-0.945445969028466
+1971,"snowpack","Columbia Unglaciated",2.42324716829755,0.199169051461932
+1972,"snowpack","Columbia Unglaciated",3.71529561637604,1.49233070296685
+1973,"snowpack","Columbia Unglaciated",0.443111782697968,-1.77223635057765
+1974,"snowpack","Columbia Unglaciated",2.65046232679227,0.434176074255196
+1975,"snowpack","Columbia Unglaciated",2.18382128932825,-0.0318984981685071
+1976,"snowpack","Columbia Unglaciated",2.66938546414605,0.454141328671239
+1977,"snowpack","Columbia Unglaciated",0.276163275524423,-1.8899331997458
+1978,"snowpack","Columbia Unglaciated",1.53327996179216,-0.630176788986724
+1979,"snowpack","Columbia Unglaciated",0.46079499263317,-0.239164120958408
+1980,"snowpack","Columbia Unglaciated",0.647093034972766,-0.0309891377590971
+1981,"snowpack","Columbia Unglaciated",-0.723730128957044,-1.33083696902794
+1982,"snowpack","Columbia Unglaciated",1.74376989310708,1.1772370732688
+1983,"snowpack","Columbia Unglaciated",1.11777131076148,0.572538847976517
+1984,"snowpack","Columbia Unglaciated",0.960750399445544,0.429715051912462
+1985,"snowpack","Columbia Unglaciated",1.12560505680758,0.596020852787682
+1986,"snowpack","Columbia Unglaciated",-0.00654080092438252,-0.536180058302977
+1987,"snowpack","Columbia Unglaciated",-0.1991441683394,-0.728295325545608
+1988,"snowpack","Columbia Unglaciated",-0.182751940697263,-0.711735434561439
+1989,"snowpack","Columbia Unglaciated",1.07599868153765,0.54700350735733
+1990,"snowpack","Columbia Unglaciated",0.0333592638116004,-0.495690500683775
+1991,"snowpack","Columbia Unglaciated",-0.11907819961844,-0.648201789852683
+1992,"snowpack","Columbia Unglaciated",-0.926307277705094,-1.45557282617857
+1993,"snowpack","Columbia Unglaciated",0.24187675463851,-0.286937360498728
+1994,"snowpack","Columbia Unglaciated",-0.573444422313398,-1.1020757389495
+1995,"snowpack","Columbia Unglaciated",0.0317810040129258,-0.49258017731053
+1996,"snowpack","Columbia Unglaciated",0.26204949069179,-0.261205492724882
+1997,"snowpack","Columbia Unglaciated",1.25656429747393,0.733193953258544
+1998,"snowpack","Columbia Unglaciated",-0.0641707163722201,-0.587363615230809
+1999,"snowpack","Columbia Unglaciated",1.66910835963519,1.14555355678396
+2000,"snowpack","Columbia Unglaciated",0.517401248549786,-0.00574323419937677
+2001,"snowpack","Columbia Unglaciated",-0.701447800687358,-1.22482851571072
+2002,"snowpack","Columbia Unglaciated",0.678727112066586,0.155496783374182
+2003,"snowpack","Columbia Unglaciated",-0.235745348250664,-0.759121326916157
+2004,"snowpack","Columbia Unglaciated",-0.0913750115449293,-0.614641250866471
+2005,"snowpack","Columbia Unglaciated",-0.768522748520546,-1.29173946981965
+2006,"snowpack","Columbia Unglaciated",0.923087024221808,0.399731714304877
+2007,"snowpack","Columbia Unglaciated",-0.374096495402692,-0.897413043254931
+2008,"snowpack","Columbia Unglaciated",1.30956976252246,0.786304618100804
+2009,"snowpack","Columbia Unglaciated",0.568857271281056,0.045263202493192
+2010,"snowpack","Columbia Unglaciated",-0.339814471348502,-0.862980414711393
+2011,"snowpack","Columbia Unglaciated",0.97946064162779,0.456217748422896
+2012,"snowpack","Columbia Unglaciated",0.389551460071146,-0.133669817845289
+2013,"snowpack","Columbia Unglaciated",-0.312508258583214,-0.835881758739919
+2014,"snowpack","Columbia Unglaciated",0.112520861944893,-0.41070767404818
+2015,"snowpack","Columbia Unglaciated",-1.18915734616259,-1.7122999992727
+2016,"snowpack","Columbia Unglaciated",0.194429185963808,-0.328706673197168
+2017,"snowpack","Columbia Unglaciated",0.501345969290877,-0.0218431218418742
+2018,"snowpack","Columbia Unglaciated",0.207313543605368,-0.315967465822823
+2019,"snowpack","Columbia Unglaciated",0.437794382372539,-0.0854791482372537
+2020,"snowpack","Columbia Unglaciated",0.186499153424032,-0.336869418264865
+2021,"snowpack","Columbia Unglaciated",0.241635505231675,-0.281752908693294
+2022,"snowpack","Columbia Unglaciated",-0.591827031887921,-1.11497837457151
+2023,"snowpack","Columbia Unglaciated",1.24925899491292,0.724759541122731
+2024,"snowpack","Columbia Unglaciated",0.0805403093803448,-0.442747360717697
+2025,"snowpack","Columbia Unglaciated",0.402340583800628,-0.120940278748729
+1981,"snowpack","Salish Sea & WA Coast",-1.5579591269512,-2.94309153505878
+1982,"snowpack","Salish Sea & WA Coast",1.19818117823467,-0.0897143927180624
+1983,"snowpack","Salish Sea & WA Coast",-0.241125523335932,-1.4857384426996
+1984,"snowpack","Salish Sea & WA Coast",0.147039583541043,-0.977025136396104
+1985,"snowpack","Salish Sea & WA Coast",1.32013541957909,0.196094990191713
+1986,"snowpack","Salish Sea & WA Coast",5.52840615120065e-06,-1.12049314300899
+1987,"snowpack","Salish Sea & WA Coast",0.581732399997198,-0.538335207222645
+1988,"snowpack","Salish Sea & WA Coast",0.953010346996968,-0.167672694598644
+1989,"snowpack","Salish Sea & WA Coast",1.58795800728115,0.648128328510285
+1990,"snowpack","Salish Sea & WA Coast",1.193255227299,0.408792939438384
+1991,"snowpack","Salish Sea & WA Coast",0.384099769805097,-0.399489151686487
+1992,"snowpack","Salish Sea & WA Coast",-0.700963473878173,-1.48328567708346
+1993,"snowpack","Salish Sea & WA Coast",-0.362172564636339,-1.14446288705715
+1994,"snowpack","Salish Sea & WA Coast",0.0604396171775543,-0.71374476167775
+1995,"snowpack","Salish Sea & WA Coast",0.412862815432683,-0.309538968553519
+1996,"snowpack","Salish Sea & WA Coast",-0.589700061262628,-1.18696189070556
+1997,"snowpack","Salish Sea & WA Coast",1.81801626303071,1.21348838244729
+1998,"snowpack","Salish Sea & WA Coast",0.199234791146764,-0.398453482661772
+1999,"snowpack","Salish Sea & WA Coast",2.32091173364145,1.70473712442633
+2000,"snowpack","Salish Sea & WA Coast",0.759971240436477,0.163493740933396
+2001,"snowpack","Salish Sea & WA Coast",-0.703773319471448,-1.30051044590964
+2002,"snowpack","Salish Sea & WA Coast",1.26594292087669,0.667481239343053
+2003,"snowpack","Salish Sea & WA Coast",-0.421945900818685,-1.018614791618
+2004,"snowpack","Salish Sea & WA Coast",0.210322441886946,-0.386488640007347
+2005,"snowpack","Salish Sea & WA Coast",-1.39360547709189,-1.99120640029527
+2006,"snowpack","Salish Sea & WA Coast",0.738833734888778,0.142171136672589
+2007,"snowpack","Salish Sea & WA Coast",0.487702415992765,-0.108917570167784
+2008,"snowpack","Salish Sea & WA Coast",1.55109456116248,0.95070288660116
+2009,"snowpack","Salish Sea & WA Coast",0.207546436606321,-0.397523290455112
+2010,"snowpack","Salish Sea & WA Coast",-0.363748558196291,-0.966005250953276
+2011,"snowpack","Salish Sea & WA Coast",0.728752415606849,0.124178752445617
+2012,"snowpack","Salish Sea & WA Coast",1.39386942978636,0.796793600691882
+2013,"snowpack","Salish Sea & WA Coast",0.698846569317873,0.102106491566818
+2014,"snowpack","Salish Sea & WA Coast",0.276826210818502,-0.32008401133982
+2015,"snowpack","Salish Sea & WA Coast",-1.9010878287259,-2.4981201285658
+2016,"snowpack","Salish Sea & WA Coast",0.28614038638287,-0.311642638312887
+2017,"snowpack","Salish Sea & WA Coast",0.562292752053319,-0.0341637796336306
+2018,"snowpack","Salish Sea & WA Coast",0.597120324316216,-0.00541581597768697
+2019,"snowpack","Salish Sea & WA Coast",-0.471732712677419,-1.06827218885588
+2020,"snowpack","Salish Sea & WA Coast",0.635285426811501,0.0376764665651987
+2021,"snowpack","Salish Sea & WA Coast",1.24597087393783,0.649058392403296
+2022,"snowpack","Salish Sea & WA Coast",0.0245897603431445,-0.571954879117879
+2023,"snowpack","Salish Sea & WA Coast",0.34872203822587,-0.248236236018799
+2024,"snowpack","Salish Sea & WA Coast",-0.517964976107212,-1.11455250595366
+2025,"snowpack","Salish Sea & WA Coast",-0.0280960607042025,-0.628855182858383
+1937,"snowpack","OR & N CA Coast",1.32867708282148,-0.720628324834488
+1938,"snowpack","OR & N CA Coast",1.80786158164036,-0.241479972159626
+1939,"snowpack","OR & N CA Coast",0.485301998849624,-1.56399794019428
+1940,"snowpack","OR & N CA Coast",0.42249403818169,-1.51301543463119
+1941,"snowpack","OR & N CA Coast",2.20311457455067,0.267635898773054
+1942,"snowpack","OR & N CA Coast",0.95815817296472,-0.977310362209525
+1943,"snowpack","OR & N CA Coast",0.746538037435359,-1.18894851260358
+1944,"snowpack","OR & N CA Coast",0.245186984546512,-1.69032388261106
+1945,"snowpack","OR & N CA Coast",0.774251811507115,-1.16122716800249
+1946,"snowpack","OR & N CA Coast",1.57762186613551,0.0589495749122136
+1947,"snowpack","OR & N CA Coast",-0.148928405215992,-1.64570206315683
+1948,"snowpack","OR & N CA Coast",0.306755134284105,-1.19164074143788
+1949,"snowpack","OR & N CA Coast",1.4392837851542,-0.053467379721025
+1950,"snowpack","OR & N CA Coast",1.10324091103994,-0.391060574978083
+1951,"snowpack","OR & N CA Coast",0.848945625564659,-0.552396611092845
+1952,"snowpack","OR & N CA Coast",3.10475844588876,1.70241775463073
+1953,"snowpack","OR & N CA Coast",1.74303014806753,0.341905120398618
+1954,"snowpack","OR & N CA Coast",1.39054534077734,-0.00999883043424587
+1955,"snowpack","OR & N CA Coast",0.188980389316074,-1.21336586704985
+1956,"snowpack","OR & N CA Coast",2.14718546156143,0.663370385133539
+1957,"snowpack","OR & N CA Coast",0.619394467156258,-0.788824898647741
+1958,"snowpack","OR & N CA Coast",2.32841586293557,0.924879644674825
+1959,"snowpack","OR & N CA Coast",0.268275685553216,-1.13605349792029
+1960,"snowpack","OR & N CA Coast",0.658469858937208,-0.743159252728139
+1961,"snowpack","OR & N CA Coast",1.23577323476073,-0.164924588897843
+1962,"snowpack","OR & N CA Coast",1.3550561698828,-0.0454493296415881
+1963,"snowpack","OR & N CA Coast",-0.693451151814804,-2.09462203269365
+1964,"snowpack","OR & N CA Coast",1.01550531111527,-0.390760232792855
+1965,"snowpack","OR & N CA Coast",0.029434834232511,-1.37146652216245
+1966,"snowpack","OR & N CA Coast",1.16069666998347,-0.240466415345001
+1967,"snowpack","OR & N CA Coast",1.21993477518386,-0.181453934114684
+1968,"snowpack","OR & N CA Coast",0.409296078194283,-0.99133357314858
+1969,"snowpack","OR & N CA Coast",2.45329543378587,1.05238865549606
+1970,"snowpack","OR & N CA Coast",0.285040801275348,-1.11605802372344
+1971,"snowpack","OR & N CA Coast",1.81460411475778,0.412790039611463
+1972,"snowpack","OR & N CA Coast",0.793507613593065,-0.609590163652811
+1973,"snowpack","OR & N CA Coast",1.07059871264234,-0.3303131726444
+1974,"snowpack","OR & N CA Coast",1.36331653877343,-0.523180503525579
+1975,"snowpack","OR & N CA Coast",2.81845819470189,1.41686325941422
+1976,"snowpack","OR & N CA Coast",0.775287757795568,-0.63529298604469
+1977,"snowpack","OR & N CA Coast",-0.264194593476003,-1.67028941550025
+1978,"snowpack","OR & N CA Coast",0.463689528010113,-1.00842952450821
+1979,"snowpack","OR & N CA Coast",-0.198815344329332,-1.18167140627378
+1980,"snowpack","OR & N CA Coast",0.353415151612094,-0.643263145176447
+1981,"snowpack","OR & N CA Coast",-0.470081058849762,-1.23424944961172
+1982,"snowpack","OR & N CA Coast",0.857433786626246,0.0387320153537421
+1983,"snowpack","OR & N CA Coast",2.34806666727855,1.58718712538146
+1984,"snowpack","OR & N CA Coast",0.808912316836454,0.04761115997188
+1985,"snowpack","OR & N CA Coast",1.27163830426323,0.513231201709502
+1986,"snowpack","OR & N CA Coast",0.0556433806410307,-0.702773552728961
+1987,"snowpack","OR & N CA Coast",0.154853517446217,-0.603821734549242
+1988,"snowpack","OR & N CA Coast",-0.570926797732246,-1.3297167702621
+1989,"snowpack","OR & N CA Coast",0.95955592033554,0.200982570741866
+1990,"snowpack","OR & N CA Coast",-0.433360409916467,-1.19166487597445
+1991,"snowpack","OR & N CA Coast",-0.101321320789582,-0.860588009129946
+1992,"snowpack","OR & N CA Coast",-0.530675269108861,-1.29547547010987
+1993,"snowpack","OR & N CA Coast",0.84443694592601,0.085992299011508
+1994,"snowpack","OR & N CA Coast",-0.489428988580144,-1.24769949843609
+1995,"snowpack","OR & N CA Coast",0.573127406271407,-0.186972353976546
+1996,"snowpack","OR & N CA Coast",0.196426297104487,-0.56347381696275
+1997,"snowpack","OR & N CA Coast",-0.156311925008494,-0.914453985400736
+1998,"snowpack","OR & N CA Coast",1.03798793541385,0.275682651792475
+1999,"snowpack","OR & N CA Coast",2.14917898572742,1.37542450230485
+2000,"snowpack","OR & N CA Coast",0.626789481145152,-0.131889020121665
+2001,"snowpack","OR & N CA Coast",-0.562198233163927,-1.32579235720557
+2002,"snowpack","OR & N CA Coast",0.617180754208827,-0.144507473425373
+2003,"snowpack","OR & N CA Coast",-0.182274855861238,-0.941172538600562
+2004,"snowpack","OR & N CA Coast",0.356638030323467,-0.404003691970309
+2005,"snowpack","OR & N CA Coast",-0.106329184300493,-0.86808339124216
+2006,"snowpack","OR & N CA Coast",1.66430500934075,0.878529392811823
+2007,"snowpack","OR & N CA Coast",-0.262844510626547,-1.0340639308335
+2008,"snowpack","OR & N CA Coast",1.43298815982709,0.662280795211102
+2009,"snowpack","OR & N CA Coast",0.254738779315009,-0.506472758986088
+2010,"snowpack","OR & N CA Coast",-0.00268281815858395,-0.789533737396802
+2011,"snowpack","OR & N CA Coast",1.48136582169407,0.694738914947035
+2012,"snowpack","OR & N CA Coast",0.588717755326327,-0.188623974834118
+2013,"snowpack","OR & N CA Coast",-0.198921787522371,-0.967491470732236
+2014,"snowpack","OR & N CA Coast",-0.822468022175428,-1.58516806981506
+2015,"snowpack","OR & N CA Coast",-1.05433179754326,-1.8167615120588
+2016,"snowpack","OR & N CA Coast",0.410378230430237,-0.370430771580469
+2017,"snowpack","OR & N CA Coast",0.563238882710107,-0.214652104166643
+2018,"snowpack","OR & N CA Coast",-0.330591365847389,-1.09042060193548
+2019,"snowpack","OR & N CA Coast",1.20173919248767,0.43361311933739
+2020,"snowpack","OR & N CA Coast",-0.276713471581415,-1.03675653727849
+2021,"snowpack","OR & N CA Coast",0.0995876862304306,-0.660536795594792
+2022,"snowpack","OR & N CA Coast",-0.793403113344418,-1.55808722492041
+2023,"snowpack","OR & N CA Coast",1.75782991412204,0.978898544561183
+2024,"snowpack","OR & N CA Coast",0.363476705175645,-0.393847698272073
+2025,"snowpack","OR & N CA Coast",0.951571662976918,0.186063489342416
+1910,"snowpack","Sacramento San Joaquin",0.680706497510332,-1.52270811667875
+1911,"snowpack","Sacramento San Joaquin",2.87686712905872,0.673437159759508
+1912,"snowpack","Sacramento San Joaquin",-0.227295183664801,-2.40813651301733
+1913,"snowpack","Sacramento San Joaquin",0.0501091399612779,-2.02742270450455
+1914,"snowpack","Sacramento San Joaquin",2.35897474980354,0.230575952071992
+1915,"snowpack","Sacramento San Joaquin",1.34188839061677,-0.926149055503346
+1916,"snowpack","Sacramento San Joaquin",1.45116000811786,-0.620251154959848
+1917,"snowpack","Sacramento San Joaquin",1.77022937668051,-0.35810750752568
+1918,"snowpack","Sacramento San Joaquin",1.31401111021063,-1.10066073683332
+1919,"snowpack","Sacramento San Joaquin",1.16899383384446,-0.82766610953339
+1920,"snowpack","Sacramento San Joaquin",0.532094456410877,-1.44985562641976
+1921,"snowpack","Sacramento San Joaquin",1.51639785293753,-0.512545516215641
+1922,"snowpack","Sacramento San Joaquin",2.11156632491222,0.129615122293171
+1923,"snowpack","Sacramento San Joaquin",0.958308189396434,-1.02804361323999
+1924,"snowpack","Sacramento San Joaquin",-0.289063586397593,-2.27235379815857
+1925,"snowpack","Sacramento San Joaquin",0.129304514117846,-1.4509564977782
+1926,"snowpack","Sacramento San Joaquin",-0.228640698437652,-1.69359540810671
+1927,"snowpack","Sacramento San Joaquin",0.896751462643815,-0.660070115266406
+1928,"snowpack","Sacramento San Joaquin",-0.0363114011917267,-1.56219995852302
+1929,"snowpack","Sacramento San Joaquin",0.0308131366192531,-1.43877164966179
+1930,"snowpack","Sacramento San Joaquin",-0.0275720268735435,-1.09510430393508
+1931,"snowpack","Sacramento San Joaquin",-0.688601540677217,-1.78638248999451
+1932,"snowpack","Sacramento San Joaquin",1.01089768323813,-0.0514600731569628
+1933,"snowpack","Sacramento San Joaquin",0.436997977075743,-0.622973362537344
+1934,"snowpack","Sacramento San Joaquin",-0.753160155823228,-1.82496633000446
+1935,"snowpack","Sacramento San Joaquin",0.967322211728517,-0.215438683718747
+1936,"snowpack","Sacramento San Joaquin",1.06510561464401,-0.00543831879609657
+1937,"snowpack","Sacramento San Joaquin",1.47923600473917,0.399705160698328
+1938,"snowpack","Sacramento San Joaquin",2.21816516391928,1.19060673712936
+1939,"snowpack","Sacramento San Joaquin",-0.0452538453060783,-1.07277654806067
+1940,"snowpack","Sacramento San Joaquin",0.408596719499693,-0.64375191250546
+1941,"snowpack","Sacramento San Joaquin",1.48888090718042,0.45242743421688
+1942,"snowpack","Sacramento San Joaquin",0.722922898618299,-0.293183285040608
+1943,"snowpack","Sacramento San Joaquin",0.698171184908323,-0.330046033059964
+1944,"snowpack","Sacramento San Joaquin",0.200362332659926,-0.746578033420782
+1945,"snowpack","Sacramento San Joaquin",0.905292608784125,-0.0408806913827385
+1946,"snowpack","Sacramento San Joaquin",0.837923805559135,-0.107327249561925
+1947,"snowpack","Sacramento San Joaquin",-0.284661861668823,-1.23418942327412
+1948,"snowpack","Sacramento San Joaquin",-0.0716181518361206,-1.02149419180046
+1949,"snowpack","Sacramento San Joaquin",1.09771479686495,0.153264583270379
+1950,"snowpack","Sacramento San Joaquin",0.576438578068845,-0.366814315768736
+1951,"snowpack","Sacramento San Joaquin",-0.221473381426513,-1.16533630871156
+1952,"snowpack","Sacramento San Joaquin",2.47096354570674,1.51430627189679
+1953,"snowpack","Sacramento San Joaquin",0.455908655808711,-0.488934248181597
+1954,"snowpack","Sacramento San Joaquin",0.588811782870538,-0.353821951051068
+1955,"snowpack","Sacramento San Joaquin",-0.0632878297515487,-1.0070599528985
+1956,"snowpack","Sacramento San Joaquin",1.12455191970156,0.181847094026317
+1957,"snowpack","Sacramento San Joaquin",0.0871235222960381,-0.855556243450746
+1958,"snowpack","Sacramento San Joaquin",1.87266822036932,0.914276594243926
+1959,"snowpack","Sacramento San Joaquin",-0.235123702006239,-1.18730759702995
+1960,"snowpack","Sacramento San Joaquin",-0.0854635513966074,-1.08489237878273
+1961,"snowpack","Sacramento San Joaquin",-0.021286937126371,-0.967823065529604
+1962,"snowpack","Sacramento San Joaquin",1.49334124810406,0.550172336463774
+1963,"snowpack","Sacramento San Joaquin",-0.50285862850547,-1.44669866734257
+1964,"snowpack","Sacramento San Joaquin",-0.0576732537107982,-1.000654077926
+1965,"snowpack","Sacramento San Joaquin",0.311799302750992,-0.631653666550689
+1966,"snowpack","Sacramento San Joaquin",0.227238713344027,-0.717884158128641
+1967,"snowpack","Sacramento San Joaquin",0.87255591471517,-0.0751123954507401
+1968,"snowpack","Sacramento San Joaquin",-0.031143529178329,-0.973982642518475
+1969,"snowpack","Sacramento San Joaquin",2.73478978075081,1.7916751208564
+1970,"snowpack","Sacramento San Joaquin",-0.132608996543577,-1.07489158632021
+1971,"snowpack","Sacramento San Joaquin",0.598707047874394,-0.346659992135711
+1972,"snowpack","Sacramento San Joaquin",-0.139052959285029,-1.08237802180093
+1973,"snowpack","Sacramento San Joaquin",1.44387949253726,0.501979316566251
+1974,"snowpack","Sacramento San Joaquin",1.02840723912594,0.0522615857946833
+1975,"snowpack","Sacramento San Joaquin",1.51962420240368,0.555439833703903
+1976,"snowpack","Sacramento San Joaquin",-0.365833596261971,-1.34638470884434
+1977,"snowpack","Sacramento San Joaquin",-0.683786915283915,-1.63453494830233
+1978,"snowpack","Sacramento San Joaquin",1.56211258693195,0.556922246672749
+1979,"snowpack","Sacramento San Joaquin",0.391011320258766,-0.562632687462315
+1980,"snowpack","Sacramento San Joaquin",1.14245042772716,0.195926721317109
+1981,"snowpack","Sacramento San Joaquin",-0.151064113379576,-0.793096577863359
+1982,"snowpack","Sacramento San Joaquin",0.791515698539287,0.0790850768193764
+1983,"snowpack","Sacramento San Joaquin",2.67025737528663,2.03703666720916
+1984,"snowpack","Sacramento San Joaquin",0.551110781116288,-0.0684931159546387
+1985,"snowpack","Sacramento San Joaquin",0.549240579777993,-0.0779475878698383
+1986,"snowpack","Sacramento San Joaquin",0.493301951953257,-0.131488906639933
+1987,"snowpack","Sacramento San Joaquin",-0.173974528502906,-0.79452490277202
+1988,"snowpack","Sacramento San Joaquin",-0.617365725263916,-1.23633230244395
+1989,"snowpack","Sacramento San Joaquin",0.164050507602811,-0.455265915231322
+1990,"snowpack","Sacramento San Joaquin",-0.680398547006667,-1.30067598418515
+1991,"snowpack","Sacramento San Joaquin",-0.101094815401014,-0.720013292378343
+1992,"snowpack","Sacramento San Joaquin",-0.121619206373833,-0.740626171690335
+1993,"snowpack","Sacramento San Joaquin",1.14393019441641,0.524900979492353
+1994,"snowpack","Sacramento San Joaquin",-0.433422624521645,-1.05231722359145
+1995,"snowpack","Sacramento San Joaquin",1.57854325612904,0.958866245739255
+1996,"snowpack","Sacramento San Joaquin",0.369968300434666,-0.248919959169706
+1997,"snowpack","Sacramento San Joaquin",-0.1798431252966,-0.80053422237481
+1998,"snowpack","Sacramento San Joaquin",1.6010235988797,0.962923088414578
+1999,"snowpack","Sacramento San Joaquin",0.381343932621472,-0.289607005583671
+2000,"snowpack","Sacramento San Joaquin",0.26907648238897,-0.357871524310614
+2001,"snowpack","Sacramento San Joaquin",-0.218762210649299,-0.83765511865725
+2002,"snowpack","Sacramento San Joaquin",0.229215290937227,-0.391511902526623
+2003,"snowpack","Sacramento San Joaquin",-0.306622564390237,-0.937916249427539
+2004,"snowpack","Sacramento San Joaquin",0.0281250679626985,-0.592330959505638
+2005,"snowpack","Sacramento San Joaquin",1.46817773561345,0.848168565694394
+2006,"snowpack","Sacramento San Joaquin",0.829747542270849,0.19447047442817
+2007,"snowpack","Sacramento San Joaquin",-0.731062884890724,-1.35214592702398
+2008,"snowpack","Sacramento San Joaquin",0.35907726361289,-0.265388281495623
+2009,"snowpack","Sacramento San Joaquin",0.152507561041116,-0.48279383528626
+2010,"snowpack","Sacramento San Joaquin",0.529917906805335,-0.100511122308747
+2011,"snowpack","Sacramento San Joaquin",1.49947761634763,0.866817312688545
+2012,"snowpack","Sacramento San Joaquin",-0.521846867377733,-1.15689355631798
+2013,"snowpack","Sacramento San Joaquin",-0.729096176770118,-1.36132694180077
+2014,"snowpack","Sacramento San Joaquin",-0.883421549338863,-1.51029891332012
+2015,"snowpack","Sacramento San Joaquin",-1.45761253900447,-2.07695938002753
+2016,"snowpack","Sacramento San Joaquin",0.17434778965334,-0.457826090713729
+2017,"snowpack","Sacramento San Joaquin",0.89007592281477,0.265458017478115
+2018,"snowpack","Sacramento San Joaquin",-0.599857561313909,-1.22768285805355
+2019,"snowpack","Sacramento San Joaquin",1.61911234888388,0.996954383220331
+2020,"snowpack","Sacramento San Joaquin",-0.438317375824686,-1.09224665241335
+2021,"snowpack","Sacramento San Joaquin",-0.309515974284192,-0.936499636943652
+2022,"snowpack","Sacramento San Joaquin",-1.00164380048259,-1.62144604105687
+2023,"snowpack","Sacramento San Joaquin",2.12126015213609,1.49047901991092
+2024,"snowpack","Sacramento San Joaquin",0.632552051635383,0.0093751525094779
+2025,"snowpack","Sacramento San Joaquin",0.188727778813116,-0.431003598303234
 *END_DATA*
