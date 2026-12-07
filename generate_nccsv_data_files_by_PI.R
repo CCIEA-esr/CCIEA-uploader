@@ -17,7 +17,7 @@ newfilelist <- paste0(path, "uploader_status_",esr_year,".json")  # output of up
 erdsettype <- "EDDTableFromNccsvFiles"
 serverdatapath <- paste0("/data/cciea_uploader_",esr_year,"/nccsv/") # data path on server for data in datasets.xml
 # NCCSV files are made for these datasets when they are downloaded elsewhere, don't make them here
-dset_ignore <- c("cciea_OC_UI","cciea_OC_CUTI","cciea_OC_BEUTI","cciea_OC_PDO","cciea_OC_MEI","cciea_OC_ONI","cciea_OC_NPGO","cciea_OC_NOI")
+dset_ignore <- c("cciea_OC_UI","cciea_OC_CUTI","cciea_OC_BEUTI","cciea_OC_PDO","cciea_OC_MEI","cciea_OC_ONI","cciea_OC_NPGO","cciea_OC_NOI","cciea_OC_HCI")
 
 cat("using ",newfilelist," to generate nccsv files from uploaded data", "\n")
 
