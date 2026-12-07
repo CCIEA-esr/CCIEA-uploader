@@ -16,6 +16,8 @@ xmloutpath <- paste0(path, "erddap_files/datasets_xml") # where to write the out
 newfilelist <- paste0(path, "uploader_status_",esr_year,".json")  # output of uploader github ction
 erdsettype <- "EDDTableFromNccsvFiles"
 serverdatapath <- paste0("/data/cciea_uploader_",esr_year,"/nccsv/") # data path on server for data in datasets.xml
+# NCCSV files are made for these datasets when they are downloaded elsewhere, don't make them here
+dset_ignore <- c("cciea_OC_UI","cciea_OC_CUTI","cciea_OC_BEUTI","cciea_OC_PDO","cciea_OC_MEI","cciea_OC_ONI","cciea_OC_NPGO","cciea_OC_NOI")
 
 cat("using ",newfilelist," to generate nccsv files from uploaded data", "\n")
 
@@ -80,6 +82,11 @@ if (nrow(pi_meta) > 0 && PI_id %in% names(newfilearray)) {  ## process this PI
     eid <- unique(dset_df$ERDDAP_Dataset_ID)
     # case where there are two erddap id's in the same data file
     for (idff in seq_along(eid)){
+      # nccsv file is generated elsewhere
+      if(eid[idff] %in% dset_ignore){
+        print(paste("nccsv file is generated elsewhere for ",eid[idff]))
+        next
+      }
       # private data not served in public erddap
       if(str_ends(eid[idff], "_ND")){
         print(paste(eid[idff]," is a private dataset, don't serve it in ERDDAP"))
