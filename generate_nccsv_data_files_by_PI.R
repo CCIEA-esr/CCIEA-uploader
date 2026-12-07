@@ -80,6 +80,7 @@ if (nrow(pi_meta) > 0 && PI_id %in% names(newfilearray)) {  ## process this PI
     eid <- unique(dset_df$ERDDAP_Dataset_ID)
     # case where there are two erddap id's in the same data file
     for (idff in seq_along(eid)){
+      # private data not served in public erddap
       if(str_ends(eid[idff], "_ND")){
         print(paste(eid[idff]," is a private dataset, don't serve it in ERDDAP"))
         next
@@ -238,7 +239,7 @@ if (nrow(pi_meta) > 0 && PI_id %in% names(newfilearray)) {  ## process this PI
     dnode <- xml_add_child(root, "dataset", type = erdsettype, datasetID = eid[idff], active = "true")
     xml_add_child(dnode, "reloadEveryNMinutes", "2628000")
     xml_add_child(dnode, "fileDir", outdir)
-    xml_add_child(dnode, "fileNameRegex", paste0(eid, ".csv"))
+    xml_add_child(dnode, "fileNameRegex", paste0(eid[idff], ".csv"))
     xml_add_child(dnode, "recursive", "false")
     xml_add_child(dnode, "columnNamesRow", "1")
     xml_add_child(dnode, "firstDataRow", "2")

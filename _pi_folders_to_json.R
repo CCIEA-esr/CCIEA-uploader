@@ -227,7 +227,7 @@ get_file_conventions <- function(file_folder,file_name){
 
 ##---------check_upload_status----------------------------------
 ## look for files in "Uploaded_files", cleans them up, and moves them to esr_year folder
-## back up original file data files before cleaning in "PI_original" folder
+## back up original file data files in "PI_original" folder before cleaning
 ## 
 check_upload_status <- function(esr_year, metadata_spreadsheet_folder, meta_file_search, meta_param_file_search) {
   print(paste0("Starting check_upload ", now()))
@@ -271,13 +271,25 @@ check_upload_status <- function(esr_year, metadata_spreadsheet_folder, meta_file
             }
             
             # Read data according to mime_type
+#            if (mime_type == "application/vnd.google-apps.spreadsheet") {
+#              df <- read_sheet(orig_id)
+#            } else {
+#              content <- drive_read_string(orig_id, encoding = "UTF-8")
+#              df <- read_csv(content, show_col_types = FALSE)
+#            }
+            
+            # Read data according to mime_type
+            na_strings <- c("", "NA", "N/A", "NULL", "NaN")
             if (mime_type == "application/vnd.google-apps.spreadsheet") {
-              df <- read_sheet(orig_id)
+              df <- read_sheet(orig_id, na = na_strings, guess_max = Inf)
+              # Flatten any remaining list-columns if mixed types still exist
+              df <- df %>%
+                mutate(across(where(is.list), ~ map_chr(.x, ~ if (is.null(.x) || length(.x) == 0) NA_character_ else as.character(.x[1]))))
             } else {
               content <- drive_read_string(orig_id, encoding = "UTF-8")
-              df <- read_csv(content, show_col_types = FALSE)
+              df <- read_csv(I(content), na = na_strings, guess_max = Inf, show_col_types = FALSE)
             }
-            
+
             # Clean dataframe
             df_cleaned <- clean_file(df, datares)
             
@@ -335,7 +347,7 @@ clean_file <- function(df,datares){
       yr=grep("year",cn)
       mth = grep("month",cn)
       day = grep("day",cn)
-      if(length(day==1)){DAY = df$day}else{DAY=15}
+      if(length(day)==1){DAY = df$day}else{DAY=15}
       if(length(mth)==1){
         df$month = ifelse(nchar(df$month)==1,paste(0,df$month,sep=""),df$month)
         df$time = paste(df$year,df$month,DAY,sep='-')
