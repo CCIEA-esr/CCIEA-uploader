@@ -1,5 +1,5 @@
 *GLOBAL*,Conventions,"COARDS, CF-1.6, ACDD-1.3, NCCSV-1.1"
-*GLOBAL*,history,"last updated: 2026-12-06 13:05:27"
+*GLOBAL*,history,"last updated: 2026-12-07 14:50:31"
 *GLOBAL*,title,"Freshwater Indicators"
 *GLOBAL*,institution,"NOAA NWFSC"
 *GLOBAL*,summary,"Streamflow is measured using active USGS gages (<a href="http://waterdata.usgs.gov/nwis/sw" target="_blank">http://waterdata.usgs.gov/nwis/sw</a>) with records that meet or exceed 30 years in duration.; Additional Calculations: Average daily values from 213 gages were used to calculate annual 1-day maximum flows.  These indicators correspond to flow parameters to which salmon populations are most sensitive.  Standardized anomalies of time series from individual gages were then averaged to obtain weighted averages for ecoregions (for which HUC-8 area served as a weighting factor) and for the entire California current (weighted by ecoregion area).Streamflow is measured using active USGS gages (<a href="http://waterdata.usgs.gov/nwis/sw" target="_blank">http://waterdata.usgs.gov/nwis/sw</a>) with records that meet or exceed 30 years in duration.; Additional Calculations: Average daily values from 213 gages were used to calculate annual 1-day maximum flows.  These indicators correspond to flow parameters to which salmon populations are most sensitive.  Standardized anomalies of time series from individual gages were then averaged to obtain weighted averages for ecoregions (for which HUC-8 area served as a weighting factor) and for the entire California current (weighted by ecoregion area).Streamflow is measured using active USGS gages (<a href="http://waterdata.usgs.gov/nwis/sw" target="_blank">http://waterdata.usgs.gov/nwis/sw</a>) with records that meet or exceed 30 years in duration.; Additional Calculations: Average daily values from 213 gages were used to calculate annual 1-day maximum flows.  These indicators correspond to flow parameters to which salmon populations are most sensitive.  Standardized anomalies of time series from individual gages were then averaged to obtain weighted averages for ecoregions (for which HUC-8 area served as a weighting factor) and for the entire California current (weighted by ecoregion area).Streamflow is measured using active USGS gages (<a href="http://waterdata.usgs.gov/nwis/sw" target="_blank">http://waterdata.usgs.gov/nwis/sw</a>) with records that meet or exceed 30 years in duration.; Additional Calculations: Average daily values from 213 gages were used to calculate annual 1-day maximum flows.  These indicators correspond to flow parameters to which salmon populations are most sensitive.  Standardized anomalies of time series from individual gages were then averaged to obtain weighted averages for ecoregions (for which HUC-8 area served as a weighting factor) and for the entire California current (weighted by ecoregion area).Streamflow is measured using active USGS gages (<a href="http://waterdata.usgs.gov/nwis/sw" target="_blank">http://waterdata.usgs.gov/nwis/sw</a>) with records that meet or exceed 30 years in duration.; Additional Calculations: Average daily values from 213 gages were used to calculate annual 1-day maximum flows.  These indicators correspond to flow parameters to which salmon populations are most sensitive.  Standardized anomalies of time series from individual gages were then averaged to obtain weighted averages for ecoregions (for which HUC-8 area served as a weighting factor) and for the entire California current (weighted by ecoregion area).Streamflow is measured using active USGS gages (<a href="http://waterdata.usgs.gov/nwis/sw" target="_blank">http://waterdata.usgs.gov/nwis/sw</a>) with records that meet or exceed 30 years in duration.; Additional Calculations: Average daily values from 213 gages were used to calculate annual 1-day maximum flows.  These indicators correspond to flow parameters to which salmon populations are most sensitive.  Standardized anomalies of time series from individual gages were then averaged to obtain weighted averages for ecoregions (for which HUC-8 area served as a weighting factor) and for the entire California current (weighted by ecoregion area)."
@@ -8,286 +8,282 @@
 *GLOBAL*,contributor_email,"correigh.greene@noaa.gov"
 year,*DATA_TYPE*,String
 year,units,"yyyy"
-index,*DATA_TYPE*,float
+index,*DATA_TYPE*,String
 index,units,"anomaly"
 index,long_name,"Freshwater Indicator"
 timeseries,*DATA_TYPE*,String
+SEup,*DATA_TYPE*,float
+SElo,*DATA_TYPE*,float
 *END_METADATA*
-"year","index","timeseries"
-1981,0.4350619770466,"Columbia Glaciated"
-1982,0.699716655805549,"Columbia Glaciated"
-1983,0.311353232481715,"Columbia Glaciated"
-1984,-0.0104117938214219,"Columbia Glaciated"
-1985,-0.395935422278671,"Columbia Glaciated"
-1986,0.168424352025636,"Columbia Glaciated"
-1987,-0.360979849839418,"Columbia Glaciated"
-1988,-0.746653797284031,"Columbia Glaciated"
-1989,-0.230390097331834,"Columbia Glaciated"
-1990,-0.0456319750668992,"Columbia Glaciated"
-1991,0.55390333002794,"Columbia Glaciated"
-1992,-1.03869708424547,"Columbia Glaciated"
-1993,-0.33764432172932,"Columbia Glaciated"
-1994,-0.963338240401744,"Columbia Glaciated"
-1995,0.115230398594359,"Columbia Glaciated"
-1996,2.07387517705052,"Columbia Glaciated"
-1997,1.77798366615378,"Columbia Glaciated"
-1998,0.026212344901933,"Columbia Glaciated"
-1999,0.563971363714981,"Columbia Glaciated"
-2000,-0.236395657858756,"Columbia Glaciated"
-2001,-1.16186212438123,"Columbia Glaciated"
-2002,0.340150045857458,"Columbia Glaciated"
-2003,-0.267474265286951,"Columbia Glaciated"
-2004,-0.890949511893217,"Columbia Glaciated"
-2005,-0.825608811122211,"Columbia Glaciated"
-2006,0.480914298794591,"Columbia Glaciated"
-2007,-0.0481055546466059,"Columbia Glaciated"
-2008,0.589286890785997,"Columbia Glaciated"
-2009,-0.245340639240263,"Columbia Glaciated"
-2010,-0.560451898021288,"Columbia Glaciated"
-2011,0.740280980674963,"Columbia Glaciated"
-2012,0.523980942845415,"Columbia Glaciated"
-2013,0.0321604525207746,"Columbia Glaciated"
-2014,0.0432923186183592,"Columbia Glaciated"
-2015,-0.691883034477967,"Columbia Glaciated"
-2016,-0.0758444503083981,"Columbia Glaciated"
-2017,1.12691052900872,"Columbia Glaciated"
-2018,0.997473087497436,"Columbia Glaciated"
-2019,-0.629055279780426,"Columbia Glaciated"
-2020,-0.0511726994510776,"Columbia Glaciated"
-2021,-0.673138539011354,"Columbia Glaciated"
-2022,0.291616684713073,"Columbia Glaciated"
-2023,0.229402360581168,"Columbia Glaciated"
-2024,-0.996927740840102,"Columbia Glaciated"
-2025,-0.583862880600622,"Columbia Glaciated"
-2026,-0.0534454207854067,"Columbia Glaciated"
-1981,0.122870883633814,"Columbia Unglaciated"
-1982,0.904989276282276,"Columbia Unglaciated"
-1983,0.492061170353828,"Columbia Unglaciated"
-1984,0.642343867417721,"Columbia Unglaciated"
-1985,-0.243253280277205,"Columbia Unglaciated"
-1986,1.13309936578624,"Columbia Unglaciated"
-1987,-0.545198479663226,"Columbia Unglaciated"
-1988,-0.775499137080264,"Columbia Unglaciated"
-1989,-0.302363225104566,"Columbia Unglaciated"
-1990,-0.594972541405518,"Columbia Unglaciated"
-1991,-0.208605030877092,"Columbia Unglaciated"
-1992,-1.00985297819956,"Columbia Unglaciated"
-1993,0.205658723423582,"Columbia Unglaciated"
-1994,-1.06931946340458,"Columbia Unglaciated"
-1995,0.109346197673953,"Columbia Unglaciated"
-1996,1.91124923148912,"Columbia Unglaciated"
-1997,1.68903716592347,"Columbia Unglaciated"
-1998,-0.0920969734941369,"Columbia Unglaciated"
-1999,0.393529180394734,"Columbia Unglaciated"
-2000,-0.326318587819058,"Columbia Unglaciated"
-2001,-1.17082121389161,"Columbia Unglaciated"
-2002,-0.229614110968829,"Columbia Unglaciated"
-2003,0.0366078826508635,"Columbia Unglaciated"
-2004,-0.453622329697775,"Columbia Unglaciated"
-2005,-0.566898340749523,"Columbia Unglaciated"
-2006,0.715278760019781,"Columbia Unglaciated"
-2007,-0.419532263944719,"Columbia Unglaciated"
-2008,0.0458960936862755,"Columbia Unglaciated"
-2009,0.249134384239108,"Columbia Unglaciated"
-2010,0.0502772496143425,"Columbia Unglaciated"
-2011,0.823339114352602,"Columbia Unglaciated"
-2012,0.23741507849775,"Columbia Unglaciated"
-2013,-0.391141943962681,"Columbia Unglaciated"
-2014,0.000763916337932318,"Columbia Unglaciated"
-2015,-0.527104554960495,"Columbia Unglaciated"
-2016,-0.156674978370508,"Columbia Unglaciated"
-2017,0.694574987864063,"Columbia Unglaciated"
-2018,-0.221574241032881,"Columbia Unglaciated"
-2019,0.586604874033926,"Columbia Unglaciated"
-2020,0.0872095706382026,"Columbia Unglaciated"
-2021,-0.757770759722985,"Columbia Unglaciated"
-2022,0.0893419184662081,"Columbia Unglaciated"
-2023,-0.10472787523474,"Columbia Unglaciated"
-2024,-0.380796607120189,"Columbia Unglaciated"
-2025,-0.339701561169445,"Columbia Unglaciated"
-2026,-0.329688615948343,"Columbia Unglaciated"
-1981,-0.439547217346669,"OR & N CA Coast"
-1982,1.58791652138926,"OR & N CA Coast"
-1983,1.0908296534604,"OR & N CA Coast"
-1984,0.303096210450089,"OR & N CA Coast"
-1985,-0.23804822884741,"OR & N CA Coast"
-1986,1.19982542064246,"OR & N CA Coast"
-1987,-0.620640916395637,"OR & N CA Coast"
-1988,-0.4940269894659,"OR & N CA Coast"
-1989,-0.165675280011559,"OR & N CA Coast"
-1990,-0.516637073028133,"OR & N CA Coast"
-1991,-0.738346290531535,"OR & N CA Coast"
-1992,-0.94940981231213,"OR & N CA Coast"
-1993,0.198247152184665,"OR & N CA Coast"
-1994,-1.08851450908919,"OR & N CA Coast"
-1995,0.648572348906764,"OR & N CA Coast"
-1996,0.584359691876872,"OR & N CA Coast"
-1997,2.63321915058375,"OR & N CA Coast"
-1998,0.364741308390822,"OR & N CA Coast"
-1999,0.298779442310248,"OR & N CA Coast"
-2000,0.0352710850692799,"OR & N CA Coast"
-2001,-1.2451408935467,"OR & N CA Coast"
-2002,-0.442170175238892,"OR & N CA Coast"
-2003,0.0690274727327841,"OR & N CA Coast"
-2004,-0.0926292067265544,"OR & N CA Coast"
-2005,-0.293023133366653,"OR & N CA Coast"
-2006,1.41584405305077,"OR & N CA Coast"
-2007,-0.173084843047719,"OR & N CA Coast"
-2008,-0.35208029062372,"OR & N CA Coast"
-2009,-0.23983715857182,"OR & N CA Coast"
-2010,-0.618036603668942,"OR & N CA Coast"
-2011,-0.0570656965193505,"OR & N CA Coast"
-2012,0.0317801890590765,"OR & N CA Coast"
-2013,0.0483372055481968,"OR & N CA Coast"
-2014,-0.565815844489082,"OR & N CA Coast"
-2015,0.338220825309548,"OR & N CA Coast"
-2016,0.220536444464358,"OR & N CA Coast"
-2017,0.722360697513828,"OR & N CA Coast"
-2018,-0.767320507168052,"OR & N CA Coast"
-2019,0.673881994693134,"OR & N CA Coast"
-2020,-0.842160015525521,"OR & N CA Coast"
-2021,-0.812171183992135,"OR & N CA Coast"
-2022,-0.710173948256181,"OR & N CA Coast"
-2023,-0.0233522838674659,"OR & N CA Coast"
-2024,-0.262397776998237,"OR & N CA Coast"
-2025,0.570786312724318,"OR & N CA Coast"
-2026,-0.277630762127648,"OR & N CA Coast"
-1981,-0.38073374297387,"S CA Bight"
-1982,0.13253434319276,"S CA Bight"
-1983,1.77605092334294,"S CA Bight"
-1984,-0.288849617389619,"S CA Bight"
-1985,-0.518124729908146,"S CA Bight"
-1986,0.172323294729072,"S CA Bight"
-1987,-0.491009134691655,"S CA Bight"
-1988,-0.49645148814019,"S CA Bight"
-1989,-0.637775299042465,"S CA Bight"
-1990,-0.680144835561904,"S CA Bight"
-1991,0.161137625624594,"S CA Bight"
-1992,0.225129513375228,"S CA Bight"
-1993,1.37029625976946,"S CA Bight"
-1994,-0.526403818558083,"S CA Bight"
-1995,1.87943194430157,"S CA Bight"
-1996,-0.123810542022554,"S CA Bight"
-1997,-0.0619937358949239,"S CA Bight"
-1998,1.72941203162928,"S CA Bight"
-1999,-0.565512049837497,"S CA Bight"
-2000,-0.161386277396154,"S CA Bight"
-2001,0.277197706905079,"S CA Bight"
-2002,-0.656566090247074,"S CA Bight"
-2003,-0.258329382221403,"S CA Bight"
-2004,-0.324522880330267,"S CA Bight"
-2005,1.97856840900786,"S CA Bight"
-2006,0.0333272210789206,"S CA Bight"
-2007,-0.735093010214379,"S CA Bight"
-2008,-0.0138197012372575,"S CA Bight"
-2009,-0.45782491532652,"S CA Bight"
-2010,0.0294730097082677,"S CA Bight"
-2011,1.1564709199542,"S CA Bight"
-2012,-0.634991929285902,"S CA Bight"
-2013,-0.589315019480749,"S CA Bight"
-2014,-0.656825812999514,"S CA Bight"
-2015,-0.701825199286358,"S CA Bight"
-2016,-0.635272724969214,"S CA Bight"
-2017,0.515622126712064,"S CA Bight"
-2018,-0.536824501316527,"S CA Bight"
-2019,0.291361822975389,"S CA Bight"
-2020,-0.253069988315147,"S CA Bight"
-2021,-0.6392373218284,"S CA Bight"
-2022,-0.531199380481904,"S CA Bight"
-2023,1.08830089552109,"S CA Bight"
-2024,0.123554738153792,"S CA Bight"
-2025,-0.399770565376579,"S CA Bight"
-2026,0.0255923955090481,"S CA Bight"
-1981,-0.50230853908789,"Sacramento - San Joaquin"
-1982,0.9102995853813,"Sacramento - San Joaquin"
-1983,1.4258546265024,"Sacramento - San Joaquin"
-1984,0.255076960788713,"Sacramento - San Joaquin"
-1985,-0.649129785732305,"Sacramento - San Joaquin"
-1986,1.53781302514873,"Sacramento - San Joaquin"
-1987,-0.628662221218645,"Sacramento - San Joaquin"
-1988,-0.690107864680867,"Sacramento - San Joaquin"
-1989,-0.420990535153166,"Sacramento - San Joaquin"
-1990,-0.821575573412303,"Sacramento - San Joaquin"
-1991,-0.466533846819749,"Sacramento - San Joaquin"
-1992,-0.605797542074066,"Sacramento - San Joaquin"
-1993,0.39520618055876,"Sacramento - San Joaquin"
-1994,-0.822898204883819,"Sacramento - San Joaquin"
-1995,1.66574984561772,"Sacramento - San Joaquin"
-1996,0.337360058249041,"Sacramento - San Joaquin"
-1997,2.1456732430236,"Sacramento - San Joaquin"
-1998,1.21420248550411,"Sacramento - San Joaquin"
-1999,-0.15995896581273,"Sacramento - San Joaquin"
-2000,-0.0169480727029704,"Sacramento - San Joaquin"
-2001,-0.517934687278661,"Sacramento - San Joaquin"
-2002,-0.481237752283591,"Sacramento - San Joaquin"
-2003,-0.0478202465036019,"Sacramento - San Joaquin"
-2004,-0.109603400361229,"Sacramento - San Joaquin"
-2005,0.238775014724183,"Sacramento - San Joaquin"
-2006,0.993726601584587,"Sacramento - San Joaquin"
-2007,-0.715764045128716,"Sacramento - San Joaquin"
-2008,-0.433822966080125,"Sacramento - San Joaquin"
-2009,-0.451559796136263,"Sacramento - San Joaquin"
-2010,-0.240445916268767,"Sacramento - San Joaquin"
-2011,0.338347827569727,"Sacramento - San Joaquin"
-2012,-0.579709574987068,"Sacramento - San Joaquin"
-2013,-0.299549643581114,"Sacramento - San Joaquin"
-2014,-0.850288921484464,"Sacramento - San Joaquin"
-2015,-0.395185759284731,"Sacramento - San Joaquin"
-2016,-0.236592290413337,"Sacramento - San Joaquin"
-2017,1.08356111585844,"Sacramento - San Joaquin"
-2018,-0.236527616705268,"Sacramento - San Joaquin"
-2019,0.434243993249397,"Sacramento - San Joaquin"
-2020,-0.788450190833641,"Sacramento - San Joaquin"
-2021,-0.88565074929188,"Sacramento - San Joaquin"
-2022,-0.601030199680211,"Sacramento - San Joaquin"
-2023,1.04266606057487,"Sacramento - San Joaquin"
-2024,-0.203778343281831,"Sacramento - San Joaquin"
-2025,0.106343732170609,"Sacramento - San Joaquin"
-2026,-0.264341913948738,"Sacramento - San Joaquin"
-1981,0.602756923261467,"Salish Sea & WA Coast"
-1982,-0.0787453736663645,"Salish Sea & WA Coast"
-1983,-0.0694933135187319,"Salish Sea & WA Coast"
-1984,0.369825820627442,"Salish Sea & WA Coast"
-1985,-1.05259299848047,"Salish Sea & WA Coast"
-1986,0.0919137050254223,"Salish Sea & WA Coast"
-1987,0.165523633521972,"Salish Sea & WA Coast"
-1988,-0.896574057034511,"Salish Sea & WA Coast"
-1989,-0.837471934767308,"Salish Sea & WA Coast"
-1990,0.686370072847496,"Salish Sea & WA Coast"
-1991,1.6999811687484,"Salish Sea & WA Coast"
-1992,-0.454889653847902,"Salish Sea & WA Coast"
-1993,-1.08459582090744,"Salish Sea & WA Coast"
-1994,-0.737936634383936,"Salish Sea & WA Coast"
-1995,0.152155231471278,"Salish Sea & WA Coast"
-1996,1.60310621557321,"Salish Sea & WA Coast"
-1997,0.866990772239994,"Salish Sea & WA Coast"
-1998,-0.725635358219337,"Salish Sea & WA Coast"
-1999,0.185579590534285,"Salish Sea & WA Coast"
-2000,0.19274793665976,"Salish Sea & WA Coast"
-2001,-1.48503525259309,"Salish Sea & WA Coast"
-2002,0.395752525598054,"Salish Sea & WA Coast"
-2003,-0.149419951113778,"Salish Sea & WA Coast"
-2004,0.644116164007608,"Salish Sea & WA Coast"
-2005,-0.104789748164066,"Salish Sea & WA Coast"
-2006,-0.168092213781879,"Salish Sea & WA Coast"
-2007,0.93422604391541,"Salish Sea & WA Coast"
-2008,0.649718713008522,"Salish Sea & WA Coast"
-2009,0.758391798400293,"Salish Sea & WA Coast"
-2010,-0.400199165480676,"Salish Sea & WA Coast"
-2011,0.329950444532911,"Salish Sea & WA Coast"
-2012,-0.615297416251488,"Salish Sea & WA Coast"
-2013,-0.677089377777266,"Salish Sea & WA Coast"
-2014,-0.483795537344298,"Salish Sea & WA Coast"
-2015,0.0445443422046369,"Salish Sea & WA Coast"
-2016,0.407032686959373,"Salish Sea & WA Coast"
-2017,-0.45707000454995,"Salish Sea & WA Coast"
-2018,0.157766019584641,"Salish Sea & WA Coast"
-2019,-0.737424127351322,"Salish Sea & WA Coast"
-2020,0.334462533184478,"Salish Sea & WA Coast"
-2021,-0.39763577646705,"Salish Sea & WA Coast"
-2022,1.05934357102289,"Salish Sea & WA Coast"
-2023,-0.565406862488061,"Salish Sea & WA Coast"
-2024,-0.0645546276691431,"Salish Sea & WA Coast"
-2025,-0.764560580910711,"Salish Sea & WA Coast"
-2026,0.748086076606107,"Salish Sea & WA Coast"
+"year","index","timeseries","SEup","SElo"
+1981,"1 day max flow","Columbia Glaciated",1.0420511093934,0.347591384144141
+1982,"1 day max flow","Columbia Glaciated",0.977247270864446,0.287886251385153
+1983,"1 day max flow","Columbia Glaciated",0.623016553109205,-0.0662047519991595
+1984,"1 day max flow","Columbia Glaciated",0.156105244493351,-0.537939735802724
+1985,"1 day max flow","Columbia Glaciated",-0.104513647663167,-0.793823237233847
+1986,"1 day max flow","Columbia Glaciated",0.443151327978603,-0.246819215754424
+1987,"1 day max flow","Columbia Glaciated",0.0703909719754157,-0.619196488923015
+1988,"1 day max flow","Columbia Glaciated",-0.403816874997496,-1.09303218583849
+1989,"1 day max flow","Columbia Glaciated",-0.00936993981557526,-0.701104975491768
+1990,"1 day max flow","Columbia Glaciated",0.250460990362929,-0.438952172352821
+1991,"1 day max flow","Columbia Glaciated",0.942939614613231,0.251724886077103
+1992,"1 day max flow","Columbia Glaciated",-0.690008423173764,-1.37920043209412
+1993,"1 day max flow","Columbia Glaciated",0.0143502390494113,-0.674903331362677
+1994,"1 day max flow","Columbia Glaciated",-0.61469510780067,-1.30390189773021
+1995,"1 day max flow","Columbia Glaciated",0.405388995146213,-0.284109713765726
+1996,"1 day max flow","Columbia Glaciated",2.73635516688823,2.04130258346837
+1997,"1 day max flow","Columbia Glaciated",1.84629725011887,1.15048697843243
+1998,"1 day max flow","Columbia Glaciated",0.268050031717838,-0.422837770572619
+1999,"1 day max flow","Columbia Glaciated",0.881450927408117,0.190876256073305
+2000,"1 day max flow","Columbia Glaciated",-0.00613280432008955,-0.695835622543453
+2001,"1 day max flow","Columbia Glaciated",-0.872677169302201,-1.5620420250718
+2002,"1 day max flow","Columbia Glaciated",0.769389873209323,0.0787583235717957
+2003,"1 day max flow","Columbia Glaciated",0.1969065426009,-0.493650436079461
+2004,"1 day max flow","Columbia Glaciated",-0.48822472499513,-1.17765780446253
+2005,"1 day max flow","Columbia Glaciated",-0.44860133452382,-1.13781999267231
+2006,"1 day max flow","Columbia Glaciated",0.914668841119675,0.225042621233382
+2007,"1 day max flow","Columbia Glaciated",0.442815788475527,-0.247874203040741
+2008,"1 day max flow","Columbia Glaciated",0.943560064886141,0.253582963159288
+2009,"1 day max flow","Columbia Glaciated",0.141744225162979,-0.548162231359332
+2010,"1 day max flow","Columbia Glaciated",-0.250951399337624,-0.940229796271778
+2011,"1 day max flow","Columbia Glaciated",1.02188656270928,0.331951973811608
+2012,"1 day max flow","Columbia Glaciated",0.889065641216215,0.199629162233125
+2013,"1 day max flow","Columbia Glaciated",0.383691203987445,-0.305635948136974
+2014,"1 day max flow","Columbia Glaciated",0.261634099553519,-0.428119873487216
+2015,"1 day max flow","Columbia Glaciated",-0.331152214733241,-1.0205939717123
+2016,"1 day max flow","Columbia Glaciated",0.369730049410759,-0.32025029497946
+2017,"1 day max flow","Columbia Glaciated",1.25684795404699,0.565944376161134
+2018,"1 day max flow","Columbia Glaciated",1.3339287125084,0.644602177676248
+2019,"1 day max flow","Columbia Glaciated",-0.314949153080545,-1.00426990481822
+2020,"1 day max flow","Columbia Glaciated",0.286650122249773,-0.40274270240131
+2021,"1 day max flow","Columbia Glaciated",-0.365407019634304,-1.05468479794594
+2022,"1 day max flow","Columbia Glaciated",0.652421100953229,-0.0370228653644684
+2023,"1 day max flow","Columbia Glaciated",0.662693278274233,-0.0268302485299197
+2024,"1 day max flow","Columbia Glaciated",-0.603046884123883,-1.29241069077938
+2025,"1 day max flow","Columbia Glaciated",-0.210174185511648,-0.91099139489022
+1981,"1 day max flow","Columbia Unglaciated",0.426511429297023,-0.28166893342766
+1982,"1 day max flow","Columbia Unglaciated",1.26242252460805,0.554517095592953
+1983,"1 day max flow","Columbia Unglaciated",0.713479761319961,0.00483257281259236
+1984,"1 day max flow","Columbia Unglaciated",1.2347332302066,0.524555587097602
+1985,"1 day max flow","Columbia Unglaciated",0.211219423592882,-0.497445840632638
+1986,"1 day max flow","Columbia Unglaciated",1.31842598984395,0.610183623127247
+1987,"1 day max flow","Columbia Unglaciated",0.0275794316240862,-0.681943226208948
+1988,"1 day max flow","Columbia Unglaciated",-0.332966423095508,-1.04112672728424
+1989,"1 day max flow","Columbia Unglaciated",0.0179677938273857,-0.690035622917302
+1990,"1 day max flow","Columbia Unglaciated",-0.144523643764949,-0.852899033338405
+1991,"1 day max flow","Columbia Unglaciated",0.372328682781961,-0.337399181334158
+1992,"1 day max flow","Columbia Unglaciated",-0.669270328838997,-1.37714378709516
+1993,"1 day max flow","Columbia Unglaciated",0.527725863126745,-0.180607575812263
+1994,"1 day max flow","Columbia Unglaciated",-0.783641482199392,-1.49164054694161
+1995,"1 day max flow","Columbia Unglaciated",0.540621434998996,-0.167511622296687
+1996,"1 day max flow","Columbia Unglaciated",2.12030718268845,1.41037553045312
+1997,"1 day max flow","Columbia Unglaciated",2.08745588839,1.37936123843829
+1998,"1 day max flow","Columbia Unglaciated",0.33226578743441,-0.376013169528228
+1999,"1 day max flow","Columbia Unglaciated",0.727685523421806,0.0197884567842131
+2000,"1 day max flow","Columbia Unglaciated",-0.181463543455057,-0.890784799472242
+2001,"1 day max flow","Columbia Unglaciated",-0.815158649299376,-1.5231901781967
+2002,"1 day max flow","Columbia Unglaciated",0.0859452627706822,-0.621923733259546
+2003,"1 day max flow","Columbia Unglaciated",0.309192678227485,-0.399031826129963
+2004,"1 day max flow","Columbia Unglaciated",-0.12520712481721,-0.833185896152042
+2005,"1 day max flow","Columbia Unglaciated",-0.18071801930375,-0.888796175108511
+2006,"1 day max flow","Columbia Unglaciated",1.03153714129207,0.32361993534409
+2007,"1 day max flow","Columbia Unglaciated",0.0181432244252028,-0.69010709250579
+2008,"1 day max flow","Columbia Unglaciated",0.334931594497953,-0.373298218283667
+2009,"1 day max flow","Columbia Unglaciated",0.728938928240898,0.0206995482178704
+2010,"1 day max flow","Columbia Unglaciated",0.197813664550306,-0.512948666372073
+2011,"1 day max flow","Columbia Unglaciated",0.987463595218096,0.278787478720052
+2012,"1 day max flow","Columbia Unglaciated",0.542056998569349,-0.166071862024763
+2013,"1 day max flow","Columbia Unglaciated",-0.0216215493763564,-0.729539468808023
+2014,"1 day max flow","Columbia Unglaciated",0.283060100392942,-0.42505585918842
+2015,"1 day max flow","Columbia Unglaciated",-0.0705604386949424,-0.779124158588752
+2016,"1 day max flow","Columbia Unglaciated",0.292803285008378,-0.415206346580614
+2017,"1 day max flow","Columbia Unglaciated",1.13322393326102,0.425182095188522
+2018,"1 day max flow","Columbia Unglaciated",0.10449318637518,-0.603366805026858
+2019,"1 day max flow","Columbia Unglaciated",0.919740648296807,0.211419632222858
+2020,"1 day max flow","Columbia Unglaciated",0.424720734658928,-0.283187126939367
+2021,"1 day max flow","Columbia Unglaciated",-0.476899765108519,-1.18505247825001
+2022,"1 day max flow","Columbia Unglaciated",0.493653147639914,-0.214515823839231
+2023,"1 day max flow","Columbia Unglaciated",0.103952712500646,-0.604566787672753
+2024,"1 day max flow","Columbia Unglaciated",-0.0760172365355913,-0.784235997557904
+2025,"1 day max flow","Columbia Unglaciated",-0.102668726509594,-0.811311270959847
+1981,"1 day max flow","Salish Sea & WA Coast",1.15606820696177,0.366570707084716
+1982,"1 day max flow","Salish Sea & WA Coast",0.195853685042045,-0.593090717020343
+1983,"1 day max flow","Salish Sea & WA Coast",0.301070009122377,-0.486985066678878
+1984,"1 day max flow","Salish Sea & WA Coast",0.807248731853388,0.0190652887741649
+1985,"1 day max flow","Salish Sea & WA Coast",-0.620587633607276,-1.40861097652878
+1986,"1 day max flow","Salish Sea & WA Coast",0.392994701452355,-0.395571935189632
+1987,"1 day max flow","Salish Sea & WA Coast",0.523228909888517,-0.264844234191113
+1988,"1 day max flow","Salish Sea & WA Coast",-0.543528616231233,-1.33169432651493
+1989,"1 day max flow","Salish Sea & WA Coast",-0.357048912709357,-1.14528765099214
+1990,"1 day max flow","Salish Sea & WA Coast",1.13712475187523,0.348873473325023
+1991,"1 day max flow","Salish Sea & WA Coast",2.04687706318584,1.2584023253337
+1992,"1 day max flow","Salish Sea & WA Coast",-0.117875782961016,-0.906102770088418
+1993,"1 day max flow","Salish Sea & WA Coast",-0.694645591472633,-1.48268974737552
+1994,"1 day max flow","Salish Sea & WA Coast",-0.303264838298876,-1.09151317059676
+1995,"1 day max flow","Salish Sea & WA Coast",0.432711753764988,-0.355964480920231
+1996,"1 day max flow","Salish Sea & WA Coast",2.10707176813411,1.31886578564994
+1997,"1 day max flow","Salish Sea & WA Coast",1.30965249128202,0.521272424648328
+1998,"1 day max flow","Salish Sea & WA Coast",-0.348939140930356,-1.13704445882237
+1999,"1 day max flow","Salish Sea & WA Coast",0.570484246591449,-0.217623824304743
+2000,"1 day max flow","Salish Sea & WA Coast",0.755868301342819,-0.03381855901025
+2001,"1 day max flow","Salish Sea & WA Coast",-1.04400373793001,-1.832016256328
+2002,"1 day max flow","Salish Sea & WA Coast",0.693389692137785,-0.0953791877811564
+2003,"1 day max flow","Salish Sea & WA Coast",0.314996734926883,-0.473220224240002
+2004,"1 day max flow","Salish Sea & WA Coast",1.09525828769509,0.306904441544845
+2005,"1 day max flow","Salish Sea & WA Coast",0.275959207736885,-0.512080281264067
+2006,"1 day max flow","Salish Sea & WA Coast",0.106645196709817,-0.682922640627816
+2007,"1 day max flow","Salish Sea & WA Coast",1.4961119028354,0.706885071353905
+2008,"1 day max flow","Salish Sea & WA Coast",0.951012884114366,0.162881865058428
+2009,"1 day max flow","Salish Sea & WA Coast",1.28683454414104,0.497739510777218
+2010,"1 day max flow","Salish Sea & WA Coast",-0.0310639820850372,-0.819114808338146
+2011,"1 day max flow","Salish Sea & WA Coast",0.623985468575509,-0.165742056466197
+2012,"1 day max flow","Salish Sea & WA Coast",-0.189317308717406,-0.977351747686754
+2013,"1 day max flow","Salish Sea & WA Coast",-0.226617074341329,-1.01466004163569
+2014,"1 day max flow","Salish Sea & WA Coast",-0.192404029545115,-0.98138770916438
+2015,"1 day max flow","Salish Sea & WA Coast",0.548069218852831,-0.240237986166851
+2016,"1 day max flow","Salish Sea & WA Coast",0.725444343675411,-0.0635549490158788
+2017,"1 day max flow","Salish Sea & WA Coast",-0.104285600824448,-0.892494496729923
+2018,"1 day max flow","Salish Sea & WA Coast",0.605771931199694,-0.182477636716944
+2019,"1 day max flow","Salish Sea & WA Coast",-0.263933619825208,-1.05216537242196
+2020,"1 day max flow","Salish Sea & WA Coast",0.70785167030099,-0.0803826182973301
+2021,"1 day max flow","Salish Sea & WA Coast",-0.00897536685176353,-0.797091258173137
+2022,"1 day max flow","Salish Sea & WA Coast",1.63402430294754,0.842448393771119
+2023,"1 day max flow","Salish Sea & WA Coast",-0.107353392287748,-0.900697846838558
+2024,"1 day max flow","Salish Sea & WA Coast",0.376869367051779,-0.416404833092397
+2025,"1 day max flow","Salish Sea & WA Coast",-0.373448786938085,-1.18474610301175
+1981,"1 day max flow","OR & N CA Coast",0.114578678018226,-0.669540731472276
+1982,"1 day max flow","OR & N CA Coast",1.98821143918252,1.20410627322802
+1983,"1 day max flow","OR & N CA Coast",1.31489856290342,0.531058277337997
+1984,"1 day max flow","OR & N CA Coast",0.38870324681535,-0.396450395923739
+1985,"1 day max flow","OR & N CA Coast",0.0105211445686333,-0.773239395100487
+1986,"1 day max flow","OR & N CA Coast",1.51714279340375,0.732525209750403
+1987,"1 day max flow","OR & N CA Coast",-0.186958682036982,-0.970756544326006
+1988,"1 day max flow","OR & N CA Coast",-0.124686076511485,-0.908430213297226
+1989,"1 day max flow","OR & N CA Coast",0.0245556400421139,-0.759516371983078
+1990,"1 day max flow","OR & N CA Coast",0.0732013777949897,-0.712175548202872
+1991,"1 day max flow","OR & N CA Coast",-0.172497501355572,-0.957590469151407
+1992,"1 day max flow","OR & N CA Coast",-0.38127093316663,-1.16519791804307
+1993,"1 day max flow","OR & N CA Coast",0.573289057001199,-0.2104702982971
+1994,"1 day max flow","OR & N CA Coast",-0.650233786483032,-1.43404033903194
+1995,"1 day max flow","OR & N CA Coast",1.21145896929866,0.427643102536722
+1996,"1 day max flow","OR & N CA Coast",1.304388768321,0.515334789267532
+1997,"1 day max flow","OR & N CA Coast",2.04843682622274,1.25466523681447
+1998,"1 day max flow","OR & N CA Coast",0.670700896348254,-0.113410311404103
+1999,"1 day max flow","OR & N CA Coast",0.798340423080604,0.0145725690766095
+2000,"1 day max flow","OR & N CA Coast",0.639541284639906,-0.145421320572555
+2001,"1 day max flow","OR & N CA Coast",-0.863740514004804,-1.64752071113914
+2002,"1 day max flow","OR & N CA Coast",-0.0434329734097926,-0.827219145505282
+2003,"1 day max flow","OR & N CA Coast",0.246347599934197,-0.537730673599581
+2004,"1 day max flow","OR & N CA Coast",0.262666787175413,-0.521551152038452
+2005,"1 day max flow","OR & N CA Coast",0.0394301936379573,-0.744531839635889
+2006,"1 day max flow","OR & N CA Coast",1.42736652059729,0.636147374189103
+2007,"1 day max flow","OR & N CA Coast",0.295645783671534,-0.488893389785984
+2008,"1 day max flow","OR & N CA Coast",0.387951412606812,-0.398488809691787
+2009,"1 day max flow","OR & N CA Coast",0.309711754074966,-0.474527387009203
+2010,"1 day max flow","OR & N CA Coast",-0.194048675085537,-0.977825373787509
+2011,"1 day max flow","OR & N CA Coast",0.39933110049866,-0.38441266417513
+2012,"1 day max flow","OR & N CA Coast",0.410742958693886,-0.37320849422578
+2013,"1 day max flow","OR & N CA Coast",0.452305231730648,-0.331459501969216
+2014,"1 day max flow","OR & N CA Coast",-0.367159849601591,-1.15127272032683
+2015,"1 day max flow","OR & N CA Coast",0.264205727404055,-0.52359493752132
+2016,"1 day max flow","OR & N CA Coast",0.71708316307847,-0.0671029279142497
+2017,"1 day max flow","OR & N CA Coast",1.13688999281622,0.353049968902161
+2018,"1 day max flow","OR & N CA Coast",-0.231386405998804,-1.01576744398941
+2019,"1 day max flow","OR & N CA Coast",0.819273613030272,0.0318271589924908
+2020,"1 day max flow","OR & N CA Coast",-0.335578028240187,-1.11985349734716
+2021,"1 day max flow","OR & N CA Coast",-0.200919665298321,-0.985870551614202
+2022,"1 day max flow","OR & N CA Coast",-0.185340353228421,-0.9693370045728
+2023,"1 day max flow","OR & N CA Coast",0.821471468714051,0.034200254064284
+2024,"1 day max flow","OR & N CA Coast",0.143534221850977,-0.640330772831339
+2025,"1 day max flow","OR & N CA Coast",0.792208224538617,-0.00732627654932727
+1981,"1 day max flow","Sacramento San Joaquin",-0.202458469565213,-0.788990692426036
+1982,"1 day max flow","Sacramento San Joaquin",1.17550227919111,0.588646577494268
+1983,"1 day max flow","Sacramento San Joaquin",1.71831307778874,1.13143000867942
+1984,"1 day max flow","Sacramento San Joaquin",0.504379527079618,-0.0824631806524804
+1985,"1 day max flow","Sacramento San Joaquin",-0.370062774020891,-0.956602891635057
+1986,"1 day max flow","Sacramento San Joaquin",1.71703850448265,1.12723162264645
+1987,"1 day max flow","Sacramento San Joaquin",-0.360307232453856,-0.947033952167761
+1988,"1 day max flow","Sacramento San Joaquin",-0.399646023237604,-0.98623142982663
+1989,"1 day max flow","Sacramento San Joaquin",-0.116281958946935,-0.702933950242087
+1990,"1 day max flow","Sacramento San Joaquin",-0.536437383602261,-1.12296529825559
+1991,"1 day max flow","Sacramento San Joaquin",-0.176455224624095,-0.763003393198909
+1992,"1 day max flow","Sacramento San Joaquin",-0.340939421003401,-0.927736737300315
+1993,"1 day max flow","Sacramento San Joaquin",0.758975939821124,0.172386383322995
+1994,"1 day max flow","Sacramento San Joaquin",-0.549865862908398,-1.13641312028596
+1995,"1 day max flow","Sacramento San Joaquin",1.97894429243769,1.39177228086388
+1996,"1 day max flow","Sacramento San Joaquin",0.68214986579437,0.0936745722276088
+1997,"1 day max flow","Sacramento San Joaquin",2.27870319158893,1.69091699526385
+1998,"1 day max flow","Sacramento San Joaquin",1.51791398771875,0.931046037099609
+1999,"1 day max flow","Sacramento San Joaquin",0.096253762128569,-0.490529259218839
+2000,"1 day max flow","Sacramento San Joaquin",0.276283465340172,-0.310378099876404
+2001,"1 day max flow","Sacramento San Joaquin",-0.282568393041235,-0.86988183641798
+2002,"1 day max flow","Sacramento San Joaquin",-0.216417021850676,-0.803281735524727
+2003,"1 day max flow","Sacramento San Joaquin",0.301169246933766,-0.285932284307931
+2004,"1 day max flow","Sacramento San Joaquin",0.211133334441115,-0.375488854457295
+2005,"1 day max flow","Sacramento San Joaquin",0.573202475599805,-0.0144329660739352
+2006,"1 day max flow","Sacramento San Joaquin",1.26471729675435,0.678086939421694
+2007,"1 day max flow","Sacramento San Joaquin",-0.45915559840597,-1.04598404219517
+2008,"1 day max flow","Sacramento San Joaquin",-0.100236634096761,-0.686935097186843
+2009,"1 day max flow","Sacramento San Joaquin",-0.159024217910677,-0.745562240551665
+2010,"1 day max flow","Sacramento San Joaquin",0.0905213005560718,-0.496210342155969
+2011,"1 day max flow","Sacramento San Joaquin",0.665195313321836,0.0774571898625471
+2012,"1 day max flow","Sacramento San Joaquin",-0.308707512216158,-0.895263739462094
+2013,"1 day max flow","Sacramento San Joaquin",-0.0311207534655631,-0.618336222995232
+2014,"1 day max flow","Sacramento San Joaquin",-0.599259308498987,-1.18585750140438
+2015,"1 day max flow","Sacramento San Joaquin",-0.105848282826272,-0.692756764527598
+2016,"1 day max flow","Sacramento San Joaquin",0.0437944979356689,-0.542771944909377
+2017,"1 day max flow","Sacramento San Joaquin",1.34838874034105,0.761476633413024
+2018,"1 day max flow","Sacramento San Joaquin",0.0272614497011565,-0.559600549378434
+2019,"1 day max flow","Sacramento San Joaquin",0.743449514891397,0.156842761598303
+2020,"1 day max flow","Sacramento San Joaquin",-0.5136372575079,-1.10017954643248
+2021,"1 day max flow","Sacramento San Joaquin",-0.584512439350375,-1.17125212772894
+2022,"1 day max flow","Sacramento San Joaquin",-0.325185237615333,-0.911709567360172
+2023,"1 day max flow","Sacramento San Joaquin",1.45084089276538,0.856637408862631
+2024,"1 day max flow","Sacramento San Joaquin",0.0768140007698085,-0.512624162595936
+2025,"1 day max flow","Sacramento San Joaquin",0.455916121602883,-0.133927397079649
+1981,"1 day max flow","S CA Bight",0.0692198774640671,-0.732105887622358
+1982,"1 day max flow","S CA Bight",0.628348378791926,-0.178061047753562
+1983,"1 day max flow","S CA Bight",2.16211695839523,1.36044708733474
+1984,"1 day max flow","S CA Bight",0.125392449065526,-0.675707474858217
+1985,"1 day max flow","S CA Bight",-0.107451974863998,-0.908440405646286
+1986,"1 day max flow","S CA Bight",0.678366552614253,-0.127986021916872
+1987,"1 day max flow","S CA Bight",-0.0671482070139904,-0.868330060223052
+1988,"1 day max flow","S CA Bight",-0.0937601827516294,-0.895269118551937
+1989,"1 day max flow","S CA Bight",-0.235555973832327,-1.03689551516594
+1990,"1 day max flow","S CA Bight",-0.315930858579228,-1.11812777700507
+1991,"1 day max flow","S CA Bight",0.629708451683829,-0.171236437652274
+1992,"1 day max flow","S CA Bight",0.561564294515596,-0.240968624002316
+1993,"1 day max flow","S CA Bight",1.91555161919692,1.11370940505864
+1994,"1 day max flow","S CA Bight",-0.099100029376489,-0.900025429373688
+1995,"1 day max flow","S CA Bight",2.4167018911654,1.60772859378996
+1996,"1 day max flow","S CA Bight",0.2678907423647,-0.533176634811493
+1997,"1 day max flow","S CA Bight",0.459630862402378,-0.348606875261051
+1998,"1 day max flow","S CA Bight",2.0325204099253,1.23116314018115
+1999,"1 day max flow","S CA Bight",-0.106494281511738,-0.908177804469427
+2000,"1 day max flow","S CA Bight",0.326736254588379,-0.480153953552167
+2001,"1 day max flow","S CA Bight",0.569685896857992,-0.23184753436723
+2002,"1 day max flow","S CA Bight",-0.231681838290261,-1.03268342464352
+2003,"1 day max flow","S CA Bight",0.0705289211946785,-0.731723435227494
+2004,"1 day max flow","S CA Bight",0.0500445991134074,-0.75151590048449
+2005,"1 day max flow","S CA Bight",2.07873767699902,1.25182135108716
+2006,"1 day max flow","S CA Bight",0.451744015619925,-0.349987461193339
+2007,"1 day max flow","S CA Bight",-0.328787263870215,-1.1298722273276
+2008,"1 day max flow","S CA Bight",0.318140723953183,-0.483940402569787
+2009,"1 day max flow","S CA Bight",-0.0594362385674197,-0.860332942275416
+2010,"1 day max flow","S CA Bight",0.390085152556264,-0.411343164288754
+2011,"1 day max flow","S CA Bight",1.53180353379882,0.729752530439742
+2012,"1 day max flow","S CA Bight",-0.236201043532107,-1.0374755595209
+2013,"1 day max flow","S CA Bight",-0.130427756923478,-0.932245879987223
+2014,"1 day max flow","S CA Bight",-0.259199069279647,-1.06123686397367
+2015,"1 day max flow","S CA Bight",-0.283624205419466,-1.08458917467187
+2016,"1 day max flow","S CA Bight",-0.185719133649857,-0.986826179360929
+2017,"1 day max flow","S CA Bight",0.959218046825287,0.155857381624278
+2018,"1 day max flow","S CA Bight",-0.0910199692528382,-0.89260874828384
+2019,"1 day max flow","S CA Bight",0.614098534830488,-0.190472643383092
+2020,"1 day max flow","S CA Bight",0.0974090075444141,-0.704051459219057
+2021,"1 day max flow","S CA Bight",-0.201288326166743,-1.00239048547142
+2022,"1 day max flow","S CA Bight",-0.177338197403004,-0.978306761476993
+2023,"1 day max flow","S CA Bight",1.40635693348257,0.598239514516868
+2024,"1 day max flow","S CA Bight",0.397690052856908,-0.407731691720824
+2025,"1 day max flow","S CA Bight",0.0452788243689315,-0.758373387472477
 *END_DATA*
