@@ -1,266 +1,605 @@
 year,index,SEup,SElo,timeseries,metric
-1997,0.101254101,0.202508201,0,sanddabs,mean ln larval abundance under 10m^2
-1998,0.080059103,0.160118206,0,sanddabs,mean ln larval abundance under 10m^2
-1999,0.296614423,0.465586693,0.127642153,sanddabs,mean ln larval abundance under 10m^2
-2000,0.573985823,0.784701818,0.363269828,sanddabs,mean ln larval abundance under 10m^2
-2001,0.361613181,0.563481165,0.159745197,sanddabs,mean ln larval abundance under 10m^2
-2002,0.371405068,0.581216804,0.161593332,sanddabs,mean ln larval abundance under 10m^2
-2003,0.189019413,0.319756719,0.058282106,sanddabs,mean ln larval abundance under 10m^2
-2004,0.20123623400000001,0.345745356,0.056727112,sanddabs,mean ln larval abundance under 10m^2
-2005,0.352490919,0.549740427,0.155241411,sanddabs,mean ln larval abundance under 10m^2
-2006,0.652677018,0.893399775,0.411954261,sanddabs,mean ln larval abundance under 10m^2
-2007,0.105541865,0.211083731,0,sanddabs,mean ln larval abundance under 10m^2
+1952,0.106414659,0.180618851,0.032210467,sanddabs,mean ln larval abundance under 10m^2
+1953,0.121861912,0.217909093,0.025814731,sanddabs,mean ln larval abundance under 10m^2
+1954,0.047629778,0.095259556,0,sanddabs,mean ln larval abundance under 10m^2
+1955,0.371041907,0.508664522,0.233419293,sanddabs,mean ln larval abundance under 10m^2
+1956,0.074065671,0.148131342,-1.39e-17,sanddabs,mean ln larval abundance under 10m^2
+1957,0.246856837,0.384132528,0.109581146,sanddabs,mean ln larval abundance under 10m^2
+1958,0.072970384,0.145940768,0,sanddabs,mean ln larval abundance under 10m^2
+1959,0.060273668,0.120547336,0,sanddabs,mean ln larval abundance under 10m^2
+1960,0,0,0,sanddabs,mean ln larval abundance under 10m^2
+1961,0.085002979,0.14410624,0.025899718,sanddabs,mean ln larval abundance under 10m^2
+1962,0.130130797,0.226101256,0.034160338,sanddabs,mean ln larval abundance under 10m^2
+1963,0.040920056,0.081840112,0,sanddabs,mean ln larval abundance under 10m^2
+1964,0.097483955,0.165128529,0.02983938,sanddabs,mean ln larval abundance under 10m^2
+1965,0.31991632,0.453943442,0.185889199,sanddabs,mean ln larval abundance under 10m^2
+1966,0.216982796,0.320284902,0.113680689,sanddabs,mean ln larval abundance under 10m^2
+1969,0.426374562,0.617887015,0.234862109,sanddabs,mean ln larval abundance under 10m^2
+1975,0.151157753,0.259809169,0.042506336,sanddabs,mean ln larval abundance under 10m^2
+1978,0.372556901,0.55319365,0.191920152,sanddabs,mean ln larval abundance under 10m^2
+1981,0.171931247,0.29130119,0.052561303,sanddabs,mean ln larval abundance under 10m^2
+1983,0,0,0,sanddabs,mean ln larval abundance under 10m^2
+1984,0,0,0,sanddabs,mean ln larval abundance under 10m^2
+1985,0,0,0,sanddabs,mean ln larval abundance under 10m^2
+1986,0.125470635,0.213042125,0.037899145,sanddabs,mean ln larval abundance under 10m^2
+1987,0.215140291,0.319161956,0.111118626,sanddabs,mean ln larval abundance under 10m^2
+1988,0.079502877,0.159005754,0,sanddabs,mean ln larval abundance under 10m^2
+1989,0.361866528,0.509698365,0.214034691,sanddabs,mean ln larval abundance under 10m^2
+1990,0.590066487,0.80041934,0.379713635,sanddabs,mean ln larval abundance under 10m^2
+1991,0.575983467,0.787670956,0.364295979,sanddabs,mean ln larval abundance under 10m^2
+1992,0.38684345,0.538834893,0.234852006,sanddabs,mean ln larval abundance under 10m^2
+1993,0.262518627,0.375001117,0.15003613700000001,sanddabs,mean ln larval abundance under 10m^2
+1994,0.434648537,0.590487974,0.2788091,sanddabs,mean ln larval abundance under 10m^2
+1995,0.138745932,0.236183513,0.041308351,sanddabs,mean ln larval abundance under 10m^2
+1996,0.479849939,0.661369298,0.298330579,sanddabs,mean ln larval abundance under 10m^2
+1997,0.218889306,0.32535102,0.112427593,sanddabs,mean ln larval abundance under 10m^2
+1998,0.112004032,0.191018162,0.032989901,sanddabs,mean ln larval abundance under 10m^2
+1999,0.358387061,0.497284352,0.219489771,sanddabs,mean ln larval abundance under 10m^2
+2000,0.562713398,0.733526235,0.391900561,sanddabs,mean ln larval abundance under 10m^2
+2001,0.448438312,0.621172665,0.275703959,sanddabs,mean ln larval abundance under 10m^2
+2002,0.466262464,0.647965434,0.284559495,sanddabs,mean ln larval abundance under 10m^2
+2003,0.116319639,0.197491548,0.03514773,sanddabs,mean ln larval abundance under 10m^2
+2004,0.23728681,0.353632492,0.120941128,sanddabs,mean ln larval abundance under 10m^2
+2005,0.219115977,0.343983588,0.094248366,sanddabs,mean ln larval abundance under 10m^2
+2006,0.423942944,0.575697905,0.272187983,sanddabs,mean ln larval abundance under 10m^2
+2007,0.129425858,0.219706442,0.039145275,sanddabs,mean ln larval abundance under 10m^2
 2008,0,0,0,sanddabs,mean ln larval abundance under 10m^2
-2009,0.153033016,0.258808887,0.047257146,sanddabs,mean ln larval abundance under 10m^2
-2010,0.599699186,0.883624116,0.315774256,sanddabs,mean ln larval abundance under 10m^2
-2011,0.844290718,1.132168948,0.556412488,sanddabs,mean ln larval abundance under 10m^2
-2012,1.219734222,1.595040456,0.844427989,sanddabs,mean ln larval abundance under 10m^2
-2013,0.36558123,0.576650522,0.154511938,sanddabs,mean ln larval abundance under 10m^2
-2014,0.651406028,0.906856072,0.395955985,sanddabs,mean ln larval abundance under 10m^2
-2015,0.139281591,0.23570607700000001,0.042857104,sanddabs,mean ln larval abundance under 10m^2
+2009,0.152059016,0.238638163,0.065479868,sanddabs,mean ln larval abundance under 10m^2
+2010,0.534820014,0.740678666,0.328961363,sanddabs,mean ln larval abundance under 10m^2
+2011,0.884232778,1.125262089,0.643203466,sanddabs,mean ln larval abundance under 10m^2
+2012,1.055412833,1.3531424,0.757683266,sanddabs,mean ln larval abundance under 10m^2
+2013,0.382147167,0.553696755,0.21059758,sanddabs,mean ln larval abundance under 10m^2
+2014,0.695177264,0.924297712,0.466056815,sanddabs,mean ln larval abundance under 10m^2
+2015,0.198167287,0.317646447,0.078688127,sanddabs,mean ln larval abundance under 10m^2
 2016,0,0,0,sanddabs,mean ln larval abundance under 10m^2
-2017,0.452857189,0.694259409,0.21145497,sanddabs,mean ln larval abundance under 10m^2
-2018,0.58823414,0.89578881,0.28067947,sanddabs,mean ln larval abundance under 10m^2
-2019,0.525055857,0.802036385,0.24807533,sanddabs,mean ln larval abundance under 10m^2
-2021,0,0,0,sanddabs,mean ln larval abundance under 10m^2
-2022,1.796886293,2.252192009,1.341580577,sanddabs,mean ln larval abundance under 10m^2
-2023,0.794720924,1.147192958,0.442248889,sanddabs,mean ln larval abundance under 10m^2
-2024,0.617931991,0.950298235,0.285565746,sanddabs,mean ln larval abundance under 10m^2
-2025,1.058384543,1.461794719,0.654974368,sanddabs,mean ln larval abundance under 10m^2
+2017,0.564975104,0.79610776,0.333842447,sanddabs,mean ln larval abundance under 10m^2
+2018,0.335212979,0.519175809,0.151250148,sanddabs,mean ln larval abundance under 10m^2
+2019,0.477737787,0.695942911,0.259532662,sanddabs,mean ln larval abundance under 10m^2
+2021,0.169553567,0.339107134,0,sanddabs,mean ln larval abundance under 10m^2
+2022,1.182836828,1.549366882,0.816306773,sanddabs,mean ln larval abundance under 10m^2
+2023,0.631597755,0.88760878,0.37558673,sanddabs,mean ln larval abundance under 10m^2
+2024,0.515292849,0.755670168,0.274915531,sanddabs,mean ln larval abundance under 10m^2
+2025,1.117596562,1.43945403,0.795739094,sanddabs,mean ln larval abundance under 10m^2
+2026,0.393092354,0.621250988,0.164933719,sanddabs,mean ln larval abundance under 10m^2
+1952,,,,market squid,mean ln larval abundance under 10m^2
+1953,,,,market squid,mean ln larval abundance under 10m^2
+1954,,,,market squid,mean ln larval abundance under 10m^2
+1955,,,,market squid,mean ln larval abundance under 10m^2
+1956,,,,market squid,mean ln larval abundance under 10m^2
+1957,,,,market squid,mean ln larval abundance under 10m^2
+1958,,,,market squid,mean ln larval abundance under 10m^2
+1959,,,,market squid,mean ln larval abundance under 10m^2
+1960,,,,market squid,mean ln larval abundance under 10m^2
+1961,,,,market squid,mean ln larval abundance under 10m^2
+1962,,,,market squid,mean ln larval abundance under 10m^2
+1963,,,,market squid,mean ln larval abundance under 10m^2
+1964,,,,market squid,mean ln larval abundance under 10m^2
+1965,,,,market squid,mean ln larval abundance under 10m^2
+1966,,,,market squid,mean ln larval abundance under 10m^2
+1969,,,,market squid,mean ln larval abundance under 10m^2
+1975,,,,market squid,mean ln larval abundance under 10m^2
+1978,,,,market squid,mean ln larval abundance under 10m^2
+1981,,,,market squid,mean ln larval abundance under 10m^2
+1983,,,,market squid,mean ln larval abundance under 10m^2
+1984,,,,market squid,mean ln larval abundance under 10m^2
+1985,,,,market squid,mean ln larval abundance under 10m^2
+1986,,,,market squid,mean ln larval abundance under 10m^2
+1987,,,,market squid,mean ln larval abundance under 10m^2
+1988,,,,market squid,mean ln larval abundance under 10m^2
+1989,,,,market squid,mean ln larval abundance under 10m^2
+1990,,,,market squid,mean ln larval abundance under 10m^2
+1991,,,,market squid,mean ln larval abundance under 10m^2
+1992,,,,market squid,mean ln larval abundance under 10m^2
+1993,,,,market squid,mean ln larval abundance under 10m^2
+1994,,,,market squid,mean ln larval abundance under 10m^2
+1995,,,,market squid,mean ln larval abundance under 10m^2
+1996,,,,market squid,mean ln larval abundance under 10m^2
 1997,,,,market squid,mean ln larval abundance under 10m^2
 1998,,,,market squid,mean ln larval abundance under 10m^2
-1999,0.132000146,0.264000291,0,market squid,mean ln larval abundance under 10m^2
-2000,0.187359236,0.318385825,0.056332648,market squid,mean ln larval abundance under 10m^2
-2001,0.210094184,0.355109778,0.065078589,market squid,mean ln larval abundance under 10m^2
-2002,0.289152803,0.495079016,0.083226591,market squid,mean ln larval abundance under 10m^2
+1999,0.079200087,0.158400175,0,market squid,mean ln larval abundance under 10m^2
+2000,0.232060581,0.344114299,0.120006863,market squid,mean ln larval abundance under 10m^2
+2001,0.124920866,0.212039045,0.037802687,market squid,mean ln larval abundance under 10m^2
+2002,0.181753191,0.312280876,0.051225505,market squid,mean ln larval abundance under 10m^2
 2003,0,0,0,market squid,mean ln larval abundance under 10m^2
-2004,0.199742147,0.337891089,0.061593206,market squid,mean ln larval abundance under 10m^2
-2005,0.147945819,0.295891638,0,market squid,mean ln larval abundance under 10m^2
-2006,0.356263581,0.608006294,0.104520867,market squid,mean ln larval abundance under 10m^2
-2007,0,0,0,market squid,mean ln larval abundance under 10m^2
-2008,0.174124233,0.348248465,0,market squid,mean ln larval abundance under 10m^2
+2004,0.119845288,0.203503638,0.036186939,market squid,mean ln larval abundance under 10m^2
+2005,0.09196632,0.18393264,0,market squid,mean ln larval abundance under 10m^2
+2006,0.206257863,0.35343298,0.059082745,market squid,mean ln larval abundance under 10m^2
+2007,0.162409461,0.278959717,0.045859205,market squid,mean ln larval abundance under 10m^2
+2008,0.286652989,0.485336169,0.08796981,market squid,mean ln larval abundance under 10m^2
 2009,0,0,0,market squid,mean ln larval abundance under 10m^2
 2010,0,0,0,market squid,mean ln larval abundance under 10m^2
-2011,0.284627492,0.443776661,0.125478323,market squid,mean ln larval abundance under 10m^2
-2012,0.197204194,0.333442745,0.060965642,market squid,mean ln larval abundance under 10m^2
-2013,0.115297934,0.230595869,0,market squid,mean ln larval abundance under 10m^2
+2011,0.300459758,0.456011353,0.144908163,market squid,mean ln larval abundance under 10m^2
+2012,0.249337406,0.390603474,0.108071337,market squid,mean ln larval abundance under 10m^2
+2013,0,0,0,market squid,mean ln larval abundance under 10m^2
 2014,0,0,0,market squid,mean ln larval abundance under 10m^2
 2015,0,0,0,market squid,mean ln larval abundance under 10m^2
 2016,0,0,0,market squid,mean ln larval abundance under 10m^2
 2017,0,0,0,market squid,mean ln larval abundance under 10m^2
 2018,0,0,0,market squid,mean ln larval abundance under 10m^2
 2019,0,0,0,market squid,mean ln larval abundance under 10m^2
-2021,0.234340712,0.468681424,0,market squid,mean ln larval abundance under 10m^2
-2022,0.606812576,0.929434539,0.284190613,market squid,mean ln larval abundance under 10m^2
+2021,0.288239806,0.487007143,0.089472469,market squid,mean ln larval abundance under 10m^2
+2022,0.66833956,0.931463692,0.405215428,market squid,mean ln larval abundance under 10m^2
 2023,0,0,0,market squid,mean ln larval abundance under 10m^2
 2024,0,0,0,market squid,mean ln larval abundance under 10m^2
-2025,0.415505377,0.721706082,0.109304673,market squid,mean ln larval abundance under 10m^2
-1997,0.551758282,0.780694477,0.322822088,anchovy,mean ln larval abundance under 10m^2
-1998,1.140387669,1.595449681,0.685325657,anchovy,mean ln larval abundance under 10m^2
-1999,1.269896673,1.802503455,0.737289892,anchovy,mean ln larval abundance under 10m^2
-2000,1.398991782,1.937328867,0.860654696,anchovy,mean ln larval abundance under 10m^2
-2001,1.435393932,1.93951754,0.931270324,anchovy,mean ln larval abundance under 10m^2
-2002,1.024748654,1.460382946,0.589114362,anchovy,mean ln larval abundance under 10m^2
-2003,0.395861764,0.614416601,0.177306927,anchovy,mean ln larval abundance under 10m^2
-2004,1.123997865,1.562112858,0.685882871,anchovy,mean ln larval abundance under 10m^2
-2005,1.838940181,2.548942402,1.12893796,anchovy,mean ln larval abundance under 10m^2
-2006,1.438753981,1.948471712,0.929036251,anchovy,mean ln larval abundance under 10m^2
-2007,0.736836791,1.050676099,0.422997482,anchovy,mean ln larval abundance under 10m^2
-2008,0.429299388,0.666658338,0.191940437,anchovy,mean ln larval abundance under 10m^2
-2009,0.31373358,0.486455625,0.141011535,anchovy,mean ln larval abundance under 10m^2
+2025,0,0,0,market squid,mean ln larval abundance under 10m^2
+2026,0,0,0,market squid,mean ln larval abundance under 10m^2
+1952,0.382084765,0.575631351,0.18853818,anchovy,mean ln larval abundance under 10m^2
+1953,0.322505016,0.504028743,0.140981288,anchovy,mean ln larval abundance under 10m^2
+1954,0.265568014,0.392492179,0.138643849,anchovy,mean ln larval abundance under 10m^2
+1955,0.700410346,1.023833108,0.376987585,anchovy,mean ln larval abundance under 10m^2
+1956,0.864940241,1.273928149,0.455952333,anchovy,mean ln larval abundance under 10m^2
+1957,1.432356035,1.958743853,0.905968217,anchovy,mean ln larval abundance under 10m^2
+1958,1.642113563,2.088756238,1.195470887,anchovy,mean ln larval abundance under 10m^2
+1959,2.422209925,3.064089489,1.78033036,anchovy,mean ln larval abundance under 10m^2
+1960,2.468521518,3.03408584,1.902957195,anchovy,mean ln larval abundance under 10m^2
+1961,2.622872727,3.136764274,2.108981181,anchovy,mean ln larval abundance under 10m^2
+1962,2.257770728,2.817873229,1.697668227,anchovy,mean ln larval abundance under 10m^2
+1963,2.514819535,3.050300416,1.979338655,anchovy,mean ln larval abundance under 10m^2
+1964,2.653560227,3.234654706,2.072465747,anchovy,mean ln larval abundance under 10m^2
+1965,2.633803777,3.275022312,1.992585243,anchovy,mean ln larval abundance under 10m^2
+1966,2.930347273,3.564890825,2.29580372,anchovy,mean ln larval abundance under 10m^2
+1969,1.382277241,1.886939861,0.877614621,anchovy,mean ln larval abundance under 10m^2
+1975,0.495383789,0.739470741,0.251296836,anchovy,mean ln larval abundance under 10m^2
+1978,1.858861655,2.43875177,1.278971541,anchovy,mean ln larval abundance under 10m^2
+1981,2.012517381,2.576332315,1.448702447,anchovy,mean ln larval abundance under 10m^2
+1983,1.560812601,2.023688441,1.097936761,anchovy,mean ln larval abundance under 10m^2
+1984,1.749121467,2.245022136,1.253220799,anchovy,mean ln larval abundance under 10m^2
+1985,0.877620044,1.139729244,0.615510844,anchovy,mean ln larval abundance under 10m^2
+1986,1.63496162,2.060323568,1.209599672,anchovy,mean ln larval abundance under 10m^2
+1987,1.800315924,2.241373927,1.35925792,anchovy,mean ln larval abundance under 10m^2
+1988,0.967808591,1.376857512,0.55875967,anchovy,mean ln larval abundance under 10m^2
+1989,0.69096578,0.938267598,0.443663962,anchovy,mean ln larval abundance under 10m^2
+1990,2.311533754,2.857030962,1.766036547,anchovy,mean ln larval abundance under 10m^2
+1991,1.838610169,2.333897513,1.343322826,anchovy,mean ln larval abundance under 10m^2
+1992,1.056347376,1.404792779,0.707901973,anchovy,mean ln larval abundance under 10m^2
+1993,0.873422076,1.179463348,0.567380803,anchovy,mean ln larval abundance under 10m^2
+1994,1.158219241,1.563892917,0.752545566,anchovy,mean ln larval abundance under 10m^2
+1995,0.982215341,1.317346333,0.647084349,anchovy,mean ln larval abundance under 10m^2
+1996,1.039791523,1.336048275,0.743534771,anchovy,mean ln larval abundance under 10m^2
+1997,0.658274946,0.846252071,0.470297821,anchovy,mean ln larval abundance under 10m^2
+1998,1.18343381,1.517107098,0.849760522,anchovy,mean ln larval abundance under 10m^2
+1999,0.882040687,1.22849595,0.535585424,anchovy,mean ln larval abundance under 10m^2
+2000,0.994366747,1.342113058,0.646620436,anchovy,mean ln larval abundance under 10m^2
+2001,0.995298124,1.319549899,0.67104635,anchovy,mean ln larval abundance under 10m^2
+2002,1.010585817,1.341702964,0.679468671,anchovy,mean ln larval abundance under 10m^2
+2003,0.24360724,0.38060186,0.106612619,anchovy,mean ln larval abundance under 10m^2
+2004,0.954489784,1.24566465,0.663314918,anchovy,mean ln larval abundance under 10m^2
+2005,1.823866816,2.328871973,1.318861659,anchovy,mean ln larval abundance under 10m^2
+2006,1.028636732,1.358533868,0.698739597,anchovy,mean ln larval abundance under 10m^2
+2007,0.528652772,0.737924476,0.319381069,anchovy,mean ln larval abundance under 10m^2
+2008,0.472072226,0.694969343,0.249175109,anchovy,mean ln larval abundance under 10m^2
+2009,0.301038026,0.453164388,0.148911664,anchovy,mean ln larval abundance under 10m^2
 2010,0,0,0,anchovy,mean ln larval abundance under 10m^2
 2011,0,0,0,anchovy,mean ln larval abundance under 10m^2
 2012,0,0,0,anchovy,mean ln larval abundance under 10m^2
 2013,0,0,0,anchovy,mean ln larval abundance under 10m^2
-2014,1.146300443,1.66683919,0.625761696,anchovy,mean ln larval abundance under 10m^2
-2015,0.244378613,0.391808206,0.096949021,anchovy,mean ln larval abundance under 10m^2
-2016,1.309195506,1.813567794,0.804823219,anchovy,mean ln larval abundance under 10m^2
-2017,3.441122655,4.094921405,2.787323904,anchovy,mean ln larval abundance under 10m^2
-2018,4.294833128,5.222414513,3.367251742,anchovy,mean ln larval abundance under 10m^2
-2019,5.629021609,6.625657374,4.632385845,anchovy,mean ln larval abundance under 10m^2
-2021,5.420128305,5.771677392,5.068579217,anchovy,mean ln larval abundance under 10m^2
-2022,6.749730526,7.589257085,5.910203967,anchovy,mean ln larval abundance under 10m^2
-2023,4.193328246,5.206644446,3.180012047,anchovy,mean ln larval abundance under 10m^2
-2024,3.979632634,5.19703442,2.762230848,anchovy,mean ln larval abundance under 10m^2
-2025,4.064068138,4.916324855,3.211811422,anchovy,mean ln larval abundance under 10m^2
-1997,0.954385095,1.301160398,0.607609792,CA smoothtongue,mean ln larval abundance under 10m^2
-1998,0.685004202,1.005723006,0.364285399,CA smoothtongue,mean ln larval abundance under 10m^2
-1999,1.339163768,1.762569732,0.915757805,CA smoothtongue,mean ln larval abundance under 10m^2
-2000,1.38687065,1.770607453,1.003133848,CA smoothtongue,mean ln larval abundance under 10m^2
-2001,1.102098774,1.433851774,0.770345774,CA smoothtongue,mean ln larval abundance under 10m^2
-2002,1.354953856,1.764885691,0.945022022,CA smoothtongue,mean ln larval abundance under 10m^2
-2003,0.471453657,0.666558705,0.276348608,CA smoothtongue,mean ln larval abundance under 10m^2
-2004,0.946473849,1.296826371,0.596121326,CA smoothtongue,mean ln larval abundance under 10m^2
-2005,1.029883035,1.392047336,0.667718735,CA smoothtongue,mean ln larval abundance under 10m^2
-2006,1.30989526,1.692845213,0.926945307,CA smoothtongue,mean ln larval abundance under 10m^2
-2007,0.693376465,0.983676896,0.403076034,CA smoothtongue,mean ln larval abundance under 10m^2
-2008,1.073008246,1.436460215,0.709556278,CA smoothtongue,mean ln larval abundance under 10m^2
-2009,0.70261784,0.972969665,0.432266015,CA smoothtongue,mean ln larval abundance under 10m^2
-2010,0.648639454,0.883871997,0.413406911,CA smoothtongue,mean ln larval abundance under 10m^2
-2011,0.277413604,0.432145757,0.122681452,CA smoothtongue,mean ln larval abundance under 10m^2
-2012,1.171501677,1.543200128,0.799803227,CA smoothtongue,mean ln larval abundance under 10m^2
-2013,0.919128994,1.279942158,0.55831583,CA smoothtongue,mean ln larval abundance under 10m^2
-2014,1.319021768,1.84324549,0.794798045,CA smoothtongue,mean ln larval abundance under 10m^2
-2015,0.896254932,1.247647841,0.544862023,CA smoothtongue,mean ln larval abundance under 10m^2
-2016,0.890672612,1.228722874,0.55262235,CA smoothtongue,mean ln larval abundance under 10m^2
-2017,2.163277081,2.703881312,1.622672849,CA smoothtongue,mean ln larval abundance under 10m^2
-2018,2.886491478,3.518879613,2.254103342,CA smoothtongue,mean ln larval abundance under 10m^2
-2019,2.952234492,3.752821555,2.151647429,CA smoothtongue,mean ln larval abundance under 10m^2
-2021,4.068091439,4.301986687,3.83419619,CA smoothtongue,mean ln larval abundance under 10m^2
-2022,2.807133598,3.591349527,2.022917669,CA smoothtongue,mean ln larval abundance under 10m^2
-2023,3.098569577,3.8362083830000002,2.36093077,CA smoothtongue,mean ln larval abundance under 10m^2
-2024,2.297480235,3.004685463,1.590275007,CA smoothtongue,mean ln larval abundance under 10m^2
-2025,2.601454325,3.247308838,1.955599813,CA smoothtongue,mean ln larval abundance under 10m^2
-1997,0.302254353,0.443268928,0.161239778,eared blacksmelt,mean ln larval abundance under 10m^2
-1998,0.189096923,0.320957761,0.057236085,eared blacksmelt,mean ln larval abundance under 10m^2
-1999,1.002855478,1.308043952,0.697667004,eared blacksmelt,mean ln larval abundance under 10m^2
-2000,1.236409137,1.580299919,0.892518355,eared blacksmelt,mean ln larval abundance under 10m^2
-2001,0.566470527,0.797285235,0.335655819,eared blacksmelt,mean ln larval abundance under 10m^2
-2002,0.586528477,0.825061224,0.34799573,eared blacksmelt,mean ln larval abundance under 10m^2
-2003,0.517975797,0.74040687,0.295544724,eared blacksmelt,mean ln larval abundance under 10m^2
-2004,0.726120955,0.996204004,0.456037907,eared blacksmelt,mean ln larval abundance under 10m^2
-2005,0.680310843,0.96467084,0.395950846,eared blacksmelt,mean ln larval abundance under 10m^2
-2006,0.294584787,0.458645744,0.13052383,eared blacksmelt,mean ln larval abundance under 10m^2
-2007,0.542666819,0.803647232,0.281686405,eared blacksmelt,mean ln larval abundance under 10m^2
-2008,0.372122064,0.578601243,0.165642885,eared blacksmelt,mean ln larval abundance under 10m^2
-2009,0.424009245,0.662879332,0.185139158,eared blacksmelt,mean ln larval abundance under 10m^2
-2010,0.733389552,1.032469862,0.434309241,eared blacksmelt,mean ln larval abundance under 10m^2
-2011,0.756865787,1.04066708,0.473064494,eared blacksmelt,mean ln larval abundance under 10m^2
-2012,0.993175207,1.322562996,0.663787417,eared blacksmelt,mean ln larval abundance under 10m^2
-2013,1.176836698,1.555174035,0.798499361,eared blacksmelt,mean ln larval abundance under 10m^2
-2014,0.289445481,0.487615784,0.091275179,eared blacksmelt,mean ln larval abundance under 10m^2
-2015,0.581952999,0.836700004,0.327205994,eared blacksmelt,mean ln larval abundance under 10m^2
-2016,0.760054844,1.029463392,0.490646296,eared blacksmelt,mean ln larval abundance under 10m^2
-2017,0.79296836,1.092530702,0.493406017,eared blacksmelt,mean ln larval abundance under 10m^2
-2018,1.370071825,1.672067098,1.068076551,eared blacksmelt,mean ln larval abundance under 10m^2
-2019,1.134054569,1.501460124,0.766649015,eared blacksmelt,mean ln larval abundance under 10m^2
-2021,1.749369507,2.23951284,1.259226173,eared blacksmelt,mean ln larval abundance under 10m^2
-2022,1.769072325,2.208605816,1.329538834,eared blacksmelt,mean ln larval abundance under 10m^2
-2023,1.149048284,1.511118018,0.786978551,eared blacksmelt,mean ln larval abundance under 10m^2
-2024,0.70036716,1.083539593,0.317194727,eared blacksmelt,mean ln larval abundance under 10m^2
-2025,0.632663402,0.96822441,0.297102394,eared blacksmelt,mean ln larval abundance under 10m^2
-1997,0.151307614,0.256001019,0.04661421,slender sole,mean ln larval abundance under 10m^2
-1998,0.081594875,0.163189751,0,slender sole,mean ln larval abundance under 10m^2
-1999,0.069092837,0.138185673,0,slender sole,mean ln larval abundance under 10m^2
-2000,0,0,0,slender sole,mean ln larval abundance under 10m^2
-2001,0.10966223,0.219324459,0,slender sole,mean ln larval abundance under 10m^2
-2002,0.214900458,0.36320073,0.066600186,slender sole,mean ln larval abundance under 10m^2
-2003,0,0,0,slender sole,mean ln larval abundance under 10m^2
-2004,0.149985613,0.253718342,0.046252885,slender sole,mean ln larval abundance under 10m^2
-2005,0.210746831,0.356360857,0.065132804,slender sole,mean ln larval abundance under 10m^2
-2006,0.437495477,0.67827497,0.196715984,slender sole,mean ln larval abundance under 10m^2
-2007,0,0,0,slender sole,mean ln larval abundance under 10m^2
-2008,0.424581815,0.662477335,0.186686296,slender sole,mean ln larval abundance under 10m^2
-2009,0,0,0,slender sole,mean ln larval abundance under 10m^2
-2010,0.261287228,0.443369355,0.0792051,slender sole,mean ln larval abundance under 10m^2
-2011,0.106420259,0.212840518,0,slender sole,mean ln larval abundance under 10m^2
-2012,0.362375206,0.566957444,0.157792969,slender sole,mean ln larval abundance under 10m^2
-2013,0.508080958,0.786993661,0.229168255,slender sole,mean ln larval abundance under 10m^2
-2014,0.366595045,0.566554652,0.166635439,slender sole,mean ln larval abundance under 10m^2
-2015,0.163238213,0.277337014,0.049139412,slender sole,mean ln larval abundance under 10m^2
-2016,0,0,0,slender sole,mean ln larval abundance under 10m^2
-2017,0.344698446,0.585817134,0.103579758,slender sole,mean ln larval abundance under 10m^2
-2018,0.524317937,0.801498384,0.247137491,slender sole,mean ln larval abundance under 10m^2
-2019,0.875490569,1.26133061,0.489650528,slender sole,mean ln larval abundance under 10m^2
-2021,0,0,0,slender sole,mean ln larval abundance under 10m^2
-2022,0.584297287,1.019380376,0.149214197,slender sole,mean ln larval abundance under 10m^2
-2023,0.262801104,0.525602207,0,slender sole,mean ln larval abundance under 10m^2
-2024,0.486945551,0.821645372,0.15224573,slender sole,mean ln larval abundance under 10m^2
-2025,0.40159546,0.676994546,0.126196374,slender sole,mean ln larval abundance under 10m^2
-1997,0.585264368,0.813142916,0.35738582,hake,mean ln larval abundance under 10m^2
-1998,0.576798968,0.849947943,0.303649994,hake,mean ln larval abundance under 10m^2
-1999,0.749892959,1.031226695,0.468559223,hake,mean ln larval abundance under 10m^2
-2000,1.471599721,1.919298398,1.023901044,hake,mean ln larval abundance under 10m^2
-2001,0.738432312,1.005261764,0.471602861,hake,mean ln larval abundance under 10m^2
-2002,1.277529011,1.681034544,0.874023477,hake,mean ln larval abundance under 10m^2
-2003,0.494613681,0.739485636,0.249741726,hake,mean ln larval abundance under 10m^2
-2004,0.545964742,0.792293846,0.299635638,hake,mean ln larval abundance under 10m^2
-2005,1.154996428,1.605514587,0.704478269,hake,mean ln larval abundance under 10m^2
-2006,0.51624254,0.766855836,0.265629244,hake,mean ln larval abundance under 10m^2
-2007,0.095478962,0.190957923,0,hake,mean ln larval abundance under 10m^2
-2008,0.545547636,0.800445877,0.290649396,hake,mean ln larval abundance under 10m^2
-2009,0,0,0,hake,mean ln larval abundance under 10m^2
-2010,0.224529778,0.385458234,0.063601322,hake,mean ln larval abundance under 10m^2
-2011,0.673123439,0.927344768,0.41890211,hake,mean ln larval abundance under 10m^2
-2012,0.416304199,0.665471035,0.167137363,hake,mean ln larval abundance under 10m^2
-2013,0.217015808,0.370649589,0.063382027,hake,mean ln larval abundance under 10m^2
-2014,0,0,0,hake,mean ln larval abundance under 10m^2
-2015,0.427675356,0.643888234,0.211462478,hake,mean ln larval abundance under 10m^2
-2016,0.201414137,0.342125147,0.060703128,hake,mean ln larval abundance under 10m^2
-2017,0.703556771,1.084329778,0.322783764,hake,mean ln larval abundance under 10m^2
-2018,0.486316944,0.821219744,0.151414144,hake,mean ln larval abundance under 10m^2
-2019,1.236087395,1.63847275,0.83370204,hake,mean ln larval abundance under 10m^2
-2021,0.675502237,1.019767794,0.331236681,hake,mean ln larval abundance under 10m^2
-2022,1.584176584,2.094730875,1.073622293,hake,mean ln larval abundance under 10m^2
-2023,0.931729329,1.335826223,0.527632434,hake,mean ln larval abundance under 10m^2
-2024,1.785400863,2.368636539,1.202165187,hake,mean ln larval abundance under 10m^2
-2025,0.858495597,1.317605288,0.399385907,hake,mean ln larval abundance under 10m^2
+2014,0.576375727,0.861355658,0.291395797,anchovy,mean ln larval abundance under 10m^2
+2015,0.195159891,0.310347513,0.079972268,anchovy,mean ln larval abundance under 10m^2
+2016,1.182725829,1.60400998,0.761441679,anchovy,mean ln larval abundance under 10m^2
+2017,3.03532902,3.668153966,2.402504074,anchovy,mean ln larval abundance under 10m^2
+2018,4.305653242,5.058267056,3.553039429,anchovy,mean ln larval abundance under 10m^2
+2019,4.985274551,5.81933089,4.151218212,anchovy,mean ln larval abundance under 10m^2
+2021,4.618673269,5.138993541,4.098352996,anchovy,mean ln larval abundance under 10m^2
+2022,5.903173863,6.650857084,5.155490643,anchovy,mean ln larval abundance under 10m^2
+2023,4.342875807,5.135327112,3.550424502,anchovy,mean ln larval abundance under 10m^2
+2024,4.034780028,4.907946931,3.161613125,anchovy,mean ln larval abundance under 10m^2
+2025,4.813935046,5.475774932,4.152095161,anchovy,mean ln larval abundance under 10m^2
+2026,2.959240634,3.645921406,2.272559862,anchovy,mean ln larval abundance under 10m^2
+1952,1.75818494,2.225999398,1.290370482,CA smoothtongue,mean ln larval abundance under 10m^2
+1953,1.308765287,1.635529658,0.982000916,CA smoothtongue,mean ln larval abundance under 10m^2
+1954,0.047518134,0.095036267,0,CA smoothtongue,mean ln larval abundance under 10m^2
+1955,1.14729975,1.489023152,0.805576349,CA smoothtongue,mean ln larval abundance under 10m^2
+1956,1.285155316,1.590365208,0.979945423,CA smoothtongue,mean ln larval abundance under 10m^2
+1957,1.730332435,2.207555499,1.253109372,CA smoothtongue,mean ln larval abundance under 10m^2
+1958,0.593066635,0.799533581,0.38659969,CA smoothtongue,mean ln larval abundance under 10m^2
+1959,0.863422511,1.197582476,0.529262545,CA smoothtongue,mean ln larval abundance under 10m^2
+1960,1.566509819,2.023481034,1.109538603,CA smoothtongue,mean ln larval abundance under 10m^2
+1961,1.430108976,1.773230005,1.086987947,CA smoothtongue,mean ln larval abundance under 10m^2
+1962,1.386168015,1.790377017,0.981959012,CA smoothtongue,mean ln larval abundance under 10m^2
+1963,1.044565623,1.317032619,0.772098627,CA smoothtongue,mean ln larval abundance under 10m^2
+1964,1.310234255,1.670754582,0.949713927,CA smoothtongue,mean ln larval abundance under 10m^2
+1965,1.181676447,1.494224173,0.869128722,CA smoothtongue,mean ln larval abundance under 10m^2
+1966,1.498671981,1.882167782,1.115176181,CA smoothtongue,mean ln larval abundance under 10m^2
+1969,1.076347081,1.420574542,0.732119619,CA smoothtongue,mean ln larval abundance under 10m^2
+1975,0.628839574,0.844620163,0.413058986,CA smoothtongue,mean ln larval abundance under 10m^2
+1978,1.163858068,1.546651675,0.78106446,CA smoothtongue,mean ln larval abundance under 10m^2
+1981,1.501007365,1.91268081,1.089333919,CA smoothtongue,mean ln larval abundance under 10m^2
+1983,0.820952068,1.123612559,0.518291578,CA smoothtongue,mean ln larval abundance under 10m^2
+1984,1.151807718,1.517184381,0.786431055,CA smoothtongue,mean ln larval abundance under 10m^2
+1985,0.65559528,0.867291199,0.443899362,CA smoothtongue,mean ln larval abundance under 10m^2
+1986,0.668791955,0.905203804,0.432380105,CA smoothtongue,mean ln larval abundance under 10m^2
+1987,0.674840816,0.869007446,0.480674186,CA smoothtongue,mean ln larval abundance under 10m^2
+1988,0.626348634,0.822726003,0.429971266,CA smoothtongue,mean ln larval abundance under 10m^2
+1989,0.30074701,0.429804222,0.171689799,CA smoothtongue,mean ln larval abundance under 10m^2
+1990,1.936976079,2.386603872,1.487348285,CA smoothtongue,mean ln larval abundance under 10m^2
+1991,1.761839675,2.193039918,1.330639432,CA smoothtongue,mean ln larval abundance under 10m^2
+1992,0.560951477,0.782453925,0.339449029,CA smoothtongue,mean ln larval abundance under 10m^2
+1993,1.030280428,1.308083155,0.752477701,CA smoothtongue,mean ln larval abundance under 10m^2
+1994,0.771345105,1.031318558,0.511371652,CA smoothtongue,mean ln larval abundance under 10m^2
+1995,0.931497306,1.228093136,0.634901476,CA smoothtongue,mean ln larval abundance under 10m^2
+1996,0.752708979,0.995774992,0.509642967,CA smoothtongue,mean ln larval abundance under 10m^2
+1997,0.840344379,1.080871454,0.599817305,CA smoothtongue,mean ln larval abundance under 10m^2
+1998,0.804986113,1.06722367,0.542748557,CA smoothtongue,mean ln larval abundance under 10m^2
+1999,1.154762599,1.455093816,0.854431382,CA smoothtongue,mean ln larval abundance under 10m^2
+2000,1.228349998,1.503178298,0.953521699,CA smoothtongue,mean ln larval abundance under 10m^2
+2001,1.02936821,1.27317974,0.785556681,CA smoothtongue,mean ln larval abundance under 10m^2
+2002,1.315131126,1.625705327,1.004556925,CA smoothtongue,mean ln larval abundance under 10m^2
+2003,0.345656199,0.479067504,0.212244895,CA smoothtongue,mean ln larval abundance under 10m^2
+2004,1.088536289,1.370376937,0.806695641,CA smoothtongue,mean ln larval abundance under 10m^2
+2005,0.893282544,1.155067238,0.63149785,CA smoothtongue,mean ln larval abundance under 10m^2
+2006,1.030644294,1.299475768,0.761812821,CA smoothtongue,mean ln larval abundance under 10m^2
+2007,0.701500883,0.92984445,0.473157316,CA smoothtongue,mean ln larval abundance under 10m^2
+2008,1.068325589,1.405908751,0.730742426,CA smoothtongue,mean ln larval abundance under 10m^2
+2009,0.528470841,0.725016462,0.331925219,CA smoothtongue,mean ln larval abundance under 10m^2
+2010,0.585698083,0.773426241,0.397969925,CA smoothtongue,mean ln larval abundance under 10m^2
+2011,0.337199874,0.48286149,0.191538259,CA smoothtongue,mean ln larval abundance under 10m^2
+2012,1.134276167,1.436742617,0.831809717,CA smoothtongue,mean ln larval abundance under 10m^2
+2013,0.882279614,1.143085791,0.621473436,CA smoothtongue,mean ln larval abundance under 10m^2
+2014,1.160524118,1.503172552,0.817875683,CA smoothtongue,mean ln larval abundance under 10m^2
+2015,1.053930271,1.360032006,0.747828535,CA smoothtongue,mean ln larval abundance under 10m^2
+2016,0.885814721,1.172921071,0.598708372,CA smoothtongue,mean ln larval abundance under 10m^2
+2017,2.491829267,2.936322299,2.047336236,CA smoothtongue,mean ln larval abundance under 10m^2
+2018,2.678186177,3.172263559,2.184108795,CA smoothtongue,mean ln larval abundance under 10m^2
+2019,3.057061,3.610453312,2.503668689,CA smoothtongue,mean ln larval abundance under 10m^2
+2021,3.348640878,3.741615588,2.955666168,CA smoothtongue,mean ln larval abundance under 10m^2
+2022,3.044778936,3.63264547,2.456912402,CA smoothtongue,mean ln larval abundance under 10m^2
+2023,2.79928814,3.417158185,2.181418094,CA smoothtongue,mean ln larval abundance under 10m^2
+2024,2.289260808,2.815313254,1.763208362,CA smoothtongue,mean ln larval abundance under 10m^2
+2025,3.265815781,3.830812751,2.700818812,CA smoothtongue,mean ln larval abundance under 10m^2
+2026,2.81663866,3.343475974,2.289801347,CA smoothtongue,mean ln larval abundance under 10m^2
+1952,0.935182599,1.158413193,0.711952004,eared blacksmelt,mean ln larval abundance under 10m^2
+1953,0.53181493,0.682766238,0.380863621,eared blacksmelt,mean ln larval abundance under 10m^2
+1954,0.168308563,0.262784188,0.073832938,eared blacksmelt,mean ln larval abundance under 10m^2
+1955,0.571065816,0.774963792,0.36716784,eared blacksmelt,mean ln larval abundance under 10m^2
+1956,0.719400578,0.9308907,0.507910456,eared blacksmelt,mean ln larval abundance under 10m^2
+1957,0.579247071,0.774796438,0.383697703,eared blacksmelt,mean ln larval abundance under 10m^2
+1958,0.312991321,0.454041977,0.171940666,eared blacksmelt,mean ln larval abundance under 10m^2
+1959,0.258222525,0.404004252,0.112440797,eared blacksmelt,mean ln larval abundance under 10m^2
+1960,0.264755757,0.376004761,0.153506753,eared blacksmelt,mean ln larval abundance under 10m^2
+1961,0.120387265,0.188017897,0.052756634,eared blacksmelt,mean ln larval abundance under 10m^2
+1962,0.233299253,0.329982336,0.13661617,eared blacksmelt,mean ln larval abundance under 10m^2
+1963,0.257722575,0.368425685,0.147019465,eared blacksmelt,mean ln larval abundance under 10m^2
+1964,0.71655949,0.948145266,0.484973715,eared blacksmelt,mean ln larval abundance under 10m^2
+1965,0.260268925,0.413637392,0.106900457,eared blacksmelt,mean ln larval abundance under 10m^2
+1966,0.989012124,1.255121065,0.722903183,eared blacksmelt,mean ln larval abundance under 10m^2
+1969,0.401038448,0.558598448,0.243478448,eared blacksmelt,mean ln larval abundance under 10m^2
+1975,0.892024465,1.146458478,0.637590452,eared blacksmelt,mean ln larval abundance under 10m^2
+1978,1.323363081,1.631961401,1.01476476,eared blacksmelt,mean ln larval abundance under 10m^2
+1981,0.684658378,0.915956742,0.453360014,eared blacksmelt,mean ln larval abundance under 10m^2
+1983,0.357082606,0.510970866,0.203194346,eared blacksmelt,mean ln larval abundance under 10m^2
+1984,0.474292041,0.706930912,0.241653169,eared blacksmelt,mean ln larval abundance under 10m^2
+1985,0.529857,0.714581717,0.345132282,eared blacksmelt,mean ln larval abundance under 10m^2
+1986,0,0,0,eared blacksmelt,mean ln larval abundance under 10m^2
+1987,0.726747758,0.962644012,0.490851503,eared blacksmelt,mean ln larval abundance under 10m^2
+1988,0.518542455,0.696297915,0.340786995,eared blacksmelt,mean ln larval abundance under 10m^2
+1989,0.696621971,0.883020143,0.510223799,eared blacksmelt,mean ln larval abundance under 10m^2
+1990,1.549442924,1.84119945,1.257686397,eared blacksmelt,mean ln larval abundance under 10m^2
+1991,1.222729677,1.555989097,0.889470257,eared blacksmelt,mean ln larval abundance under 10m^2
+1992,0.535442245,0.700231884,0.370652605,eared blacksmelt,mean ln larval abundance under 10m^2
+1993,0.940707804,1.175302464,0.706113144,eared blacksmelt,mean ln larval abundance under 10m^2
+1994,0.482951109,0.651999702,0.313902517,eared blacksmelt,mean ln larval abundance under 10m^2
+1995,0.143124237,0.243319336,0.042929138,eared blacksmelt,mean ln larval abundance under 10m^2
+1996,0.323801852,0.478825863,0.168777841,eared blacksmelt,mean ln larval abundance under 10m^2
+1997,0.344536247,0.4685517,0.220520795,eared blacksmelt,mean ln larval abundance under 10m^2
+1998,0.476679844,0.665420741,0.287938946,eared blacksmelt,mean ln larval abundance under 10m^2
+1999,0.838782207,1.066255207,0.611309207,eared blacksmelt,mean ln larval abundance under 10m^2
+2000,0.958895126,1.201129018,0.716661234,eared blacksmelt,mean ln larval abundance under 10m^2
+2001,0.745903244,0.95541605,0.536390438,eared blacksmelt,mean ln larval abundance under 10m^2
+2002,1.1087087,1.388901558,0.828515842,eared blacksmelt,mean ln larval abundance under 10m^2
+2003,0.825924724,1.049842392,0.602007057,eared blacksmelt,mean ln larval abundance under 10m^2
+2004,0.883316235,1.106529994,0.660102475,eared blacksmelt,mean ln larval abundance under 10m^2
+2005,0.602693181,0.803939052,0.40144731,eared blacksmelt,mean ln larval abundance under 10m^2
+2006,0.258069717,0.369185484,0.14695395,eared blacksmelt,mean ln larval abundance under 10m^2
+2007,0.66734568,0.871356288,0.463335072,eared blacksmelt,mean ln larval abundance under 10m^2
+2008,0.314872515,0.491008088,0.138736943,eared blacksmelt,mean ln larval abundance under 10m^2
+2009,0.401785115,0.563197611,0.240372619,eared blacksmelt,mean ln larval abundance under 10m^2
+2010,0.846758964,1.101970176,0.591547753,eared blacksmelt,mean ln larval abundance under 10m^2
+2011,0.797958926,1.023445046,0.572472805,eared blacksmelt,mean ln larval abundance under 10m^2
+2012,1.03210874,1.318068023,0.746149457,eared blacksmelt,mean ln larval abundance under 10m^2
+2013,1.269208931,1.576253707,0.962164155,eared blacksmelt,mean ln larval abundance under 10m^2
+2014,0.783453237,1.037431293,0.529475181,eared blacksmelt,mean ln larval abundance under 10m^2
+2015,1.075726549,1.355371472,0.796081626,eared blacksmelt,mean ln larval abundance under 10m^2
+2016,0.97432104,1.233415775,0.715226305,eared blacksmelt,mean ln larval abundance under 10m^2
+2017,1.341468485,1.67068855,1.01224842,eared blacksmelt,mean ln larval abundance under 10m^2
+2018,1.744787316,2.023494922,1.466079711,eared blacksmelt,mean ln larval abundance under 10m^2
+2019,1.41511095,1.793397203,1.036824696,eared blacksmelt,mean ln larval abundance under 10m^2
+2021,1.567987298,1.920473602,1.215500993,eared blacksmelt,mean ln larval abundance under 10m^2
+2022,1.631645284,2.048198313,1.215092256,eared blacksmelt,mean ln larval abundance under 10m^2
+2023,1.327263735,1.642949126,1.011578345,eared blacksmelt,mean ln larval abundance under 10m^2
+2024,0.95619236,1.298771307,0.613613413,eared blacksmelt,mean ln larval abundance under 10m^2
+2025,0.936477721,1.242483642,0.6304718,eared blacksmelt,mean ln larval abundance under 10m^2
+2026,0.854886067,1.145058219,0.564713915,eared blacksmelt,mean ln larval abundance under 10m^2
+1952,0.122647625,0.191257432,0.054037818,slender sole,mean ln larval abundance under 10m^2
+1953,0,0,0,slender sole,mean ln larval abundance under 10m^2
+1954,0.112945253,0.19225454,0.033635966,slender sole,mean ln larval abundance under 10m^2
+1955,0,0,0,slender sole,mean ln larval abundance under 10m^2
+1956,0,0,0,slender sole,mean ln larval abundance under 10m^2
+1957,0.21149154,0.359686939,0.063296141,slender sole,mean ln larval abundance under 10m^2
+1958,0,0,0,slender sole,mean ln larval abundance under 10m^2
+1959,0.140846194,0.239250238,0.04244215,slender sole,mean ln larval abundance under 10m^2
+1960,0.040025275,0.08005055,0,slender sole,mean ln larval abundance under 10m^2
+1961,0,0,0,slender sole,mean ln larval abundance under 10m^2
+1962,0.100338874,0.170068406,0.030609342,slender sole,mean ln larval abundance under 10m^2
+1963,0,0,0,slender sole,mean ln larval abundance under 10m^2
+1964,0.037778225,0.07555645,0,slender sole,mean ln larval abundance under 10m^2
+1965,0.051422683,0.102845366,0,slender sole,mean ln larval abundance under 10m^2
+1966,0.172236313,0.26973184100000003,0.074740786,slender sole,mean ln larval abundance under 10m^2
+1969,0.195785617,0.308991434,0.082579799,slender sole,mean ln larval abundance under 10m^2
+1975,0,0,0,slender sole,mean ln larval abundance under 10m^2
+1978,0.063752517,0.127505034,0,slender sole,mean ln larval abundance under 10m^2
+1981,0.353492894,0.520154878,0.186830909,slender sole,mean ln larval abundance under 10m^2
+1983,0,0,0,slender sole,mean ln larval abundance under 10m^2
+1984,0,0,0,slender sole,mean ln larval abundance under 10m^2
+1985,0,0,0,slender sole,mean ln larval abundance under 10m^2
+1986,0,0,0,slender sole,mean ln larval abundance under 10m^2
+1987,0,0,0,slender sole,mean ln larval abundance under 10m^2
+1988,0.081659736,0.163319472,1.38777878078145e-17,slender sole,mean ln larval abundance under 10m^2
+1989,0,0,0,slender sole,mean ln larval abundance under 10m^2
+1990,0,0,0,slender sole,mean ln larval abundance under 10m^2
+1991,0.24650388,0.389615733,0.103392027,slender sole,mean ln larval abundance under 10m^2
+1992,0.04598525,0.0919705,0,slender sole,mean ln larval abundance under 10m^2
+1993,0,0,0,slender sole,mean ln larval abundance under 10m^2
+1994,0.11040193,0.188972379,0.031831481,slender sole,mean ln larval abundance under 10m^2
+1995,0.179370277,0.303923681,0.054816873,slender sole,mean ln larval abundance under 10m^2
+1996,0.127967969,0.217843742,0.038092196,slender sole,mean ln larval abundance under 10m^2
+1997,0.090784569,0.154182446,0.027386692,slender sole,mean ln larval abundance under 10m^2
+1998,0.048515872,0.097031744,0,slender sole,mean ln larval abundance under 10m^2
+1999,0.041455702,0.082911404,-6.94e-18,slender sole,mean ln larval abundance under 10m^2
+2000,0.218105498,0.342402355,0.093808642,slender sole,mean ln larval abundance under 10m^2
+2001,0.12594065,0.213806982,0.038074318,slender sole,mean ln larval abundance under 10m^2
+2002,0.200635829,0.31302889,0.088242768,slender sole,mean ln larval abundance under 10m^2
+2003,0.099432262,0.169679688,0.029184835,slender sole,mean ln larval abundance under 10m^2
+2004,0.148001993,0.231927591,0.064076395,slender sole,mean ln larval abundance under 10m^2
+2005,0.178792614,0.28018699,0.077398237,slender sole,mean ln larval abundance under 10m^2
+2006,0.358497641,0.514520688,0.202474594,slender sole,mean ln larval abundance under 10m^2
+2007,0.06207099,0.12414198,-6.94e-18,slender sole,mean ln larval abundance under 10m^2
+2008,0.472933431,0.69836284,0.247504021,slender sole,mean ln larval abundance under 10m^2
+2009,0.046239964,0.092479928,-6.94e-18,slender sole,mean ln larval abundance under 10m^2
+2010,0.24001955,0.375489041,0.104550058,slender sole,mean ln larval abundance under 10m^2
+2011,0.35971685,0.534323948,0.185109752,slender sole,mean ln larval abundance under 10m^2
+2012,0.316209809,0.474335048,0.158084571,slender sole,mean ln larval abundance under 10m^2
+2013,0.400521536,0.59213572,0.208907352,slender sole,mean ln larval abundance under 10m^2
+2014,0.431289196,0.593250872,0.269327519,slender sole,mean ln larval abundance under 10m^2
+2015,0.11335987,0.193114818,0.033604923,slender sole,mean ln larval abundance under 10m^2
+2016,0.092977844,0.185955689,0,slender sole,mean ln larval abundance under 10m^2
+2017,0.345680945,0.538591641,0.152770249,slender sole,mean ln larval abundance under 10m^2
+2018,0.861112028,1.136003643,0.586220413,slender sole,mean ln larval abundance under 10m^2
+2019,0.685486847,0.966251691,0.404722003,slender sole,mean ln larval abundance under 10m^2
+2021,0.223577123,0.380202921,0.066951325,slender sole,mean ln larval abundance under 10m^2
+2022,0.504052173,0.8021179,0.205986447,slender sole,mean ln larval abundance under 10m^2
+2023,0.25596713,0.442778801,0.069155459,slender sole,mean ln larval abundance under 10m^2
+2024,0.307544559,0.522724792,0.092364325,slender sole,mean ln larval abundance under 10m^2
+2025,0.409726669,0.6345305,0.184922837,slender sole,mean ln larval abundance under 10m^2
+2026,0.27559315,0.466273334,0.084912966,slender sole,mean ln larval abundance under 10m^2
+1952,1.621589974,2.05800676,1.185173188,hake,mean ln larval abundance under 10m^2
+1953,0.610848596,0.792904541,0.428792651,hake,mean ln larval abundance under 10m^2
+1954,0.857148644,1.107979846,0.606317443,hake,mean ln larval abundance under 10m^2
+1955,0.506938666,0.764623105,0.249254227,hake,mean ln larval abundance under 10m^2
+1956,0.377439265,0.541245085,0.213633445,hake,mean ln larval abundance under 10m^2
+1957,1.438747787,1.807372158,1.070123415,hake,mean ln larval abundance under 10m^2
+1958,1.483397007,1.892721628,1.074072386,hake,mean ln larval abundance under 10m^2
+1959,1.368335656,1.760847564,0.975823748,hake,mean ln larval abundance under 10m^2
+1960,1.896375755,2.290515101,1.502236409,hake,mean ln larval abundance under 10m^2
+1961,1.376331727,1.680654586,1.072008869,hake,mean ln larval abundance under 10m^2
+1962,1.489941748,1.831442198,1.148441297,hake,mean ln larval abundance under 10m^2
+1963,1.219499755,1.515744328,0.923255182,hake,mean ln larval abundance under 10m^2
+1964,1.356154131,1.655620485,1.056687778,hake,mean ln larval abundance under 10m^2
+1965,1.640741722,1.991964506,1.289518938,hake,mean ln larval abundance under 10m^2
+1966,2.187455858,2.649176467,1.725735248,hake,mean ln larval abundance under 10m^2
+1969,1.879753596,2.314512064,1.444995127,hake,mean ln larval abundance under 10m^2
+1975,0.05002471,0.100049421,-6.94e-18,hake,mean ln larval abundance under 10m^2
+1978,1.977770743,2.45175898,1.503782506,hake,mean ln larval abundance under 10m^2
+1981,1.521198268,1.903067706,1.139328829,hake,mean ln larval abundance under 10m^2
+1983,0.571809521,0.778240293,0.365378748,hake,mean ln larval abundance under 10m^2
+1984,0.52010033,0.736813858,0.303386802,hake,mean ln larval abundance under 10m^2
+1985,0.135144808,0.22933162,0.040957995,hake,mean ln larval abundance under 10m^2
+1986,0.149720806,0.255822215,0.043619397,hake,mean ln larval abundance under 10m^2
+1987,0.36638796,0.524784048,0.207991872,hake,mean ln larval abundance under 10m^2
+1988,0.162708484,0.275791055,0.049625914,hake,mean ln larval abundance under 10m^2
+1989,0.425330179,0.575200647,0.275459711,hake,mean ln larval abundance under 10m^2
+1990,1.80750978,2.200048132,1.414971427,hake,mean ln larval abundance under 10m^2
+1991,1.566889466,1.963521204,1.170257728,hake,mean ln larval abundance under 10m^2
+1992,0.380716529,0.544211298,0.21722176,hake,mean ln larval abundance under 10m^2
+1993,0.475467598,0.634345558,0.316589637,hake,mean ln larval abundance under 10m^2
+1994,1.200968633,1.491112872,0.910824395,hake,mean ln larval abundance under 10m^2
+1995,0.92256556,1.231402999,0.613728121,hake,mean ln larval abundance under 10m^2
+1996,0.570018805,0.787083101,0.352954508,hake,mean ln larval abundance under 10m^2
+1997,0.668774861,0.856072847,0.481476876,hake,mean ln larval abundance under 10m^2
+1998,0.655931108,0.871947241,0.439914976,hake,mean ln larval abundance under 10m^2
+1999,0.748851041,0.963712484,0.533989599,hake,mean ln larval abundance under 10m^2
+2000,1.321555851,1.65647407,0.986637631,hake,mean ln larval abundance under 10m^2
+2001,0.838945705,1.061353042,0.616538369,hake,mean ln larval abundance under 10m^2
+2002,1.434247611,1.752834024,1.115661199,hake,mean ln larval abundance under 10m^2
+2003,0.734127283,0.958530753,0.509723813,hake,mean ln larval abundance under 10m^2
+2004,0.851720666,1.097234668,0.606206663,hake,mean ln larval abundance under 10m^2
+2005,1.108560809,1.436996562,0.780125055,hake,mean ln larval abundance under 10m^2
+2006,0.593861117,0.788679593,0.39904264,hake,mean ln larval abundance under 10m^2
+2007,0.265282923,0.393425904,0.137139942,hake,mean ln larval abundance under 10m^2
+2008,0.659400234,0.903138458,0.415662011,hake,mean ln larval abundance under 10m^2
+2009,0.23817288,0.378957934,0.097387826,hake,mean ln larval abundance under 10m^2
+2010,0.218634266,0.344040534,0.093227999,hake,mean ln larval abundance under 10m^2
+2011,0.907480071,1.144175642,0.6707845,hake,mean ln larval abundance under 10m^2
+2012,0.430243992,0.647309407,0.213178576,hake,mean ln larval abundance under 10m^2
+2013,0.36634953,0.527086954,0.205612105,hake,mean ln larval abundance under 10m^2
+2014,0.098727921,0.197455843,0,hake,mean ln larval abundance under 10m^2
+2015,0.581211752,0.794052432,0.368371072,hake,mean ln larval abundance under 10m^2
+2016,0.222096507,0.347356848,0.096836166,hake,mean ln larval abundance under 10m^2
+2017,0.846430613,1.150489868,0.542371358,hake,mean ln larval abundance under 10m^2
+2018,0.428019492,0.666414233,0.189624751,hake,mean ln larval abundance under 10m^2
+2019,1.181280506,1.521438318,0.841122694,hake,mean ln larval abundance under 10m^2
+2021,0.542451464,0.79155354,0.293349387,hake,mean ln larval abundance under 10m^2
+2022,1.563286828,1.963647949,1.162925707,hake,mean ln larval abundance under 10m^2
+2023,1.511065049,1.862118008,1.160012089,hake,mean ln larval abundance under 10m^2
+2024,1.911787631,2.366718622,1.456856639,hake,mean ln larval abundance under 10m^2
+2025,1.954363357,2.422775928,1.485950785,hake,mean ln larval abundance under 10m^2
+2026,1.104068288,1.470406516,0.73773006,hake,mean ln larval abundance under 10m^2
+1952,0,0,0,English sole,mean ln larval abundance under 10m^2
+1953,0,0,0,English sole,mean ln larval abundance under 10m^2
+1954,0,0,0,English sole,mean ln larval abundance under 10m^2
+1955,0,0,0,English sole,mean ln larval abundance under 10m^2
+1956,0.073840749,0.147681498,0,English sole,mean ln larval abundance under 10m^2
+1957,0.123338586,0.246677173,-1.39e-17,English sole,mean ln larval abundance under 10m^2
+1958,0.13783169,0.239755333,0.035908048,English sole,mean ln larval abundance under 10m^2
+1959,0.060273668,0.120547336,0,English sole,mean ln larval abundance under 10m^2
+1960,0,0,0,English sole,mean ln larval abundance under 10m^2
+1961,0.04185365,0.0837073,0,English sole,mean ln larval abundance under 10m^2
+1962,0.066973658,0.133947316,0,English sole,mean ln larval abundance under 10m^2
+1963,0.074049896,0.148099793,0,English sole,mean ln larval abundance under 10m^2
+1964,0.104145815,0.17660237,0.031689261,English sole,mean ln larval abundance under 10m^2
+1965,0.343454923,0.509483097,0.177426749,English sole,mean ln larval abundance under 10m^2
+1966,0.100434202,0.170124393,0.03074401,English sole,mean ln larval abundance under 10m^2
+1969,0,0,0,English sole,mean ln larval abundance under 10m^2
+1975,0,0,0,English sole,mean ln larval abundance under 10m^2
+1978,0,0,0,English sole,mean ln larval abundance under 10m^2
+1981,0,0,0,English sole,mean ln larval abundance under 10m^2
+1983,0,0,0,English sole,mean ln larval abundance under 10m^2
+1984,0,0,0,English sole,mean ln larval abundance under 10m^2
+1985,0,0,0,English sole,mean ln larval abundance under 10m^2
+1986,0,0,0,English sole,mean ln larval abundance under 10m^2
+1987,0,0,0,English sole,mean ln larval abundance under 10m^2
+1988,0,0,0,English sole,mean ln larval abundance under 10m^2
+1989,0,0,0,English sole,mean ln larval abundance under 10m^2
+1990,0.073420896,0.146841792,0,English sole,mean ln larval abundance under 10m^2
+1991,0.102232231,0.204464462,0,English sole,mean ln larval abundance under 10m^2
+1992,0.040801896,0.081603792,0,English sole,mean ln larval abundance under 10m^2
+1993,0,0,0,English sole,mean ln larval abundance under 10m^2
+1994,0,0,0,English sole,mean ln larval abundance under 10m^2
+1995,0,0,0,English sole,mean ln larval abundance under 10m^2
+1996,0.054042158,0.108084316,0,English sole,mean ln larval abundance under 10m^2
 1997,0,0,0,English sole,mean ln larval abundance under 10m^2
 1998,0,0,0,English sole,mean ln larval abundance under 10m^2
 1999,0,0,0,English sole,mean ln larval abundance under 10m^2
-2000,0.107821483,0.215642966,1.39e-17,English sole,mean ln larval abundance under 10m^2
+2000,0.065260371,0.130520743,0,English sole,mean ln larval abundance under 10m^2
 2001,0,0,0,English sole,mean ln larval abundance under 10m^2
-2002,0.106620208,0.213240417,0,English sole,mean ln larval abundance under 10m^2
+2002,0.067018417,0.134036833,0,English sole,mean ln larval abundance under 10m^2
 2003,0,0,0,English sole,mean ln larval abundance under 10m^2
-2004,0,0,0,English sole,mean ln larval abundance under 10m^2
+2004,0.043024482,0.086048964,-6.94e-18,English sole,mean ln larval abundance under 10m^2
 2005,0,0,0,English sole,mean ln larval abundance under 10m^2
-2006,0.390325882,0.606188251,0.174463513,English sole,mean ln larval abundance under 10m^2
+2006,0.225978142,0.353708337,0.098247947,English sole,mean ln larval abundance under 10m^2
 2007,0,0,0,English sole,mean ln larval abundance under 10m^2
-2008,0,0,0,English sole,mean ln larval abundance under 10m^2
-2009,0,0,0,English sole,mean ln larval abundance under 10m^2
+2008,0.113671895,0.22734379,0,English sole,mean ln larval abundance under 10m^2
+2009,0.046239964,0.092479928,-6.94e-18,English sole,mean ln larval abundance under 10m^2
 2010,0,0,0,English sole,mean ln larval abundance under 10m^2
 2011,0,0,0,English sole,mean ln larval abundance under 10m^2
-2012,0.101040192,0.202080383,0,English sole,mean ln larval abundance under 10m^2
-2013,0.113823365,0.227646731,1.39e-17,English sole,mean ln larval abundance under 10m^2
-2014,0,0,0,English sole,mean ln larval abundance under 10m^2
-2015,0.120148018,0.240296035,0,English sole,mean ln larval abundance under 10m^2
+2012,0.074965304,0.149930607,0,English sole,mean ln larval abundance under 10m^2
+2013,0.167009849,0.285383485,0.048636214,English sole,mean ln larval abundance under 10m^2
+2014,0.155852433,0.264256528,0.047448339,English sole,mean ln larval abundance under 10m^2
+2015,0.17478062,0.296722793,0.052838448,English sole,mean ln larval abundance under 10m^2
 2016,0,0,0,English sole,mean ln larval abundance under 10m^2
-2017,0,0,0,English sole,mean ln larval abundance under 10m^2
-2018,0,0,0,English sole,mean ln larval abundance under 10m^2
-2019,0,0,0,English sole,mean ln larval abundance under 10m^2
-2021,0.298736386,0.597472771,0,English sole,mean ln larval abundance under 10m^2
-2022,0.738894688,1.135387553,0.342401822,English sole,mean ln larval abundance under 10m^2
-2023,0.258870882,0.450555598,0.067186166,English sole,mean ln larval abundance under 10m^2
+2017,0.118324921,0.236649842,1.38777878078145e-17,English sole,mean ln larval abundance under 10m^2
+2018,0.478731855,0.822651177,0.134812534,English sole,mean ln larval abundance under 10m^2
+2019,0.202493569,0.404987138,0,English sole,mean ln larval abundance under 10m^2
+2021,0.165964659,0.331929317,0,English sole,mean ln larval abundance under 10m^2
+2022,0.942663492,1.346568554,0.538758431,English sole,mean ln larval abundance under 10m^2
+2023,0.433087265,0.672723686,0.193450844,English sole,mean ln larval abundance under 10m^2
 2024,0,0,0,English sole,mean ln larval abundance under 10m^2
-2025,0.342351608,0.684703216,5.55e-17,English sole,mean ln larval abundance under 10m^2
-1997,1.418907547,1.933988522,0.903826571,sardine,mean ln larval abundance under 10m^2
-1998,1.210221781,1.719042473,0.701401089,sardine,mean ln larval abundance under 10m^2
-1999,1.216220399,1.766912,0.665528798,sardine,mean ln larval abundance under 10m^2
-2000,1.33153514,1.837481738,0.825588543,sardine,mean ln larval abundance under 10m^2
-2001,0.87371808,1.363231544,0.384204616,sardine,mean ln larval abundance under 10m^2
-2002,1.055509407,1.494332459,0.616686355,sardine,mean ln larval abundance under 10m^2
-2003,1.054384892,1.49456727,0.614202514,sardine,mean ln larval abundance under 10m^2
-2004,0.244940657,0.489881314,-2.78e-17,sardine,mean ln larval abundance under 10m^2
-2005,0.86106281,1.289124214,0.433001407,sardine,mean ln larval abundance under 10m^2
-2006,0.894335287,1.314302726,0.474367847,sardine,mean ln larval abundance under 10m^2
-2007,1.554009694,2.126964992,0.981054396,sardine,mean ln larval abundance under 10m^2
-2008,1.753027546,2.381887171,1.124167922,sardine,mean ln larval abundance under 10m^2
-2009,0.962863308,1.412438938,0.513287678,sardine,mean ln larval abundance under 10m^2
-2010,0.379518946,0.589352962,0.16968493,sardine,mean ln larval abundance under 10m^2
-2011,0.962886532,1.36733587,0.558437194,sardine,mean ln larval abundance under 10m^2
+2025,0.527774737,0.821314739,0.234234734,English sole,mean ln larval abundance under 10m^2
+2026,0.151712558,0.303425115,0,English sole,mean ln larval abundance under 10m^2
+1952,0,0,0,sardine,mean ln larval abundance under 10m^2
+1953,0,0,0,sardine,mean ln larval abundance under 10m^2
+1954,0.050939191,0.101878381,0,sardine,mean ln larval abundance under 10m^2
+1955,0.088330977,0.176661953,0,sardine,mean ln larval abundance under 10m^2
+1956,0,0,0,sardine,mean ln larval abundance under 10m^2
+1957,0.161603965,0.323207929,2.77555756156289e-17,sardine,mean ln larval abundance under 10m^2
+1958,0.085306615,0.144730216,0.025883014,sardine,mean ln larval abundance under 10m^2
+1959,0.164569492,0.329138984,0,sardine,mean ln larval abundance under 10m^2
+1960,0,0,0,sardine,mean ln larval abundance under 10m^2
+1961,0.080505862,0.161011724,0,sardine,mean ln larval abundance under 10m^2
+1962,0.250535078,0.424648332,0.076421824,sardine,mean ln larval abundance under 10m^2
+1963,0.041571266,0.083142531,-6.94e-18,sardine,mean ln larval abundance under 10m^2
+1964,0,0,0,sardine,mean ln larval abundance under 10m^2
+1965,0,0,0,sardine,mean ln larval abundance under 10m^2
+1966,0,0,0,sardine,mean ln larval abundance under 10m^2
+1969,0,0,0,sardine,mean ln larval abundance under 10m^2
+1975,0,0,0,sardine,mean ln larval abundance under 10m^2
+1978,0,0,0,sardine,mean ln larval abundance under 10m^2
+1981,0,0,0,sardine,mean ln larval abundance under 10m^2
+1983,0,0,0,sardine,mean ln larval abundance under 10m^2
+1984,0,0,0,sardine,mean ln larval abundance under 10m^2
+1985,0,0,0,sardine,mean ln larval abundance under 10m^2
+1986,0.404479925,0.607758343,0.201201506,sardine,mean ln larval abundance under 10m^2
+1987,0.046395184,0.092790368,0,sardine,mean ln larval abundance under 10m^2
+1988,0.306505812,0.495296724,0.117714899,sardine,mean ln larval abundance under 10m^2
+1989,0.239940854,0.377524614,0.102357093,sardine,mean ln larval abundance under 10m^2
+1990,0.150222025,0.258790941,0.041653109,sardine,mean ln larval abundance under 10m^2
+1991,1.018146003,1.341567465,0.69472454,sardine,mean ln larval abundance under 10m^2
+1992,0.383134431,0.557723637,0.208545224,sardine,mean ln larval abundance under 10m^2
+1993,0.437777215,0.618334076,0.257220354,sardine,mean ln larval abundance under 10m^2
+1994,0.740453475,1.025628996,0.455277954,sardine,mean ln larval abundance under 10m^2
+1995,1.313887242,1.689924918,0.937849565,sardine,mean ln larval abundance under 10m^2
+1996,0.855704722,1.203221848,0.508187595,sardine,mean ln larval abundance under 10m^2
+1997,1.674594915,2.108066335,1.241123494,sardine,mean ln larval abundance under 10m^2
+1998,1.349409728,1.746771392,0.952048065,sardine,mean ln larval abundance under 10m^2
+1999,1.301472242,1.728782416,0.874162068,sardine,mean ln larval abundance under 10m^2
+2000,1.441973334,1.846597498,1.03734917,sardine,mean ln larval abundance under 10m^2
+2001,1.168208754,1.558742479,0.777675029,sardine,mean ln larval abundance under 10m^2
+2002,1.609852678,2.027876912,1.191828444,sardine,mean ln larval abundance under 10m^2
+2003,1.537858915,1.951139541,1.124578288,sardine,mean ln larval abundance under 10m^2
+2004,0.53791226,0.775296046,0.300528473,sardine,mean ln larval abundance under 10m^2
+2005,1.302840169,1.687100521,0.918579817,sardine,mean ln larval abundance under 10m^2
+2006,0.829410157,1.121527877,0.537292436,sardine,mean ln larval abundance under 10m^2
+2007,1.426568127,1.831147887,1.021988368,sardine,mean ln larval abundance under 10m^2
+2008,1.626004318,2.174193202,1.077815435,sardine,mean ln larval abundance under 10m^2
+2009,1.176025303,1.532681999,0.819368606,sardine,mean ln larval abundance under 10m^2
+2010,0.452450729,0.64496413,0.259937329,sardine,mean ln larval abundance under 10m^2
+2011,1.120401534,1.436281413,0.804521654,sardine,mean ln larval abundance under 10m^2
 2012,0,0,0,sardine,mean ln larval abundance under 10m^2
-2013,0,0,0,sardine,mean ln larval abundance under 10m^2
-2014,0.098100401,0.196200802,1.39e-17,sardine,mean ln larval abundance under 10m^2
+2013,0.186049867,0.372099733,2.77555756156289e-17,sardine,mean ln larval abundance under 10m^2
+2014,0,0,0,sardine,mean ln larval abundance under 10m^2
 2015,0,0,0,sardine,mean ln larval abundance under 10m^2
 2016,0,0,0,sardine,mean ln larval abundance under 10m^2
-2017,0.178494232,0.356988463,0,sardine,mean ln larval abundance under 10m^2
-2018,0.436244218,0.734255889,0.138232547,sardine,mean ln larval abundance under 10m^2
-2019,0.552028111,0.936014886,0.16804133499999999,sardine,mean ln larval abundance under 10m^2
-2021,0,0,0,sardine,mean ln larval abundance under 10m^2
-2022,0.225236533,0.450473065,0,sardine,mean ln larval abundance under 10m^2
-2023,0.248447059,0.430619616,0.066274502,sardine,mean ln larval abundance under 10m^2
-2024,0.87690016,1.259911415,0.493888905,sardine,mean ln larval abundance under 10m^2
+2017,0.34138103400000003,0.530340579,0.152421488,sardine,mean ln larval abundance under 10m^2
+2018,0.567069587,0.830241066,0.303898109,sardine,mean ln larval abundance under 10m^2
+2019,0.529828273,0.82592231,0.233734237,sardine,mean ln larval abundance under 10m^2
+2021,0.608062789,0.938435128,0.277690451,sardine,mean ln larval abundance under 10m^2
+2022,0.565695985,0.876710236,0.254681733,sardine,mean ln larval abundance under 10m^2
+2023,0.222603331,0.375810252,0.06939641,sardine,mean ln larval abundance under 10m^2
+2024,0.55383168,0.811824787,0.295838573,sardine,mean ln larval abundance under 10m^2
 2025,0,0,0,sardine,mean ln larval abundance under 10m^2
+2026,0.701834745,0.962992213,0.440677277,sardine,mean ln larval abundance under 10m^2
+1952,0,0,0,croakers,mean ln larval abundance under 10m^2
+1953,0.090357631,0.157342714,0.023372549,croakers,mean ln larval abundance under 10m^2
+1954,0,0,0,croakers,mean ln larval abundance under 10m^2
+1955,0,0,0,croakers,mean ln larval abundance under 10m^2
+1956,0,0,0,croakers,mean ln larval abundance under 10m^2
+1957,0.06720997,0.134419939,0,croakers,mean ln larval abundance under 10m^2
+1958,0.231084055,0.391846685,0.070321426,croakers,mean ln larval abundance under 10m^2
+1959,0,0,0,croakers,mean ln larval abundance under 10m^2
+1960,0,0,0,croakers,mean ln larval abundance under 10m^2
+1961,0.040226848,0.080453696,0,croakers,mean ln larval abundance under 10m^2
+1962,0,0,0,croakers,mean ln larval abundance under 10m^2
+1963,0,0,0,croakers,mean ln larval abundance under 10m^2
+1964,0,0,0,croakers,mean ln larval abundance under 10m^2
+1965,0.293125278,0.474585143,0.111665413,croakers,mean ln larval abundance under 10m^2
+1966,0,0,0,croakers,mean ln larval abundance under 10m^2
+1969,0.114884906,0.229769813,0,croakers,mean ln larval abundance under 10m^2
+1975,0,0,0,croakers,mean ln larval abundance under 10m^2
+1978,0.342588258,0.58083285,0.104343666,croakers,mean ln larval abundance under 10m^2
+1981,0.17457969,0.295745862,0.053413518,croakers,mean ln larval abundance under 10m^2
+1983,0.087502731,0.175005462,0,croakers,mean ln larval abundance under 10m^2
+1984,0,0,0,croakers,mean ln larval abundance under 10m^2
+1985,0,0,0,croakers,mean ln larval abundance under 10m^2
+1986,0.192870077,0.335354173,0.050385981,croakers,mean ln larval abundance under 10m^2
+1987,0.06416376,0.128327521,0,croakers,mean ln larval abundance under 10m^2
+1988,0,0,0,croakers,mean ln larval abundance under 10m^2
+1989,0.050000767,0.100001534,-6.94e-18,croakers,mean ln larval abundance under 10m^2
+1990,0.186998859,0.326870044,0.047127674,croakers,mean ln larval abundance under 10m^2
+1991,0.180305652,0.308787859,0.051823444,croakers,mean ln larval abundance under 10m^2
+1992,0.161795387,0.274784165,0.048806609,croakers,mean ln larval abundance under 10m^2
+1993,0.040877641,0.081755283,-6.94e-18,croakers,mean ln larval abundance under 10m^2
+1994,0.044401424,0.088802848,0,croakers,mean ln larval abundance under 10m^2
+1995,0,0,0,croakers,mean ln larval abundance under 10m^2
+1996,0,0,0,croakers,mean ln larval abundance under 10m^2
 1997,0,0,0,croakers,mean ln larval abundance under 10m^2
-1998,0.080059103,0.160118206,0,croakers,mean ln larval abundance under 10m^2
-1999,0.101208778,0.202417556,0,croakers,mean ln larval abundance under 10m^2
+1998,0.04760271,0.09520542,0,croakers,mean ln larval abundance under 10m^2
+1999,0.060725267,0.121450534,0,croakers,mean ln larval abundance under 10m^2
 2000,0,0,0,croakers,mean ln larval abundance under 10m^2
 2001,0,0,0,croakers,mean ln larval abundance under 10m^2
 2002,0,0,0,croakers,mean ln larval abundance under 10m^2
 2003,0,0,0,croakers,mean ln larval abundance under 10m^2
 2004,0,0,0,croakers,mean ln larval abundance under 10m^2
 2005,0,0,0,croakers,mean ln larval abundance under 10m^2
-2006,0.360869739,0.560694833,0.161044646,croakers,mean ln larval abundance under 10m^2
+2006,0.208924586,0.327155995,0.090693177,croakers,mean ln larval abundance under 10m^2
 2007,0,0,0,croakers,mean ln larval abundance under 10m^2
 2008,0,0,0,croakers,mean ln larval abundance under 10m^2
 2009,0,0,0,croakers,mean ln larval abundance under 10m^2
@@ -268,154 +607,325 @@ year,index,SEup,SElo,timeseries,metric
 2011,0,0,0,croakers,mean ln larval abundance under 10m^2
 2012,0,0,0,croakers,mean ln larval abundance under 10m^2
 2013,0,0,0,croakers,mean ln larval abundance under 10m^2
-2014,0,0,0,croakers,mean ln larval abundance under 10m^2
+2014,0.117897268,0.235794536,0,croakers,mean ln larval abundance under 10m^2
 2015,0,0,0,croakers,mean ln larval abundance under 10m^2
 2016,0,0,0,croakers,mean ln larval abundance under 10m^2
 2017,0,0,0,croakers,mean ln larval abundance under 10m^2
-2018,0,0,0,croakers,mean ln larval abundance under 10m^2
+2018,0.117482244,0.234964487,0,croakers,mean ln larval abundance under 10m^2
 2019,0,0,0,croakers,mean ln larval abundance under 10m^2
-2021,0,0,0,croakers,mean ln larval abundance under 10m^2
-2022,0,0,0,croakers,mean ln larval abundance under 10m^2
-2023,0.076688357,0.153376713,0,croakers,mean ln larval abundance under 10m^2
-2024,0.260863833,0.521727667,0,croakers,mean ln larval abundance under 10m^2
-2025,0.170989461,0.341978923,0,croakers,mean ln larval abundance under 10m^2
-1997,0.338491309,0.533805693,0.143176926,Pacific mackerel,mean ln larval abundance under 10m^2
-1998,0.175118371,0.296795222,0.053441519,Pacific mackerel,mean ln larval abundance under 10m^2
+2021,0.089966014,0.179932027,0,croakers,mean ln larval abundance under 10m^2
+2022,0.220209677,0.440419354,0,croakers,mean ln larval abundance under 10m^2
+2023,0,0,0,croakers,mean ln larval abundance under 10m^2
+2024,0.164756105,0.32951221,0,croakers,mean ln larval abundance under 10m^2
+2025,0,0,0,croakers,mean ln larval abundance under 10m^2
+2026,0,0,0,croakers,mean ln larval abundance under 10m^2
+1952,0.042769982,0.085539964,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1953,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1954,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1955,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1956,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1957,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1958,0.044093343,0.088186686,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1959,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1960,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1961,0.049989933,0.099979865,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1962,0.103916273,0.175999823,0.031832723,Pacific mackerel,mean ln larval abundance under 10m^2
+1963,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1964,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1965,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1966,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1969,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1975,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1978,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1981,0.505064548,0.755257906,0.254871189,Pacific mackerel,mean ln larval abundance under 10m^2
+1983,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1984,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1985,0.269542796,0.432690124,0.106395469,Pacific mackerel,mean ln larval abundance under 10m^2
+1986,0.469171363,0.669120462,0.269222263,Pacific mackerel,mean ln larval abundance under 10m^2
+1987,0.529129205,0.795615862,0.262642548,Pacific mackerel,mean ln larval abundance under 10m^2
+1988,0.297622632,0.469832513,0.125412752,Pacific mackerel,mean ln larval abundance under 10m^2
+1989,0.112452874,0.224905747,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1990,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1991,0.332871989,0.521087562,0.144656415,Pacific mackerel,mean ln larval abundance under 10m^2
+1992,0.44259177,0.618828229,0.26635531,Pacific mackerel,mean ln larval abundance under 10m^2
+1993,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1994,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
+1995,0.306272742,0.476745319,0.135800165,Pacific mackerel,mean ln larval abundance under 10m^2
+1996,0.246703925,0.38865864,0.10474921,Pacific mackerel,mean ln larval abundance under 10m^2
+1997,0.390804462,0.56383499,0.217773934,Pacific mackerel,mean ln larval abundance under 10m^2
+1998,0.232989936,0.345542252,0.120437619,Pacific mackerel,mean ln larval abundance under 10m^2
 1999,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
 2000,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
 2001,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
 2002,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
-2003,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
-2004,0.201250055,0.344941905,0.057558205,Pacific mackerel,mean ln larval abundance under 10m^2
-2005,0.076278421,0.152556842,0,Pacific mackerel,mean ln larval abundance under 10m^2
+2003,0.085544604,0.171089209,0,Pacific mackerel,mean ln larval abundance under 10m^2
+2004,0.120750033,0.207670831,0.033829235,Pacific mackerel,mean ln larval abundance under 10m^2
+2005,0.047416316,0.094832631,0,Pacific mackerel,mean ln larval abundance under 10m^2
 2006,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
 2007,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
 2008,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
 2009,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
-2010,0.136988871,0.273977742,0,Pacific mackerel,mean ln larval abundance under 10m^2
-2011,0.075212351,0.150424701,0,Pacific mackerel,mean ln larval abundance under 10m^2
+2010,0.087174736,0.174349472,0,Pacific mackerel,mean ln larval abundance under 10m^2
+2011,0.046753623,0.093507247,0,Pacific mackerel,mean ln larval abundance under 10m^2
 2012,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
 2013,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
 2014,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
-2015,0.510006128,0.780713276,0.239298981,Pacific mackerel,mean ln larval abundance under 10m^2
-2016,0.067343749,0.134687498,0,Pacific mackerel,mean ln larval abundance under 10m^2
+2015,0.446502272,0.654179256,0.238825288,Pacific mackerel,mean ln larval abundance under 10m^2
+2016,0.051498161,0.102996322,0,Pacific mackerel,mean ln larval abundance under 10m^2
 2017,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
 2018,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
 2019,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
 2021,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
 2022,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
 2023,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
-2024,0.458247998,0.770629362,0.145866634,Pacific mackerel,mean ln larval abundance under 10m^2
+2024,0.289419788,0.490362171,0.088477405,Pacific mackerel,mean ln larval abundance under 10m^2
 2025,0,0,0,Pacific mackerel,mean ln larval abundance under 10m^2
-1997,0.592823453,0.859615784,0.326031122,rockfishes,mean ln larval abundance under 10m^2
-1998,0.816482098,1.149690006,0.48327419,rockfishes,mean ln larval abundance under 10m^2
-1999,0.931301314,1.317685553,0.544917075,rockfishes,mean ln larval abundance under 10m^2
-2000,0.459513094,0.688257658,0.23076853,rockfishes,mean ln larval abundance under 10m^2
-2001,1.04113697,1.469983258,0.612290682,rockfishes,mean ln larval abundance under 10m^2
-2002,1.178024163,1.568423269,0.787625057,rockfishes,mean ln larval abundance under 10m^2
-2003,0.654990348,0.925849346,0.384131351,rockfishes,mean ln larval abundance under 10m^2
-2004,0.885336339,1.22838914,0.542283538,rockfishes,mean ln larval abundance under 10m^2
-2005,0.707076267,1.065647134,0.3485054,rockfishes,mean ln larval abundance under 10m^2
-2006,0.749660242,1.068903859,0.430416625,rockfishes,mean ln larval abundance under 10m^2
-2007,0.762067414,1.117627508,0.40650732,rockfishes,mean ln larval abundance under 10m^2
-2008,0.979827293,1.366002484,0.593652102,rockfishes,mean ln larval abundance under 10m^2
-2009,1.000122457,1.341127569,0.659117345,rockfishes,mean ln larval abundance under 10m^2
-2010,1.261202069,1.605404204,0.916999934,rockfishes,mean ln larval abundance under 10m^2
-2011,0.868869979,1.237082601,0.500657358,rockfishes,mean ln larval abundance under 10m^2
-2012,1.329088248,1.74068189,0.917494607,rockfishes,mean ln larval abundance under 10m^2
-2013,0.743725535,1.064772418,0.422678651,rockfishes,mean ln larval abundance under 10m^2
-2014,1.07670959,1.497928461,0.655490718,rockfishes,mean ln larval abundance under 10m^2
-2015,0.542074472,0.850846749,0.233302195,rockfishes,mean ln larval abundance under 10m^2
-2016,0.649617302,0.956244501,0.342990103,rockfishes,mean ln larval abundance under 10m^2
-2017,1.561976032,2.135957577,0.987994488,rockfishes,mean ln larval abundance under 10m^2
-2018,1.418128819,1.880561812,0.955695826,rockfishes,mean ln larval abundance under 10m^2
-2019,2.012073873,2.655988995,1.36815875,rockfishes,mean ln larval abundance under 10m^2
-2021,2.570352522,2.942613965,2.198091079,rockfishes,mean ln larval abundance under 10m^2
-2022,1.832523944,2.395955044,1.269092843,rockfishes,mean ln larval abundance under 10m^2
-2023,1.198894191,1.657261155,0.740527226,rockfishes,mean ln larval abundance under 10m^2
-2024,2.186782585,2.97301066,1.40055451,rockfishes,mean ln larval abundance under 10m^2
-2025,0.729108157,1.151949142,0.306267172,rockfishes,mean ln larval abundance under 10m^2
-1997,2.49346091,2.820643588,2.166278232,southern mesopelagics,mean ln larval abundance under 10m^2
-1998,2.72129165,3.137754013,2.304829287,southern mesopelagics,mean ln larval abundance under 10m^2
-1999,2.153144678,2.502319927,1.803969429,southern mesopelagics,mean ln larval abundance under 10m^2
-2000,1.844170372,2.215412547,1.472928196,southern mesopelagics,mean ln larval abundance under 10m^2
-2001,2.091135443,2.467094872,1.715176014,southern mesopelagics,mean ln larval abundance under 10m^2
-2002,1.948862991,2.324406026,1.573319957,southern mesopelagics,mean ln larval abundance under 10m^2
-2003,0.616459858,0.825853165,0.40706655,southern mesopelagics,mean ln larval abundance under 10m^2
-2004,1.485444136,1.792849427,1.178038845,southern mesopelagics,mean ln larval abundance under 10m^2
-2005,1.878411263,2.25657761,1.500244917,southern mesopelagics,mean ln larval abundance under 10m^2
-2006,1.65164459,1.927115388,1.376173792,southern mesopelagics,mean ln larval abundance under 10m^2
-2007,2.042171932,2.429530609,1.654813255,southern mesopelagics,mean ln larval abundance under 10m^2
-2008,1.895899235,2.283975396,1.507823073,southern mesopelagics,mean ln larval abundance under 10m^2
-2009,2.265762778,2.722753073,1.808772482,southern mesopelagics,mean ln larval abundance under 10m^2
-2010,1.890415009,2.190708089,1.59012193,southern mesopelagics,mean ln larval abundance under 10m^2
-2011,1.343731369,1.70283577,0.984626969,southern mesopelagics,mean ln larval abundance under 10m^2
-2012,1.416853208,1.800334826,1.03337159,southern mesopelagics,mean ln larval abundance under 10m^2
-2013,2.015105026,2.423262903,1.60694715,southern mesopelagics,mean ln larval abundance under 10m^2
-2014,2.331637179,2.843203803,1.820070555,southern mesopelagics,mean ln larval abundance under 10m^2
-2015,2.797415724,3.183915049,2.410916399,southern mesopelagics,mean ln larval abundance under 10m^2
-2016,2.428894953,2.773833803,2.083956103,southern mesopelagics,mean ln larval abundance under 10m^2
-2017,2.799914042,3.276550325,2.32327776,southern mesopelagics,mean ln larval abundance under 10m^2
-2018,3.071148828,3.861458825,2.28083883,southern mesopelagics,mean ln larval abundance under 10m^2
-2019,3.626584827,4.092228812,3.160940842,southern mesopelagics,mean ln larval abundance under 10m^2
-2021,3.064152507,3.608068436,2.520236578,southern mesopelagics,mean ln larval abundance under 10m^2
-2022,2.793345818,3.519240348,2.067451288,southern mesopelagics,mean ln larval abundance under 10m^2
-2023,2.663763979,3.243056618,2.084471339,southern mesopelagics,mean ln larval abundance under 10m^2
-2024,2.75293287,3.501672454,2.004193287,southern mesopelagics,mean ln larval abundance under 10m^2
-2025,2.733618783,3.256230665,2.2110069,southern mesopelagics,mean ln larval abundance under 10m^2
-1997,0.36182321,0.536688288,0.186958132,northern lampfish,mean ln larval abundance under 10m^2
-1998,0.791053686,1.094671304,0.487436068,northern lampfish,mean ln larval abundance under 10m^2
-1999,1.666660942,2.136554137,1.196767747,northern lampfish,mean ln larval abundance under 10m^2
-2000,1.376836766,1.756541213,0.99713232,northern lampfish,mean ln larval abundance under 10m^2
-2001,1.118397449,1.441009411,0.795785486,northern lampfish,mean ln larval abundance under 10m^2
-2002,1.474412237,1.880226885,1.068597588,northern lampfish,mean ln larval abundance under 10m^2
-2003,1.1138151569999999,1.41442538,0.813204935,northern lampfish,mean ln larval abundance under 10m^2
-2004,0.959845014,1.259570314,0.660119715,northern lampfish,mean ln larval abundance under 10m^2
-2005,1.063946017,1.42122822,0.706663815,northern lampfish,mean ln larval abundance under 10m^2
-2006,0.960190202,1.25421584,0.666164563,northern lampfish,mean ln larval abundance under 10m^2
-2007,0.407862392,0.636756199,0.178968585,northern lampfish,mean ln larval abundance under 10m^2
-2008,1.376730301,1.762185671,0.991274931,northern lampfish,mean ln larval abundance under 10m^2
-2009,0.851259713,1.161841643,0.540677784,northern lampfish,mean ln larval abundance under 10m^2
-2010,1.424711316,1.799201958,1.050220675,northern lampfish,mean ln larval abundance under 10m^2
-2011,0.235145963,0.398513832,0.071778095,northern lampfish,mean ln larval abundance under 10m^2
-2012,0.898343475,1.205906745,0.590780205,northern lampfish,mean ln larval abundance under 10m^2
-2013,1.151438095,1.480725854,0.822150336,northern lampfish,mean ln larval abundance under 10m^2
-2014,1.42117039,1.931420105,0.910920675,northern lampfish,mean ln larval abundance under 10m^2
-2015,0.697563495,0.994811971,0.400315018,northern lampfish,mean ln larval abundance under 10m^2
-2016,0.743236746,1.023191076,0.463282416,northern lampfish,mean ln larval abundance under 10m^2
-2017,1.066758419,1.574387455,0.559129382,northern lampfish,mean ln larval abundance under 10m^2
-2018,1.2736419940000001,1.748694354,0.798589634,northern lampfish,mean ln larval abundance under 10m^2
-2019,1.25906997,1.728287502,0.789852438,northern lampfish,mean ln larval abundance under 10m^2
-2021,1.580440859,2.120219915,1.040661803,northern lampfish,mean ln larval abundance under 10m^2
-2022,2.731649935,3.239730967,2.223568904,northern lampfish,mean ln larval abundance under 10m^2
-2023,1.326584096,1.762009916,0.891158277,northern lampfish,mean ln larval abundance under 10m^2
-2024,2.510451506,2.868173732,2.152729279,northern lampfish,mean ln larval abundance under 10m^2
-2025,0.665709233,0.958130004,0.373288463,northern lampfish,mean ln larval abundance under 10m^2
-1997,0.448881754,0.682658369,0.21510514,Jack mackerel,mean ln larval abundance under 10m^2
-1998,0.231714667,0.359220548,0.104208785,Jack mackerel,mean ln larval abundance under 10m^2
-1999,0.360679972,0.577805895,0.143554049,Jack mackerel,mean ln larval abundance under 10m^2
-2000,0.701563327,1.003372317,0.399754337,Jack mackerel,mean ln larval abundance under 10m^2
-2001,0.267113433,0.452078548,0.082148317,Jack mackerel,mean ln larval abundance under 10m^2
-2002,0.532992488,0.828415719,0.237569258,Jack mackerel,mean ln larval abundance under 10m^2
-2003,0.307425865,0.452584935,0.162266795,Jack mackerel,mean ln larval abundance under 10m^2
-2004,0.227880259,0.386335486,0.069425033,Jack mackerel,mean ln larval abundance under 10m^2
-2005,0.525674264,0.790496352,0.260852175,Jack mackerel,mean ln larval abundance under 10m^2
-2006,0.235599284,0.365002283,0.106196286,Jack mackerel,mean ln larval abundance under 10m^2
-2007,0.431346216,0.673099754,0.189592679,Jack mackerel,mean ln larval abundance under 10m^2
-2008,0.304822636,0.515339268,0.094306004,Jack mackerel,mean ln larval abundance under 10m^2
+2026,0.739743254,1.011798036,0.467688472,Pacific mackerel,mean ln larval abundance under 10m^2
+1952,1.200759264,1.544007959,0.85751057,rockfishes,mean ln larval abundance under 10m^2
+1953,0.583177714,0.809834026,0.356521402,rockfishes,mean ln larval abundance under 10m^2
+1954,1.256633044,1.590694198,0.922571889,rockfishes,mean ln larval abundance under 10m^2
+1955,1.44120234,1.804480193,1.077924487,rockfishes,mean ln larval abundance under 10m^2
+1956,0.899171648,1.177810442,0.620532855,rockfishes,mean ln larval abundance under 10m^2
+1957,1.574539412,1.985181336,1.163897488,rockfishes,mean ln larval abundance under 10m^2
+1958,0.644718086,0.823909005,0.465527166,rockfishes,mean ln larval abundance under 10m^2
+1959,0.585671265,0.807051658,0.364290873,rockfishes,mean ln larval abundance under 10m^2
+1960,0.583188619,0.807872035,0.358505203,rockfishes,mean ln larval abundance under 10m^2
+1961,0.587654645,0.766609257,0.408700033,rockfishes,mean ln larval abundance under 10m^2
+1962,0.893495926,1.201319367,0.585672484,rockfishes,mean ln larval abundance under 10m^2
+1963,0.466882589,0.652857194,0.280907984,rockfishes,mean ln larval abundance under 10m^2
+1964,0.850002036,1.083500482,0.616503591,rockfishes,mean ln larval abundance under 10m^2
+1965,0.875870055,1.135143221,0.616596889,rockfishes,mean ln larval abundance under 10m^2
+1966,1.216470649,1.596040378,0.83690092,rockfishes,mean ln larval abundance under 10m^2
+1969,1.153998702,1.560103351,0.747894053,rockfishes,mean ln larval abundance under 10m^2
+1975,0.74622126,1.000995824,0.491446695,rockfishes,mean ln larval abundance under 10m^2
+1978,1.294406946,1.700036354,0.888777539,rockfishes,mean ln larval abundance under 10m^2
+1981,1.155994595,1.529918681,0.78207051,rockfishes,mean ln larval abundance under 10m^2
+1983,0.511871098,0.719786311,0.303955885,rockfishes,mean ln larval abundance under 10m^2
+1984,0.601270329,0.802688659,0.399851999,rockfishes,mean ln larval abundance under 10m^2
+1985,0.441498736,0.639839498,0.243157974,rockfishes,mean ln larval abundance under 10m^2
+1986,0.760251657,0.992597305,0.52790601,rockfishes,mean ln larval abundance under 10m^2
+1987,0.850294401,1.118218445,0.582370356,rockfishes,mean ln larval abundance under 10m^2
+1988,0.931538102,1.212338346,0.650737858,rockfishes,mean ln larval abundance under 10m^2
+1989,0.702570377,0.909353964,0.49578679,rockfishes,mean ln larval abundance under 10m^2
+1990,1.571011855,1.969646778,1.172376932,rockfishes,mean ln larval abundance under 10m^2
+1991,1.447145325,1.834002417,1.060288234,rockfishes,mean ln larval abundance under 10m^2
+1992,0.670939093,0.912638568,0.429239617,rockfishes,mean ln larval abundance under 10m^2
+1993,0.831712278,1.064166004,0.599258552,rockfishes,mean ln larval abundance under 10m^2
+1994,1.019699846,1.31754575,0.721853942,rockfishes,mean ln larval abundance under 10m^2
+1995,0.926985629,1.204310608,0.64966065,rockfishes,mean ln larval abundance under 10m^2
+1996,0.76442465,1.067259474,0.461589826,rockfishes,mean ln larval abundance under 10m^2
+1997,0.628717392,0.853855309,0.403579475,rockfishes,mean ln larval abundance under 10m^2
+1998,0.809765993,1.052014363,0.567517622,rockfishes,mean ln larval abundance under 10m^2
+1999,0.903570421,1.19454977,0.612591072,rockfishes,mean ln larval abundance under 10m^2
+2000,0.586071955,0.783364342,0.388779567,rockfishes,mean ln larval abundance under 10m^2
+2001,1.025299847,1.327030631,0.723569064,rockfishes,mean ln larval abundance under 10m^2
+2002,1.128091345,1.445650974,0.810531717,rockfishes,mean ln larval abundance under 10m^2
+2003,0.822482108,1.054065029,0.590899188,rockfishes,mean ln larval abundance under 10m^2
+2004,1.028205919,1.299453697,0.756958141,rockfishes,mean ln larval abundance under 10m^2
+2005,0.697817035,0.946020924,0.449613147,rockfishes,mean ln larval abundance under 10m^2
+2006,0.773819054,1.020013621,0.527624487,rockfishes,mean ln larval abundance under 10m^2
+2007,0.818723571,1.091916985,0.545530157,rockfishes,mean ln larval abundance under 10m^2
+2008,0.984429129,1.337735617,0.631122641,rockfishes,mean ln larval abundance under 10m^2
+2009,0.913415095,1.162652052,0.664178138,rockfishes,mean ln larval abundance under 10m^2
+2010,1.1217012,1.39758234,0.845820061,rockfishes,mean ln larval abundance under 10m^2
+2011,1.10458671,1.421301118,0.787872302,rockfishes,mean ln larval abundance under 10m^2
+2012,1.560179087,1.947596096,1.172762078,rockfishes,mean ln larval abundance under 10m^2
+2013,0.952935129,1.235273484,0.670596775,rockfishes,mean ln larval abundance under 10m^2
+2014,1.079997103,1.427070999,0.732923207,rockfishes,mean ln larval abundance under 10m^2
+2015,0.878183016,1.156612176,0.599753857,rockfishes,mean ln larval abundance under 10m^2
+2016,0.676714353,0.935692987,0.417735719,rockfishes,mean ln larval abundance under 10m^2
+2017,1.685859849,2.165339442,1.206380256,rockfishes,mean ln larval abundance under 10m^2
+2018,1.675300835,2.10305572,1.24754595,rockfishes,mean ln larval abundance under 10m^2
+2019,2.012578479,2.543961765,1.481195192,rockfishes,mean ln larval abundance under 10m^2
+2021,2.082908066,2.433323618,1.732492513,rockfishes,mean ln larval abundance under 10m^2
+2022,1.643899734,2.055422123,1.232377344,rockfishes,mean ln larval abundance under 10m^2
+2023,1.253477806,1.627586183,0.879369428,rockfishes,mean ln larval abundance under 10m^2
+2024,1.923881792,2.527354151,1.320409433,rockfishes,mean ln larval abundance under 10m^2
+2025,1.462132964,1.911260419,1.013005509,rockfishes,mean ln larval abundance under 10m^2
+2026,1.121742495,1.519290669,0.72419432,rockfishes,mean ln larval abundance under 10m^2
+1952,1.88512315,2.195065106,1.575181194,southern mesopelagics,mean ln larval abundance under 10m^2
+1953,0.574535445,0.731581931,0.41748896,southern mesopelagics,mean ln larval abundance under 10m^2
+1954,0.469962769,0.645638969,0.294286569,southern mesopelagics,mean ln larval abundance under 10m^2
+1955,0.555164511,0.732726195,0.377602826,southern mesopelagics,mean ln larval abundance under 10m^2
+1956,0.411329637,0.563485403,0.25917387,southern mesopelagics,mean ln larval abundance under 10m^2
+1957,0.753753047,1.008029117,0.499476976,southern mesopelagics,mean ln larval abundance under 10m^2
+1958,1.329081451,1.533620833,1.124542068,southern mesopelagics,mean ln larval abundance under 10m^2
+1959,1.552372157,1.83188249,1.272861825,southern mesopelagics,mean ln larval abundance under 10m^2
+1960,0.757966846,0.936733562,0.57920013,southern mesopelagics,mean ln larval abundance under 10m^2
+1961,0.988138296,1.220566517,0.755710074,southern mesopelagics,mean ln larval abundance under 10m^2
+1962,1.336615309,1.643307772,1.029922845,southern mesopelagics,mean ln larval abundance under 10m^2
+1963,0.735941911,0.915262646,0.556621176,southern mesopelagics,mean ln larval abundance under 10m^2
+1964,1.161880831,1.414931255,0.908830408,southern mesopelagics,mean ln larval abundance under 10m^2
+1965,1.379375251,1.6667917,1.091958802,southern mesopelagics,mean ln larval abundance under 10m^2
+1966,1.526037042,1.781379481,1.270694604,southern mesopelagics,mean ln larval abundance under 10m^2
+1969,1.508364048,1.807964383,1.208763713,southern mesopelagics,mean ln larval abundance under 10m^2
+1975,0.742756195,0.964891437,0.520620953,southern mesopelagics,mean ln larval abundance under 10m^2
+1978,2.029721089,2.377710212,1.681731966,southern mesopelagics,mean ln larval abundance under 10m^2
+1981,2.052720516,2.406592018,1.698849014,southern mesopelagics,mean ln larval abundance under 10m^2
+1983,1.812493946,2.106460514,1.518527379,southern mesopelagics,mean ln larval abundance under 10m^2
+1984,1.298973198,1.577089713,1.020856683,southern mesopelagics,mean ln larval abundance under 10m^2
+1985,1.909735279,2.245632776,1.573837781,southern mesopelagics,mean ln larval abundance under 10m^2
+1986,1.849424844,2.169763133,1.529086556,southern mesopelagics,mean ln larval abundance under 10m^2
+1987,1.918079101,2.218796124,1.617362079,southern mesopelagics,mean ln larval abundance under 10m^2
+1988,0.980993674,1.229511072,0.732476276,southern mesopelagics,mean ln larval abundance under 10m^2
+1989,1.98383531,2.248693147,1.718977474,southern mesopelagics,mean ln larval abundance under 10m^2
+1990,1.32837944,1.582285349,1.074473531,southern mesopelagics,mean ln larval abundance under 10m^2
+1991,2.293893844,2.61139508,1.976392607,southern mesopelagics,mean ln larval abundance under 10m^2
+1992,2.403284067,2.62158725,2.184980884,southern mesopelagics,mean ln larval abundance under 10m^2
+1993,1.636871591,1.856289644,1.417453538,southern mesopelagics,mean ln larval abundance under 10m^2
+1994,2.021464418,2.28933477,1.753594066,southern mesopelagics,mean ln larval abundance under 10m^2
+1995,2.176817159,2.471000821,1.882633497,southern mesopelagics,mean ln larval abundance under 10m^2
+1996,2.24335008,2.610208737,1.876491423,southern mesopelagics,mean ln larval abundance under 10m^2
+1997,2.389897712,2.638668011,2.141127414,southern mesopelagics,mean ln larval abundance under 10m^2
+1998,2.822072404,3.122965502,2.521179307,southern mesopelagics,mean ln larval abundance under 10m^2
+1999,1.659551398,1.92998,1.389122795,southern mesopelagics,mean ln larval abundance under 10m^2
+2000,1.770321462,2.050282009,1.490360915,southern mesopelagics,mean ln larval abundance under 10m^2
+2001,1.468343347,1.750232498,1.186454197,southern mesopelagics,mean ln larval abundance under 10m^2
+2002,1.984562035,2.264872326,1.704251743,southern mesopelagics,mean ln larval abundance under 10m^2
+2003,0.815578097,0.998856125,0.632300069,southern mesopelagics,mean ln larval abundance under 10m^2
+2004,1.459418124,1.704739351,1.214096896,southern mesopelagics,mean ln larval abundance under 10m^2
+2005,1.566605815,1.842461737,1.290749892,southern mesopelagics,mean ln larval abundance under 10m^2
+2006,1.607260983,1.841698056,1.37282391,southern mesopelagics,mean ln larval abundance under 10m^2
+2007,1.451116049,1.729181358,1.17305074,southern mesopelagics,mean ln larval abundance under 10m^2
+2008,1.604222429,1.958849886,1.249594972,southern mesopelagics,mean ln larval abundance under 10m^2
+2009,1.682206124,1.994406507,1.370005742,southern mesopelagics,mean ln larval abundance under 10m^2
+2010,1.668519116,1.897936031,1.439102202,southern mesopelagics,mean ln larval abundance under 10m^2
+2011,1.378161751,1.650080103,1.106243398,southern mesopelagics,mean ln larval abundance under 10m^2
+2012,1.124892605,1.429998421,0.819786789,southern mesopelagics,mean ln larval abundance under 10m^2
+2013,1.954153097,2.245336546,1.662969647,southern mesopelagics,mean ln larval abundance under 10m^2
+2014,1.728800019,2.074376854,1.383223185,southern mesopelagics,mean ln larval abundance under 10m^2
+2015,2.809103747,3.094232572,2.523974922,southern mesopelagics,mean ln larval abundance under 10m^2
+2016,2.494607668,2.778922692,2.210292644,southern mesopelagics,mean ln larval abundance under 10m^2
+2017,3.013181613,3.393591861,2.632771365,southern mesopelagics,mean ln larval abundance under 10m^2
+2018,2.975513026,3.512893276,2.438132776,southern mesopelagics,mean ln larval abundance under 10m^2
+2019,3.322005029,3.704314096,2.939695963,southern mesopelagics,mean ln larval abundance under 10m^2
+2021,2.935584376,3.343837978,2.527330774,southern mesopelagics,mean ln larval abundance under 10m^2
+2022,2.94143307,3.473870331,2.40899581,southern mesopelagics,mean ln larval abundance under 10m^2
+2023,2.57420527,3.016192611,2.132217929,southern mesopelagics,mean ln larval abundance under 10m^2
+2024,2.43342645,2.966388722,1.900464177,southern mesopelagics,mean ln larval abundance under 10m^2
+2025,2.476551945,2.94425155,2.00885234,southern mesopelagics,mean ln larval abundance under 10m^2
+2026,3.729786221,4.173413079,3.286159363,southern mesopelagics,mean ln larval abundance under 10m^2
+1952,1.907506906,2.351154552,1.463859261,northern lampfish,mean ln larval abundance under 10m^2
+1953,1.520328037,1.851297848,1.189358226,northern lampfish,mean ln larval abundance under 10m^2
+1954,1.386157072,1.676732301,1.095581843,northern lampfish,mean ln larval abundance under 10m^2
+1955,1.340533385,1.732828147,0.948238623,northern lampfish,mean ln larval abundance under 10m^2
+1956,1.586002426,1.899505175,1.272499677,northern lampfish,mean ln larval abundance under 10m^2
+1957,2.30936116,2.75553623,1.86318609,northern lampfish,mean ln larval abundance under 10m^2
+1958,0.96161549,1.236192565,0.687038415,northern lampfish,mean ln larval abundance under 10m^2
+1959,0.5890964,0.8765141,0.3016787,northern lampfish,mean ln larval abundance under 10m^2
+1960,1.398169485,1.736282563,1.060056408,northern lampfish,mean ln larval abundance under 10m^2
+1961,1.188564573,1.475775515,0.90135363,northern lampfish,mean ln larval abundance under 10m^2
+1962,1.438985897,1.732973001,1.144998794,northern lampfish,mean ln larval abundance under 10m^2
+1963,1.044931874,1.287127063,0.802736684,northern lampfish,mean ln larval abundance under 10m^2
+1964,1.264357009,1.574925242,0.953788775,northern lampfish,mean ln larval abundance under 10m^2
+1965,1.293879106,1.619430385,0.968327827,northern lampfish,mean ln larval abundance under 10m^2
+1966,2.071242319,2.511515812,1.630968827,northern lampfish,mean ln larval abundance under 10m^2
+1969,1.214997846,1.551523483,0.878472208,northern lampfish,mean ln larval abundance under 10m^2
+1975,0.748505705,1.015331594,0.481679816,northern lampfish,mean ln larval abundance under 10m^2
+1978,1.203253358,1.525080937,0.881425778,northern lampfish,mean ln larval abundance under 10m^2
+1981,1.035959863,1.386823648,0.685096077,northern lampfish,mean ln larval abundance under 10m^2
+1983,0.968990727,1.245589028,0.692392425,northern lampfish,mean ln larval abundance under 10m^2
+1984,0.743664813,1.028194966,0.45913465999999997,northern lampfish,mean ln larval abundance under 10m^2
+1985,1.032224265,1.324033173,0.740415356,northern lampfish,mean ln larval abundance under 10m^2
+1986,0.769687723,1.011686516,0.52768893,northern lampfish,mean ln larval abundance under 10m^2
+1987,1.480787141,1.771754108,1.189820175,northern lampfish,mean ln larval abundance under 10m^2
+1988,0.674915396,0.910053032,0.43977776,northern lampfish,mean ln larval abundance under 10m^2
+1989,0.875132496,1.110103755,0.640161237,northern lampfish,mean ln larval abundance under 10m^2
+1990,1.368635016,1.657307522,1.079962511,northern lampfish,mean ln larval abundance under 10m^2
+1991,1.229136956,1.555252443,0.903021468,northern lampfish,mean ln larval abundance under 10m^2
+1992,0.985987418,1.214797327,0.757177508,northern lampfish,mean ln larval abundance under 10m^2
+1993,1.14206025,1.401084575,0.883035926,northern lampfish,mean ln larval abundance under 10m^2
+1994,1.394214885,1.734143871,1.054285899,northern lampfish,mean ln larval abundance under 10m^2
+1995,1.119972978,1.428798355,0.811147602,northern lampfish,mean ln larval abundance under 10m^2
+1996,0.977630204,1.258159485,0.697100923,northern lampfish,mean ln larval abundance under 10m^2
+1997,0.931007437,1.177739009,0.684275865,northern lampfish,mean ln larval abundance under 10m^2
+1998,1.145848658,1.414690501,0.877006815,northern lampfish,mean ln larval abundance under 10m^2
+1999,1.66645926,2.010404882,1.322513637,northern lampfish,mean ln larval abundance under 10m^2
+2000,1.564624269,1.874850008,1.25439853,northern lampfish,mean ln larval abundance under 10m^2
+2001,0.878576771,1.121366052,0.63578749,northern lampfish,mean ln larval abundance under 10m^2
+2002,1.869405515,2.234023666,1.504787364,northern lampfish,mean ln larval abundance under 10m^2
+2003,1.30390938,1.564080065,1.043738694,northern lampfish,mean ln larval abundance under 10m^2
+2004,1.214548121,1.471943158,0.957153083,northern lampfish,mean ln larval abundance under 10m^2
+2005,0.962392875,1.219179691,0.70560606,northern lampfish,mean ln larval abundance under 10m^2
+2006,0.731050202,0.9311265,0.530973905,northern lampfish,mean ln larval abundance under 10m^2
+2007,0.547004906,0.730074021,0.36393579,northern lampfish,mean ln larval abundance under 10m^2
+2008,1.31445402,1.66644292,0.96246512,northern lampfish,mean ln larval abundance under 10m^2
+2009,1.087466894,1.355910001,0.819023786,northern lampfish,mean ln larval abundance under 10m^2
+2010,1.269260199,1.577294516,0.961225881,northern lampfish,mean ln larval abundance under 10m^2
+2011,0.498868511,0.703410208,0.294326815,northern lampfish,mean ln larval abundance under 10m^2
+2012,1.142973516,1.44747444,0.838472592,northern lampfish,mean ln larval abundance under 10m^2
+2013,1.434830008,1.786325264,1.083334751,northern lampfish,mean ln larval abundance under 10m^2
+2014,1.556707626,1.938479604,1.174935649,northern lampfish,mean ln larval abundance under 10m^2
+2015,0.929090918,1.194736557,0.663445278,northern lampfish,mean ln larval abundance under 10m^2
+2016,0.985364415,1.266284138,0.704444692,northern lampfish,mean ln larval abundance under 10m^2
+2017,2.010194075,2.467569784,1.552818366,northern lampfish,mean ln larval abundance under 10m^2
+2018,1.62555982,2.027109467,1.224010173,northern lampfish,mean ln larval abundance under 10m^2
+2019,1.981770458,2.405810759,1.557730157,northern lampfish,mean ln larval abundance under 10m^2
+2021,1.971956578,2.369965896,1.57394726,northern lampfish,mean ln larval abundance under 10m^2
+2022,2.383584484,2.837866877,1.929302091,northern lampfish,mean ln larval abundance under 10m^2
+2023,1.909583292,2.305920289,1.513246294,northern lampfish,mean ln larval abundance under 10m^2
+2024,2.200878818,2.574022812,1.827734824,northern lampfish,mean ln larval abundance under 10m^2
+2025,1.624608032,2.067173848,1.182042216,northern lampfish,mean ln larval abundance under 10m^2
+2026,0.758361342,1.06418224,0.452540445,northern lampfish,mean ln larval abundance under 10m^2
+1952,0.676695167,0.999533021,0.353857313,Jack mackerel,mean ln larval abundance under 10m^2
+1953,0.033938383,0.067876767,0,Jack mackerel,mean ln larval abundance under 10m^2
+1954,0.710000071,1.004067473,0.415932668,Jack mackerel,mean ln larval abundance under 10m^2
+1955,0.050790422,0.101580844,-6.94e-18,Jack mackerel,mean ln larval abundance under 10m^2
+1956,0.081301653,0.162603305,0,Jack mackerel,mean ln larval abundance under 10m^2
+1957,0.338063006,0.575422587,0.100703426,Jack mackerel,mean ln larval abundance under 10m^2
+1958,0.398702311,0.561370231,0.23603439,Jack mackerel,mean ln larval abundance under 10m^2
+1959,0.598779621,0.858369129,0.339190112,Jack mackerel,mean ln larval abundance under 10m^2
+1960,0.460915694,0.668440558,0.25339083,Jack mackerel,mean ln larval abundance under 10m^2
+1961,0.762670039,1.020284862,0.505055215,Jack mackerel,mean ln larval abundance under 10m^2
+1962,0.557532332,0.821942281,0.293122382,Jack mackerel,mean ln larval abundance under 10m^2
+1963,0.623675236,0.821119095,0.426231377,Jack mackerel,mean ln larval abundance under 10m^2
+1964,0.159985963,0.27202285,0.047949076,Jack mackerel,mean ln larval abundance under 10m^2
+1965,0.544928905,0.78053564,0.30932217,Jack mackerel,mean ln larval abundance under 10m^2
+1966,0.223593141,0.351506671,0.095679611,Jack mackerel,mean ln larval abundance under 10m^2
+1969,0.492384044,0.718991373,0.265776714,Jack mackerel,mean ln larval abundance under 10m^2
+1975,0,0,0,Jack mackerel,mean ln larval abundance under 10m^2
+1978,0.938525631,1.287802116,0.589249147,Jack mackerel,mean ln larval abundance under 10m^2
+1981,0.571602231,0.82005372,0.323150741,Jack mackerel,mean ln larval abundance under 10m^2
+1983,0.187885119,0.32117634,0.054593898,Jack mackerel,mean ln larval abundance under 10m^2
+1984,0.215098589,0.430197177,0,Jack mackerel,mean ln larval abundance under 10m^2
+1985,0.499856092,0.71649635,0.283215834,Jack mackerel,mean ln larval abundance under 10m^2
+1986,0.623666917,0.826411067,0.420922767,Jack mackerel,mean ln larval abundance under 10m^2
+1987,0.367038248,0.576019541,0.158056955,Jack mackerel,mean ln larval abundance under 10m^2
+1988,0.253842652,0.395605657,0.112079646,Jack mackerel,mean ln larval abundance under 10m^2
+1989,0.306333273,0.464685835,0.147980712,Jack mackerel,mean ln larval abundance under 10m^2
+1990,0,0,0,Jack mackerel,mean ln larval abundance under 10m^2
+1991,0.101427064,0.202854129,0,Jack mackerel,mean ln larval abundance under 10m^2
+1992,0.416803326,0.602854555,0.230752097,Jack mackerel,mean ln larval abundance under 10m^2
+1993,0.278530275,0.419405688,0.137654861,Jack mackerel,mean ln larval abundance under 10m^2
+1994,0.368027892,0.526878292,0.209177491,Jack mackerel,mean ln larval abundance under 10m^2
+1995,0.951867471,1.25542802,0.648306923,Jack mackerel,mean ln larval abundance under 10m^2
+1996,0.756903748,1.041991786,0.471815711,Jack mackerel,mean ln larval abundance under 10m^2
+1997,0.697324885,0.976565232,0.418084538,Jack mackerel,mean ln larval abundance under 10m^2
+1998,0.605517912,0.818696089,0.392339734,Jack mackerel,mean ln larval abundance under 10m^2
+1999,0.292021078,0.441554876,0.14248728,Jack mackerel,mean ln larval abundance under 10m^2
+2000,0.585711891,0.797573999,0.373849784,Jack mackerel,mean ln larval abundance under 10m^2
+2001,0.220683836,0.345683424,0.095684247,Jack mackerel,mean ln larval abundance under 10m^2
+2002,0.666445419,0.919042503,0.413848335,Jack mackerel,mean ln larval abundance under 10m^2
+2003,0.307391698,0.425977456,0.188805941,Jack mackerel,mean ln larval abundance under 10m^2
+2004,0.389482329,0.562494464,0.216470194,Jack mackerel,mean ln larval abundance under 10m^2
+2005,0.706505058,0.949200839,0.463809278,Jack mackerel,mean ln larval abundance under 10m^2
+2006,0.197924645,0.293839828,0.102009461,Jack mackerel,mean ln larval abundance under 10m^2
+2007,0.261077973,0.410191713,0.111964233,Jack mackerel,mean ln larval abundance under 10m^2
+2008,0.257926846,0.436765227,0.079088464,Jack mackerel,mean ln larval abundance under 10m^2
 2009,0,0,0,Jack mackerel,mean ln larval abundance under 10m^2
-2010,0.194424208,0.330442885,0.058405531,Jack mackerel,mean ln larval abundance under 10m^2
-2011,0.689612143,0.975955748,0.403268539,Jack mackerel,mean ln larval abundance under 10m^2
+2010,0.123724496,0.211084309,0.036364683,Jack mackerel,mean ln larval abundance under 10m^2
+2011,0.546033703,0.741659102,0.350408304,Jack mackerel,mean ln larval abundance under 10m^2
 2012,0,0,0,Jack mackerel,mean ln larval abundance under 10m^2
-2013,0.085952605,0.171905209,0,Jack mackerel,mean ln larval abundance under 10m^2
-2014,0.886181223,1.296114731,0.476247715,Jack mackerel,mean ln larval abundance under 10m^2
-2015,0.536705323,0.770869657,0.302540989,Jack mackerel,mean ln larval abundance under 10m^2
-2016,0.589016542,0.833351432,0.344681653,Jack mackerel,mean ln larval abundance under 10m^2
-2017,0.54344684,0.838403158,0.248490521,Jack mackerel,mean ln larval abundance under 10m^2
-2018,0.196894918,0.393789836,2.78e-17,Jack mackerel,mean ln larval abundance under 10m^2
-2019,0.71615282,1.03230692,0.39999872,Jack mackerel,mean ln larval abundance under 10m^2
-2021,0.63510502,1.076945565,0.193264475,Jack mackerel,mean ln larval abundance under 10m^2
-2022,1.382623745,2.088886289,0.676361201,Jack mackerel,mean ln larval abundance under 10m^2
-2023,0.430166282,0.748967337,0.111365226,Jack mackerel,mean ln larval abundance under 10m^2
-2024,1.633203149,2.226732716,1.039673582,Jack mackerel,mean ln larval abundance under 10m^2
-2025,0.556453606,0.859328731,0.253578481,Jack mackerel,mean ln larval abundance under 10m^2
+2013,0.051571563,0.103143125,6.93889390390723e-18,Jack mackerel,mean ln larval abundance under 10m^2
+2014,0.567342074,0.811507758,0.32317639,Jack mackerel,mean ln larval abundance under 10m^2
+2015,0.679722407,0.88847544,0.470969374,Jack mackerel,mean ln larval abundance under 10m^2
+2016,0.501041453,0.695096308,0.30698659700000003,Jack mackerel,mean ln larval abundance under 10m^2
+2017,0.634587965,0.892240097,0.376935833,Jack mackerel,mean ln larval abundance under 10m^2
+2018,0.245238853,0.413781994,0.076695711,Jack mackerel,mean ln larval abundance under 10m^2
+2019,0.489999298,0.717483755,0.262514841,Jack mackerel,mean ln larval abundance under 10m^2
+2021,0.352836122,0.604385439,0.101286806,Jack mackerel,mean ln larval abundance under 10m^2
+2022,1.813406431,2.363732822,1.26308004,Jack mackerel,mean ln larval abundance under 10m^2
+2023,0.658475077,0.981334404,0.335615751,Jack mackerel,mean ln larval abundance under 10m^2
+2024,1.031496726,1.444349855,0.618643596,Jack mackerel,mean ln larval abundance under 10m^2
+2025,0.969773033,1.328634346,0.61091172,Jack mackerel,mean ln larval abundance under 10m^2
+2026,1.720056459,2.120210122,1.319902796,Jack mackerel,mean ln larval abundance under 10m^2
