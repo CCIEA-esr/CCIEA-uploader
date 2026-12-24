@@ -561,6 +561,7 @@ year,month,time,index,SE,SElo,SEup,metric,timeseries,lat,lon,depth,order
 2026,8,2026-08,0.23449756191387697,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 43.5-48N,,,0,1
 2026,9,2026-09,0.13315807173583438,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 43.5-48N,,,0,1
 2026,10,2026-10,0.24128419763316888,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 43.5-48N,,,0,1
+2026,11,2026-11,0.00755495228044035,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 43.5-48N,,,0,1
 1980,1,1980-01,0.19876658203784148,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 40-43.5N,,,0,2
 1980,2,1980-02,0.11840279743154984,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 40-43.5N,,,0,2
 1980,3,1980-03,0,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 40-43.5N,,,0,2
@@ -1123,6 +1124,7 @@ year,month,time,index,SE,SElo,SEup,metric,timeseries,lat,lon,depth,order
 2026,8,2026-08,0.3734719417333342,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 40-43.5N,,,0,2
 2026,9,2026-09,0.14858614043591217,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 40-43.5N,,,0,2
 2026,10,2026-10,0.32322739444485665,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 40-43.5N,,,0,2
+2026,11,2026-11,0,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 40-43.5N,,,0,2
 1980,1,1980-01,0.21967897333480776,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 35.5-40N,,,0,3
 1980,2,1980-02,0.04459346888677561,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 35.5-40N,,,0,3
 1980,3,1980-03,0,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 35.5-40N,,,0,3
@@ -1685,6 +1687,7 @@ year,month,time,index,SE,SElo,SEup,metric,timeseries,lat,lon,depth,order
 2026,8,2026-08,0.23555730130257027,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 35.5-40N,,,0,3
 2026,9,2026-09,0.09957660500826626,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 35.5-40N,,,0,3
 2026,10,2026-10,0.14510802201256617,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 35.5-40N,,,0,3
+2026,11,2026-11,0,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 35.5-40N,,,0,3
 1980,1,1980-01,0.39311939920997463,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 30-35.5N,,,0,4
 1980,2,1980-02,0.17886281865631376,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 30-35.5N,,,0,4
 1980,3,1980-03,0.22564135857719547,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 30-35.5N,,,0,4
@@ -2247,3 +2250,4 @@ year,month,time,index,SE,SElo,SEup,metric,timeseries,lat,lon,depth,order
 2026,8,2026-08,0.3266726194810641,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 30-35.5N,,,0,4
 2026,9,2026-09,0.2118133742887971,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 30-35.5N,,,0,4
 2026,10,2026-10,0.01629656914917974,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 30-35.5N,,,0,4
+2026,11,2026-11,0,,,,Habitat Area (fraction below monthly threshold),Monthly Habitat Compression Index over 30-35.5N,,,0,4
